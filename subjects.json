@@ -1,0 +1,174 @@
+{
+  "subjects": [
+    {
+      "id": "pr",
+      "name": "Professional Responsibility",
+      "tag": "MPRE",
+      "blurb": "Public sample — confidentiality stub (full bank overlays at deploy)",
+      "file": "subjects/pr.json",
+      "accent": "#6ea8fe",
+      "emoji": "⚖️",
+      "unitLabel": "Ch ",
+      "mediaRequired": false,
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-pr",
+            "label": "Professional Responsibility sample",
+            "rules": [
+              "sample-confidentiality"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "civpro",
+      "name": "Civil Procedure",
+      "tag": "MBE",
+      "blurb": "Public sample — diversity stub (full bank overlays at deploy)",
+      "file": "subjects/civpro.json",
+      "accent": "#e0ad4c",
+      "emoji": "🏛️",
+      "unitLabel": "Unit ",
+      "mediaRequired": false,
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-civpro",
+            "label": "Civil Procedure sample",
+            "rules": [
+              "sample-diversity"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "evidence",
+      "name": "Evidence",
+      "tag": "MBE",
+      "blurb": "Public sample — relevance stub (full bank overlays at deploy)",
+      "file": "subjects/evidence.json",
+      "accent": "#c47a6a",
+      "emoji": "🔎",
+      "unitLabel": "Ch ",
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-relevance-block",
+            "label": "Relevance sample",
+            "rules": [
+              "sample-relevance"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "crimpro",
+      "name": "Constitutional Criminal Procedure",
+      "tag": "MBE",
+      "blurb": "Public sample — custody stub (full bank overlays at deploy)",
+      "file": "subjects/crimpro.json",
+      "accent": "#9b6bff",
+      "emoji": "🚓",
+      "unitLabel": "Ch ",
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-crimpro",
+            "label": "Constitutional Criminal Procedure sample",
+            "rules": [
+              "sample-custody"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "wte",
+      "name": "Wills, Trusts & Estates",
+      "tag": "MEE",
+      "blurb": "Public sample — execution stub (full bank overlays at deploy)",
+      "file": "subjects/wte.json",
+      "accent": "#e74c3c",
+      "emoji": "📜",
+      "unitLabel": "Unit ",
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-wte",
+            "label": "Wills, Trusts & Estates sample",
+            "rules": [
+              "sample-execution"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "family",
+      "name": "Family Law",
+      "tag": "MEE",
+      "blurb": "Public sample — marriage stub (full bank overlays at deploy)",
+      "file": "subjects/family.json",
+      "accent": "#e67e22",
+      "emoji": "🏠",
+      "unitLabel": "Unit ",
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-family",
+            "label": "Family Law sample",
+            "rules": [
+              "sample-marriage"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    },
+    {
+      "id": "mpt",
+      "name": "MPT",
+      "tag": "MPT",
+      "blurb": "Public sample — closed-universe stub (full bank overlays at deploy)",
+      "file": "subjects/mpt.json",
+      "accent": "#1abc9c",
+      "emoji": "📁",
+      "unitLabel": "Task ",
+      "layout": {
+        "courseLabel": "Course",
+        "barLabel": "Bar prep",
+        "course": [
+          {
+            "id": "sample-mpt",
+            "label": "MPT sample",
+            "rules": [
+              "sample-mpt-universe"
+            ]
+          }
+        ],
+        "bar": []
+      }
+    }
+  ]
+}

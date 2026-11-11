@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="google-site-verification" content="sLnJFJWsGQRFR6Nopx1Qdkc7K1fflX_CfF9jTATCfhA" />
+  <title>Legaldoomscrolling</title>
+  <meta name="description" content="Doomscroll-style bar-exam feed: swipe rules, quick quizzes, and FSRS spaced review. MBE-style drills in the browser.">
+  <link rel="canonical" href="https://legaldoomscrolling.pages.dev/">
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://legaldoomscrolling.pages.dev/">
+  <meta property="og:title" content="Bar Exam Study Feed — Swipe Rules, Quiz & FSRS | Legaldoomscrolling">
+  <meta property="og:description" content="Doomscroll-style bar-exam feed: swipe rules, quick quizzes, and FSRS spaced review. MBE-style drills in the browser.">
+  <meta property="og:image" content="https://legaldoomscrolling.pages.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Legaldoomscrolling wordmark, doom in blue">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Bar Exam Study Feed — Swipe Rules, Quiz & FSRS | Legaldoomscrolling">
+  <meta name="twitter:description" content="Doomscroll-style bar-exam feed: swipe rules, quick quizzes, and FSRS spaced review. MBE-style drills in the browser.">
+  <meta name="twitter:image" content="https://legaldoomscrolling.pages.dev/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.min.css?v=61">
+  <!-- Early discovery + ordered defer: parse HTML without blocking on JS. FSRS loads late via fsrs-late. -->
+  <script defer src="expand.min.js?v=22"></script>
+  <script defer src="media.min.js?v=8"></script>
+  <script defer src="quiz-picker.min.js?v=2"></script>
+  <script defer src="learn-core.min.js?v=1"></script>
+  <script defer src="app.min.js?v=64"></script>
+  <script defer src="fsrs-late.min.js?v=1"></script>
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "ca43df1bbf654b7e8db2237b2df83119"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+  <div class="shell">
+
+    <!-- LEFT RAIL (desktop) -->
+    <aside class="rail" aria-label="Primary">
+      <a class="brand" href="#home">
+        <img src="favicon.svg" alt="" width="26" height="26">
+        <span>Legal<b>doom</b>scrolling</span>
+      </a>
+      <button class="acct-chip acct-chip--rail" aria-haspopup="true" aria-label="Switch account"></button>
+      <nav class="rail-nav" id="railNav" aria-busy="true" aria-label="Loading">
+        <div class="skel skel--pulse skel-rail-bone" aria-hidden="true"></div>
+        <div class="skel skel--pulse skel-rail-bone" aria-hidden="true"></div>
+        <div class="skel skel--pulse skel-rail-bone" aria-hidden="true"></div>
+        <div class="skel skel--pulse skel-rail-bone" aria-hidden="true"></div>
+        <div class="skel skel--pulse skel-rail-bone" aria-hidden="true"></div>
+      </nav>
+      <button class="rail-toggle" id="railToggle" aria-label="Collapse menu" aria-expanded="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+        <span class="rt-label">Collapse</span>
+      </button>
+    </aside>
+
+    <!-- CENTER COLUMN -->
+    <main class="center">
+      <header class="topbar">
+        <div class="topbar-row">
+          <a class="brand brand--mobile" href="#home">
+            <img src="favicon.svg" alt="" width="24" height="24">
+            <span>Legal<b>doom</b>scrolling</span>
+          </a>
+          <button class="acct-chip acct-chip--top" aria-haspopup="true" aria-label="Switch account"></button>
+        </div>
+        <div class="feed-controls" id="feedControls">
+          <div class="segmented" id="feedTabs" role="tablist"></div>
+          <details class="topic-filters" id="topicFilters">
+            <summary>Topics</summary>
+            <div class="unit-chips" id="unitChips"></div>
+          </details>
+        </div>
+      </header>
+
+      <section id="home" class="surface" hidden aria-label="Dashboard"></section>
+      <section id="feed" class="surface" aria-label="Loading" aria-busy="true">
+        <article class="skel-feed-card" aria-hidden="true">
+          <div class="skel skel--pulse skel--chip"></div>
+          <div class="skel skel--pulse skel--title skel-w80"></div>
+          <div class="skel skel--pulse skel--line skel-w100"></div>
+          <div class="skel skel--pulse skel--line skel-w90"></div>
+          <div class="skel skel--pulse skel--line skel-w60"></div>
+          <div class="skel skel--pulse skel--foot"></div>
+        </article>
+        <article class="skel-feed-card" aria-hidden="true">
+          <div class="skel skel--chip"></div>
+          <div class="skel skel--title skel-w80"></div>
+          <div class="skel skel--line skel-w100"></div>
+          <div class="skel skel--line skel-w90"></div>
+          <div class="skel skel--line skel-w60"></div>
+          <div class="skel skel--foot"></div>
+        </article>
+        <article class="skel-feed-card" aria-hidden="true">
+          <div class="skel skel--chip"></div>
+          <div class="skel skel--title skel-w80"></div>
+          <div class="skel skel--line skel-w100"></div>
+          <div class="skel skel--line skel-w90"></div>
+          <div class="skel skel--line skel-w60"></div>
+          <div class="skel skel--foot"></div>
+        </article>
+      </section>
+      <section id="learn" class="surface" hidden aria-label="Learn"></section>
+      <section id="quiz" class="surface" hidden aria-label="Quiz"></section>
+      <section id="recall" class="surface" hidden aria-label="Recall"></section>
+      <section id="write" class="surface" hidden aria-label="Write"></section>
+      <section id="progress" class="surface" hidden aria-label="Progress"></section>
+      <section id="about" class="surface" hidden aria-label="About">
+        <div class="about-page">
+        <section class="seo-landing">
+        <h1>Bar exam study feed: swipe, quiz, and spaced review</h1>
+        <p>A <strong>bar exam study feed</strong> is a continuous, swipeable stream of short legal rules and quizzes for high-volume retrieval practice. Legaldoomscrolling packages that feed with FSRS review and drill modes.</p>
+        <h2>FAQ</h2>
+        <h3>What is a bar exam study feed?</h3>
+        <p>A bar exam study feed is a continuous stream of short rule cards and quizzes instead of a long PDF outline. Legaldoomscrolling presents bar-exam law in a doomscroll-style feed so you can swipe through rules, take quick quizzes, and track progress.</p>
+        <h3>How does Legaldoomscrolling use FSRS for bar exam review?</h3>
+        <p>Legaldoomscrolling includes an FSRS-based review surface so cards you miss or mark return on a spaced schedule. FSRS here means spaced-repetition scheduling for feed items — not a claim about retention rates or exam scores.</p>
+        <h3>Is Legaldoomscrolling an MBE quiz app?</h3>
+        <p>It includes MBE-style quiz drills inside the feed and related drill modes.</p>
+        <h3>Can I swipe through bar exam flashcards like social media?</h3>
+        <p>Yes — the product’s core metaphor is doomscroll-style swiping through rules and quizzes. That is deliberate UX for high-volume exposure, not a social network. Progress tracking and review modes sit alongside the feed.</p>
+        <h3>How is a study feed different from endless outline PDFs?</h3>
+        <p>A feed forces short, interruptible interactions (one rule or quiz at a time) instead of passive scrolling of dense outlines. Legaldoomscrolling pairs that with quizzes and FSRS review so exposure becomes retrieval practice. No invented efficacy numbers.</p>
+        <h3>Is this for law school quizzes or only the bar?</h3>
+        <p>The product targets bar-exam law and law-school quiz/feed habits. Subject banks are bar-oriented.</p>
+        </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- RIGHT SIDEBAR (wide desktop) -->
+    <aside class="sidebar" aria-label="Secondary">
+      <div class="widget" id="sideTrending"></div>
+      <div class="widget" id="sidePeople"></div>
+    </aside>
+  </div>
+
+  <!-- BOTTOM TAB BAR (mobile) -->
+  <nav class="tabbar" id="tabbar" aria-label="Primary mobile"></nav>
+
+  <!-- account switcher overlay -->
+  <div class="acct-menu" id="acctMenu" role="dialog" aria-label="Switch account"></div>
+
+</body>
+</html>

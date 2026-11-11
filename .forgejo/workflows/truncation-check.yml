@@ -1,0 +1,28 @@
+# Codeberg/Forgejo Actions: fail when feed, card, reply or quiz text is cut off mid-sentence, or when the feed
+# two-line clamp still applies to an expanded or short post body (2026-10-18). Runner labels: https://codeberg.org/actions/meta
+name: Truncation check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  truncation:
+    runs-on: codeberg-tiny
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      # npm ci rejects the current lockfile (it lacks the optional fsevents entry), so install without rewriting it
+      - name: Install dev dependencies
+        run: npm install --no-save --no-audit --no-fund
+
+      - name: Corpus scan and clamp test
+        run: node tests/run-truncation-test.mjs

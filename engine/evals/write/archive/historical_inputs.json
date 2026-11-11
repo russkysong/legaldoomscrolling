@@ -1,0 +1,155 @@
+{
+  "note": "Historical rescoring binds to the complete archived input (facts, reference, rubric, students), not the live fixture filename. Student-text hashes alone are not enough. Hash mismatches must fail loudly. Strict artifact stems must have an explicit binding; they must not fall back to the live file.",
+  "hash_fields": [
+    "id",
+    "fixture_version",
+    "kind",
+    "prompt",
+    "facts",
+    "reference",
+    "library",
+    "rubric",
+    "student_*",
+    "acceptable_alternatives"
+  ],
+  "strict_artifact_stems": [
+    "g1-dev-first-attempt",
+    "g2-dev-first-attempt",
+    "g3-dev-first-attempt",
+    "g4-dev-first-attempt",
+    "g5-dev-first-attempt",
+    "g5-v3-baseline-first-attempt",
+    "g6-dev-first-attempt",
+    "g6c-dev-first-attempt",
+    "g6d-g6c-grounding-first-attempt",
+    "g6d-evidence-first-attempt",
+        "g6e-claim-ids-first-attempt",
+        "g6f-claim-ids-first-attempt",
+        "g6g-unified-comments-first-attempt",
+        "g6h-required-sections-first-attempt",
+        "g6i-source-separation-first-attempt",
+        "g7-extract-then-grade-first-attempt",
+    "write-grade-pilot",
+    "write-grade-pilot-before-quality"
+  ],
+  "bindings": [
+    {
+      "artifact_stems": ["g5-dev-first-attempt"],
+      "fixture": "property_adverse.json",
+      "archive": "archive/property_adverse.g5.json",
+      "fixture_version": "2026-09-10-g5",
+      "complete_input_sha256": "ae285398d69b1b637a7a6a14c8201924633ed7e21dae01f2cfbd0caecda64573"
+    },
+    {
+      "artifact_stems": [
+        "g5-v3-baseline-first-attempt",
+        "g6-dev-first-attempt",
+        "g6c-dev-first-attempt"
+      ],
+      "fixture": "property_adverse.json",
+      "archive": "archive/property_adverse.g5-v3.json",
+      "fixture_version": "2026-09-10-g5-v3",
+      "complete_input_sha256": "a048f0ed79339086f4f0019fd9cf9805c27bc3b8a7e74ffcc98bf589fa546879"
+    },
+    {
+      "artifact_stems": [
+        "g1-dev-first-attempt",
+        "g2-dev-first-attempt",
+        "g3-dev-first-attempt",
+        "g4-dev-first-attempt",
+        "g5-dev-first-attempt",
+        "write-grade-pilot",
+        "write-grade-pilot-before-quality"
+      ],
+      "fixture": "mpt_linden.json",
+      "archive": "archive/mpt_linden.g5.json",
+      "fixture_version": "2026-09-10-g5",
+      "complete_input_sha256": "58372d26b70ed6662c09198243195e397506258689caa02edefe04a99c7dcf4b"
+    },
+    {
+      "artifact_stems": [
+        "g5-v3-baseline-first-attempt",
+        "g6-dev-first-attempt",
+        "g6c-dev-first-attempt"
+      ],
+      "fixture": "mpt_linden.json",
+      "archive": "archive/mpt_linden.g6.json",
+      "fixture_version": "2026-09-10-g6",
+      "complete_input_sha256": "06b5e5b80315aa1b352239518ac64a06bfa021d99833446d3af5720e2d34d3c5"
+    },
+    {
+      "artifact_stems": [
+        "g1-dev-first-attempt",
+        "g2-dev-first-attempt",
+        "g3-dev-first-attempt",
+        "g4-dev-first-attempt"
+      ],
+      "fixture": "contracts_mailbox.json",
+      "archive": "archive/contracts_mailbox.v1.json",
+      "fixture_version": "2026-09-10-v1",
+      "complete_input_sha256": "8e13dc6b8d2a2f1331d1f6ea6511ab1e7b080b387f03a9bdf3bcf3abccd74e4a"
+    },
+    {
+      "artifact_stems": [
+        "g1-dev-first-attempt",
+        "g2-dev-first-attempt",
+        "g3-dev-first-attempt",
+        "g4-dev-first-attempt"
+      ],
+      "fixture": "torts_battery_long.json",
+      "archive": "archive/torts_battery_long.g4.json",
+      "fixture_version": "2026-09-10-g4",
+      "complete_input_sha256": "3eb6da082c63e5a179a300aac4d81342d6ff7fff89855ae3bb6fe79a8ff2bce6"
+    },
+    {
+      "artifact_stems": [
+        "g4-dev-first-attempt",
+        "write-grade-pilot",
+        "write-grade-pilot-before-quality"
+      ],
+      "fixture": "family_layers.json",
+      "archive": "archive/family_layers.g4.json",
+      "fixture_version": "2026-09-10-g4",
+      "complete_input_sha256": "d1f07413efcf6bc73fcac416910e1f78fb80f4d2a14cf990cf60d9936752707e"
+    },
+    {
+      "artifact_stems": ["g4-dev-first-attempt"],
+      "fixture": "crim_larceny.json",
+      "archive": "archive/crim_larceny.g4.json",
+      "fixture_version": "2026-09-10-g4",
+      "complete_input_sha256": "936e9b07099f7a8624cc88a940e0fd949341be1aea13829d357d94a1621b48e9"
+    },
+    {
+      "artifact_stems": [
+        "g6d-g6c-grounding-first-attempt",
+        "g6d-evidence-first-attempt",
+        "g6e-claim-ids-first-attempt",
+        "g6f-claim-ids-first-attempt",
+        "g6g-unified-comments-first-attempt",
+        "g6h-required-sections-first-attempt",
+        "g6i-source-separation-first-attempt",
+        "g7-extract-then-grade-first-attempt"
+      ],
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "fixture_version": "2026-09-11-g6d",
+      "complete_input_sha256": "7d67f6b8ed6d626e8f8323d2f59789f0194baf73f058681b2396dfa226252a5c"
+    },
+    {
+      "artifact_stems": [
+        "g6d-g6c-grounding-first-attempt",
+        "g6d-evidence-first-attempt",
+        "g6e-claim-ids-first-attempt",
+        "g6f-claim-ids-first-attempt",
+        "g6g-unified-comments-first-attempt",
+        "g6h-required-sections-first-attempt",
+        "g6i-source-separation-first-attempt",
+        "g7-extract-then-grade-first-attempt"
+      ],
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "fixture_version": "2026-09-11-g6d",
+      "complete_input_sha256": "59a1e0d44d9bcbe6e0445c8f1dfde9b5157018411c729c26de21db67f1266a7a"
+    }
+  ]
+}

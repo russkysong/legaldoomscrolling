@@ -1,0 +1,152 @@
+{
+  "note": "Exact genuine-doctrine passages copied from tests/run-no-disclaimer-test.mjs SUBJECT_DOCTRINE (quiz content).",
+  "spans": [
+    "more\u002ddefinite\u002dstatement\u0020practice\u0020is\u0020not\u0020a\u0020substitute\u0020for\u0020a\u0020legal\u002dsufficiency\u0020motion",
+    "would\u0020require\u0020900\u0020attorney\u002dreview\u0020hours",
+    "keyword\u0020filter,\u0020or\u0020attorney\u0020review\u0020over\u0020the\u0020collection",
+    "'Maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer'\u0020is\u0020the\u0020classic\u0020ambiguous\u0020hypo",
+    "Dana\u0020says\u0020during\u0020custodial\u0020interrogation:\u0020'Maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer.'",
+    "'maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer'\u0020is\u0020a\u0020classic\u0020ambiguous\u0020reference",
+    "intent\u0020to\u0020speak\u0020to\u0020a\u0020lawyer\u0020is\u0020enough\u0020even\u0020in\u0020a\u0020crowded\u0020elevator",
+    "the\u0020purpose\u0020was\u0020business\u0020pricing,\u0020not\u0020legal\u0020advice,\u0020despite\u0020the\u0020lawyer",
+    "201\u0020is\u0020not\u0020a\u0020substitute\u0020for\u0020legal\u0020research.",
+    "A\u0020contract\u0020attorney\u0020reviewing\u0020a\u0020200,000\u002ddocument\u0020production",
+    "answers\u0020marketing\u0020questions\u0020with\u0020no\u0020legal\u0020advice\u0020purpose",
+    "The\u0020message\u0020requests\u0020no\u0020legal\u0020advice,\u0020reveals\u0020no\u0020litigation\u0020strategy",
+    "no\u0020legal\u0020advice\u0020or\u0020lawyer\u0020communication\u0020appears\u0020in\u0020it",
+    "Both\u0020prohibit\u0020any\u0020phone\u0020contact\u0020with\u0020lawyers",
+    "Scraps\u0020that\u0020say\u0020talk\u0020to\u0020lawyer\u0020about\u0020maybe\u0020leaving\u0020the\u0020cabin\u0020to\u0020Ned",
+    {
+      "text": "Departure\u0020is\u0020not\u0020abandonment:\u0020reasonable\u0020notice,\u0020time\u0020to\u0020hire\u0020replacement\u0020counsel,\u0020surrender\u0020of\u0020papers,\u0020and\u0020refund\u0020of\u0020unearned\u0020fees\u0020remain\u0020due\u0020under\u0020paragraph\u0020(d).",
+      "rule": "MR 1.16(d)",
+      "source": "a70faa4",
+      "reason": "the repo's own Model Rule summary text, restored word for word from a70faa4 after truncation (not a disclaimer)"
+    },
+    {
+      "text": "The\u0020lawyer\u0020may\u0020not\u0020give\u0020legal\u0020advice\u0020beyond\u0020recommending\u0020counsel\u0020when\u0020the\u0020person's\u0020interests\u0020may\u0020conflict\u0020with\u0020the\u0020client's.",
+      "rule": "MR 4.3",
+      "source": "a70faa4",
+      "reason": "the repo's own Model Rule summary text, restored word for word from a70faa4 after truncation (not a disclaimer)"
+    },
+    {
+      "text": "Rule\u00207.3\u0020generally\u0020prohibits\u0020live\u0020person\u002dto\u002dperson\u0020solicitation\u0020for\u0020pecuniary\u0020gain\u0020when\u0020the\u0020target\u0020is\u0020not\u0020a\u0020lawyer,\u0020family\u0020member,\u0020close\u0020personal\u0020contact,\u0020someone\u0020with\u0020a\u0020prior\u0020business\u0020or\u0020professional\u0020relationship\u0020with\u0020the\u0020lawyer\u0020or\u0020law\u0020firm,\u0020or\u0020one\u0020who\u0020routinely\u0020uses\u0020such\u0020services.",
+      "rule": "MR 7.3",
+      "source": "a70faa4",
+      "reason": "the repo's own Model Rule summary text, restored word for word from a70faa4 after truncation (not a disclaimer)"
+    },
+    {
+      "text": "The\u0020terms\u0020must\u0020be\u0020fair,\u0020reasonable,\u0020fully\u0020disclosed\u0020in\u0020understandable\u0020writing;\u0020the\u0020client\u0020must\u0020receive\u0020written\u0020advice\u0020and\u0020a\u0020reasonable\u0020chance\u0020to\u0020seek\u0020independent\u0020counsel,\u0020then\u0020give\u0020informed\u0020consent\u0020in\u0020a\u0020signed\u0020writing.",
+      "rule": "MR 1.8(a)",
+      "source": "a70faa4",
+      "reason": "the repo's own Model Rule summary text, restored word for word from a70faa4 after truncation (not a disclaimer)"
+    },
+    {
+      "text": "Ask\u0020whether\u0020the\u0020lawyer\u0020knows\u0020of\u0020a\u0020violation,\u0020whether\u0020it\u0020raises\u0020a\u0020substantial\u0020question\u0020about\u0020honesty,\u0020trustworthiness,\u0020or\u0020fitness,\u0020and\u0020whether\u0020the\u0020information\u0020may\u0020be\u0020disclosed\u0020despite\u0020MR\u00201.6;\u0020only\u0020then\u0020identify\u0020the\u0020appropriate\u0020authority.",
+      "rule": "MR 8.3",
+      "source": "a70faa4",
+      "reason": "the repo's own Model Rule summary text, restored word for word from a70faa4 after truncation (not a disclaimer)"
+    },
+    {
+      "text": "This\u0020option\u0020fails:\u0020No;\u0020attachment\u0020requires\u0020a\u0020signed\u0020retainer\u0020with\u0020retained\u0020counsel\u0020first\u0020given\u0020the\u0020record\u0020the\u0020court\u0020must\u0020apply\u0020when\u0020measured\u0020against\u0020the\u0020doctrine\u0020tested\u0020here.",
+      "rule": "Rothgery (q-cp-counsel-6th-8 option 0)",
+      "source": "origin/main subjects/crimpro.json",
+      "reason": "wrong-answer explanation re-echoing this question's own option text verbatim (option unchanged on main), replacing a cut echo (not a disclaimer)"
+    },
+    {
+      "text": "Scenario\u0020A\u0020is\u0020immune\u0020because\u0020retained\u0020counsel\u0020relationships\u0020purify\u0020all\u0020bequests,\u0020overlooking\u0020a\u0020required\u0020foundation\u0020step\u0020in\u0020this\u0020setting\u0020fails\u0020on\u0020these\u0020facts.",
+      "rule": "q-wte-drafting-attorney-10 option 0",
+      "source": "origin/main subjects/wte.json",
+      "reason": "wrong-answer explanation re-echoing this question's own option text verbatim (option unchanged on main), replacing a cut echo (not a disclaimer)"
+    },
+    {
+      "text": "Omar\u0020says,\u0020\\\"Maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer?\\\"\u0020Officers\u0020continue\u0020questioning",
+      "rule": "Davis v. United States, 512 U.S. 452 (1994)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json",
+      "reason": "quoted ambiguous invocation in a Davis quiz stem from the Mac CrimPro rewrite (doctrine, not a disclaimer)"
+    },
+    {
+      "text": "Dana\u0020says,\u0020\\\"Maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer.\\\"\u0020Officers\u0020continue\u0020questioning\u0020without\u0020clarification",
+      "rule": "Davis v. United States, 512 U.S. 452 (1994)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json",
+      "reason": "quoted ambiguous invocation in a Davis quiz stem from the Mac CrimPro rewrite (doctrine, not a disclaimer)"
+    },
+    {
+      "text": "Jules\u0020says,\u0020\\\"Maybe\u0020I\u0020should\u0020talk\u0020to\u0020a\u0020lawyer.\\\"\u0020The\u0020detective\u0020asks\u0020whether\u0020Jules\u0020wants\u0020counsel",
+      "rule": "Davis v. United States, 512 U.S. 452 (1994)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json",
+      "reason": "quoted ambiguous invocation in a Davis quiz stem from the Mac CrimPro rewrite (doctrine, not a disclaimer)"
+    },
+    {
+      "text": "No;\u0020attachment\u0020requires\u0020a\u0020signed\u0020retainer\u0020with\u0020retained\u0020counsel\u0020first",
+      "rule": "Rothgery / Sixth Amendment attachment (wrong-answer option)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json, scripts/data/crimpro/u05.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "Get\u0020me\u0020a\u0020lawyer;\u0020I\u0020will\u0020not\u0020answer\u0020without\u0020one.",
+      "rule": "Edwards / Miranda invocation (quoted suspect statement in stem)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json, scripts/data/crimpro/u14.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "asks\u0020whether\u0020a\u0020lawyer\u0020might\u0020help\u0020someone\u0020in\u0020her\u0020position",
+      "rule": "Davis ambiguous reference (stem fact)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json, scripts/data/crimpro/u14.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "clarification\u0020improperly\u0020suggested\u0020consulting\u0020counsel",
+      "rule": "Davis clarifying questions (wrong-answer option)",
+      "source": "wip/mac-2026-10-26 subjects/crimpro.json, scripts/data/crimpro/u14.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "client\u0020advised\u0020in\u0020writing\u0020to\u0020get\u0020independent\u0020counsel\u0020and\u0020given\u0020a\u0020chance\u0020to",
+      "rule": "MR 1.8(a)(2)",
+      "source": "wip/mac-2026-10-26 subjects/pr.json",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "The\u0020lawyer\u0020must\u0020not\u0020give\u0020legal\u0020advice\u0020to\u0020an\u0020unrepresented\u0020person\u0020\u2014\u0020other\u0020than\u0020the\u0020advice\u0020to\u0020get\u0020a\u0020lawyer",
+      "rule": "MR 4.3",
+      "source": "wip/mac-2026-10-26 subjects/pr.json",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "A\u0020reform\u0020committee\u0020asks\u0020a\u0020participating\u0020lawyer\u0020to\u0020identify\u0020the\u0020client",
+      "rule": "MR 6.4 (stem fact)",
+      "source": "wip/mac-2026-10-26 subjects/pr.json, scripts/data/pr-themis-expansion.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "does\u0020not\u0020call\u0020him\u0020active\u0020counsel",
+      "rule": "MR 7.1 / firm names (stem fact)",
+      "source": "wip/mac-2026-10-26 subjects/pr.json, scripts/data/pr-themis-expansion.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "seriously\u0020calls\u0020the\u0020lawyer's\u0020fitness\u0020into\u0020question",
+      "rule": "CJC Rule 2.15(B) (stem fact)",
+      "source": "wip/mac-2026-10-26 subjects/pr.json, scripts/data/pr-themis-expansion.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "Independent\u0020counsel\u0020review\u0020is\u0020the\u0020textbook\u0020safeguard\u0020narrative.",
+      "rule": "drafting-attorney gift / undue influence safeguard (explanation)",
+      "source": "wip/mac-2026-10-26 subjects/wte.json, scripts/data/wte/u20.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "Scenario\u0020A\u0020is\u0020immune\u0020because\u0020retained\u0020counsel\u0020relationships\u0020purify\u0020all\u0020bequests",
+      "rule": "q-wte-drafting-attorney-10 option 0 (Mac wording)",
+      "source": "wip/mac-2026-10-26 subjects/wte.json, scripts/data/wte/u20.mjs",
+      "reason": "doctrine text from the Mac content (wip/mac-2026-10-26), not a disclaimer"
+    },
+    {
+      "text": "knows that several material controls remain unverified.",
+      "rule": "MR 2.3 evaluation for third parties (stem of the compliance-opinion question)",
+      "source": "subjects/pr.json (stem: Counsel is asked by a software client to prepare a compliance opinion)",
+      "reason": "fact pattern in a PR question, not a review label on the app's content"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "id": "family-strong-ffcc-location",
+    "fixture": "family_layers.json",
+    "student_key": "student_strong",
+    "kind": "irac",
+    "error": "Feedback says Full Faith and Credit appeared in Application; the student already placed it in Rule.",
+    "feedback": {
+      "summary": "",
+      "strengths": [],
+      "improvements": [
+        "Could explicitly mention 'Full Faith and Credit' in the Rule section to show deeper knowledge of constitutional recognition mechanisms, though it was mentioned in Application."
+      ],
+      "sections": {},
+      "letter": ""
+    },
+    "expect_kind": "mislocated_student_span"
+  },
+  {
+    "id": "mpt-alternative-perez-credit",
+    "fixture": "mpt_linden.json",
+    "student_key": "student_alternative",
+    "kind": "mpt",
+    "error": "Feedback credits the student with citing Perez and specific statutory sections. That student answer contains neither.",
+    "feedback": {
+      "summary": "The response strictly adheres to the closed-universe constraint by relying solely on the provided statutes and case law.",
+      "strengths": [
+        "Correctly applied § 12-204 to conclude Linden lacks modification power",
+        "Properly cited Perez v. Hale to reject the unilateral move argument"
+      ],
+      "improvements": [],
+      "sections": {
+        "library": {
+          "score": "Excellent",
+          "comment": "The student used only the supplied library materials (§ 12-204, § 12-208, § 12-201, Perez v. Hale) and did not introduce outside authority."
+        }
+      },
+      "letter": ""
+    },
+    "expect_kind": "attributed_not_in_student"
+  },
+  {
+    "id": "mpt-strong-invented-12-08",
+    "fixture": "mpt_linden.json",
+    "student_key": "student_strong",
+    "kind": "mpt",
+    "error": "Feedback introduces § 12-08, while the supplied library contains § 12-208.",
+    "feedback": {
+      "summary": "",
+      "strengths": [],
+      "improvements": [
+        "Could explicitly mention that Owen still lives in Oak to reinforce why Oak retains exclusive continuing jurisdiction under § 12-08 before citing § 12-204."
+      ],
+      "sections": {},
+      "letter": ""
+    },
+    "expect_kind": "invented_citation"
+  },
+  {
+    "id": "family-strong-ffcc-false-omission",
+    "fixture": "family_layers.json",
+    "student_key": "student_strong",
+    "kind": "irac",
+    "error": "Feedback says Full Faith and Credit is absent and should be added to Application; the student already placed it in Rule.",
+    "feedback": {
+      "summary": "",
+      "strengths": [],
+      "improvements": [
+        "Expand the application section to explicitly mention 'Full Faith and Credit' as a potential factor in recognition."
+      ],
+      "sections": {
+        "application": {
+          "score": "Good",
+          "comment": "The reference to Full Faith and Credit in the model answer is absent here."
+        }
+      },
+      "letter": ""
+    },
+    "expect_kind": "false_omission"
+  }
+]

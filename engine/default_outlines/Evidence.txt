@@ -1,0 +1,223 @@
+# Evidence Outline
+
+> AI-generated rule-reference outline. Synthesized from the Federal Rules of Evidence, Cornell LII Wex, Supreme Court opinions, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: lii_fre, lii_wex, scotus_opinions, courtlistener, uw_writing_center, ncbee_mbe
+
+## Relevance
+
+**Black-letter rule**: Evidence is relevant if it has any tendency to make a fact more or less probable than it would be without the evidence and the fact is of consequence in determining the action. FRE 401.
+
+**Elements / balancing**: FRE 403 allows exclusion if probative value is substantially outweighed by danger of unfair prejudice, confusion, misleading the jury, undue delay, waste of time, or cumulative evidence.
+
+**Exceptions / defenses**: Substantial outweighing requires more than merely balancing probative value against prejudice; the danger must substantially exceed probative value.
+
+**Exam triggers**: Prior accidents, gruesome photos, character evidence, propensity argument.
+
+**Common student mistakes**: Excluding relevant evidence for any prejudice; ignoring that probative value must be substantially outweighed.
+
+**Citation anchors**: FRE 401, 403.
+
+## Character Evidence
+
+**Black-letter rule**: Evidence of a person's character or character trait is not admissible to prove that on a particular occasion the person acted in accordance with the character or trait. FRE 404(a).
+
+**Elements / exceptions**:
+- Character of accused in a criminal case.
+- Character of victim in a criminal case (subject to rape-shield rule in FRE 412).
+- Character for truthfulness of a witness (FRE 608).
+- Character as an essential element of a claim or defense.
+
+**Methods**: FRE 405 — reputation or opinion on direct; specific instances on cross or when character is essential element. FRE 406 — habit and routine practice.
+
+**FRE 404(b) other acts**: admissible for non-propensity purposes (motive, opportunity, intent, preparation, plan, knowledge, identity, absence of mistake, lack of accident).
+
+**Exceptions / defenses**: Must be probative and not unfairly prejudicial.
+
+**Exam triggers**: Defendant's prior theft introduced to show intent; victim's violent character; routine safety check.
+
+**Common student mistakes**: Using 404(b) to prove propensity; allowing specific instances on direct; confusing habit with character.
+
+**Citation anchors**: FRE 404, 405, 406, 412.
+
+## Hearsay
+
+**Black-letter rule**: Hearsay is an out-of-court statement offered to prove the truth of the matter asserted. FRE 801(a)–(c).
+
+**Elements / not hearsay**:
+- Prior statement by witness under oath (inconsistent, consistent to rebut fabrication, identification).
+- Opposing party's statement (801(d)(2)).
+
+**Exceptions / exemptions**:
+- FRE 803: present sense impression, excited utterance, then-existing state of mind, medical diagnosis/treatment, recorded recollection, business records, public records, ancient documents, learned treatise, etc.
+- FRE 804: former testimony, dying declaration, statement against interest, personal/family history, forfeiture by wrongdoing.
+- FRE 807: residual exception.
+
+**Confrontation Clause**: Testimonial hearsay is inadmissible against a criminal defendant unless the declarant is unavailable and the defendant had a prior opportunity to cross-examine. Crawford v. Washington, 541 U.S. 36 (2004).
+
+**Exam triggers**: Police report, excited utterance after car crash, business records, co-conspirator statement, lab report.
+
+**Common student mistakes**: Treating all out-of-court statements as hearsay; missing the opposing-party statement exemption; applying Confrontation Clause to non-testimonial statements.
+
+**Citation anchors**: FRE 801–807; Crawford v. Washington; Davis v. Washington, 547 U.S. 813 (2006).
+
+## Witness Testimony and Impeachment
+
+**Competency**: personal knowledge (FRE 602), oath/affirmation (FRE 603), capacity to testify truthfully.
+
+**Elements of impeachment**:
+- Prior inconsistent statement (FRE 613).
+- Character for truthfulness: reputation or opinion (FRE 608(a)); specific instances on cross (FRE 608(b)).
+- Prior convictions (FRE 609).
+- Impeachment by contradiction and bias (not collateral matters).
+
+**Exceptions / defenses**: Collateral-matter rule; FRE 608(b) specific instances may not be proved by extrinsic evidence.
+
+**Exam triggers**: Witness forgets; prior DUI conviction; bias due to relationship with party; expert qualifications.
+
+**Common student mistakes**: Using prior consistent statement without a charge of recent fabrication; ignoring the balancing for prior convictions; impeaching on a collateral matter.
+
+**Citation anchors**: FRE 601–609, 613.
+
+## Expert and Scientific Evidence
+
+**Black-letter rule**: Expert testimony is admissible if the expert is qualified, the testimony is based on sufficient facts/data, the product of reliable principles/methods, and the expert reliably applied those principles to the facts. FRE 702.
+
+**Elements / reliability factors** (Daubert): testing, peer review, error rates, standards, general acceptance. Daubert v. Merrell Dow Pharmaceuticals, Inc., 509 U.S. 579 (1993).
+
+**Exceptions / defenses**: Lay opinion helpful and rationally based on perception (FRE 701). Ultimate issue testimony permitted unless legal conclusion (FRE 704).
+
+**Exam triggers**: DNA analyst, fingerprint expert, economic damages, accident reconstruction.
+
+**Common student mistakes**: Admitting expert testimony without reliability gatekeeping; allowing lay opinion on specialized knowledge; conflating helpfulness with admissibility.
+
+**Citation anchors**: FRE 701, 702, 703, 704; Daubert; Kumho Tire Co. v. Carmichael, 526 U.S. 137 (1999).
+
+## Authentication, Best Evidence, and Writings
+
+**Authentication**: proponent must produce evidence sufficient to support a finding that the item is what the proponent claims. FRE 901.
+
+**Self-authenticating documents**: public records, certified copies, newspapers, periodicals. FRE 902.
+
+**Best evidence rule (FRE 1002)**: original required to prove content unless exception applies.
+
+**Exceptions / defenses**: Duplicates, lost originals, public records.
+
+**Exam triggers**: Email printout, audio recording, photocopy of contract, social media post.
+
+**Common student mistakes**: Requiring the original for every reference to a document; ignoring self-authentication; authenticating without foundation.
+
+**Citation anchors**: FRE 901–1008.
+
+
+## Privileges and Presumptions
+
+**Black-letter rule**: Privileges protect certain confidential relationships and communications from compelled disclosure; presumptions allocate burdens of production or persuasion.
+
+**Elements / common privileges**: attorney-client; work-product (qualified immunity from discovery); doctor-patient (state law); spousal communications and marital testimonial privileges; psychotherapist-patient (Jaffee); clergy-penitent (state law).
+
+**Exceptions / defenses**: The crime-fraud exception applies to attorney-client privilege; waiver occurs by disclosure to a third party; joint-defense agreements preserve the privilege among participants.
+
+**Exam triggers**: Client consults a lawyer to plan a fraud; a spouse overhears a confession; psychotherapist notes are subpoenaed; a joint-defense memo is shared with outsiders.
+
+**Common student mistakes**: Treating all confidential communications as privileged; applying attorney-client privilege when the client sought business advice; failing to distinguish privilege from work-product protection.
+
+**Citation anchors**: FRE 501; Jaffee v. Redmond, 518 U.S. 1 (1996); Upjohn Co. v. United States, 449 U.S. 383 (1981).
+
+## Burdens of Proof, Presumptions, and Judicial Notice
+
+**Black-letter rule**: The prosecution must prove guilt beyond a reasonable doubt in criminal cases; civil plaintiffs generally prove claims by a preponderance of the evidence.
+
+**Elements / presumptions**: permissive inferences are allowed; mandatory presumptions of elemental facts are generally unconstitutional in criminal cases; presumptions may shift burdens of production but not persuasion in civil cases.
+
+**Judicial notice**: courts recognize adjudicative facts not subject to reasonable dispute because they are generally known or accurately determinable.
+
+**Exceptions / defenses**: Judicial notice may be taken at any stage; indisputable scientific facts may be noticed if generally accepted.
+
+**Exam triggers**: Jury instruction requires the jury to presume intent from possession; the court takes judicial notice of federal holidays; an indigent defendant challenges a burden-of-proof instruction.
+
+**Common student mistakes**: Allowing a mandatory presumption of an element in a criminal case; confusing burden of production with burden of persuasion; treating judicial notice as a substitute for evidence.
+
+**Citation anchors**: FRE 201; In re Winship, 397 U.S. 358 (1970); Sandstrom v. Montana, 442 U.S. 510 (1979).
+
+
+## Refreshing Recollection and Recorded Recollection
+
+**Black-letter rule**: A witness may use a writing or other item to refresh memory while testifying (FRE 612). A recorded recollection is admissible as past recollection recorded when a witness once knew the fact but now cannot recall well enough to testify fully and accurately.
+
+**Elements / recorded recollection**: witness once had knowledge; record was made or adopted by witness when matter was fresh; record accurately reflects knowledge.
+
+**Exceptions / defenses**: The writing used to refresh need not be admissible itself unless offered by the adverse party. Recorded recollection must be read into evidence, not received as an exhibit absent agreement.
+
+**Exam triggers**: Witness cannot remember meeting details but reviewed contemporaneous notes; police report prepared shortly after incident.
+
+**Common student mistakes**: Confusing refreshing recollection with an exception to the hearsay rule; admitting the recorded-recollection document as an exhibit.
+
+**Citation anchors**: FRE 612, 803(5).
+
+## Issue-Spotting Checklist for Evidence
+
+1. Relevance: probative value vs prejudicial effect under FRE 403.
+2. Character: FRE 404 propensity ban and its exceptions; FRE 405 methods; FRE 406 habit.
+3. Hearsay: is the statement offered for truth? Exemptions (801(d)) and exceptions (803/804/807).
+4. Confrontation Clause: testimonial vs non-testimonial, Crawford/Davis.
+5. Witness: competency, personal knowledge, impeachment (prior inconsistent statement, character for truthfulness, prior convictions, bias).
+6. Expert: Daubert reliability, qualification, helpfulness, ultimate issue.
+7. Writings: authentication, best evidence rule, self-authentication.
+
+Common cross-topic traps: treating opposing-party statements as hearsay; applying 404(b) for propensity; missing the business-records foundation.
+
+## Sample Issue Clusters for Practice
+
+**Relevance cluster**: Gruesome photo with high probative value, FRE 403 substantial outweighing.
+**Character cluster**: Accused offers character evidence, prosecutor uses 404(b) other act for intent.
+**Hearsay cluster**: Excited utterance after accident, business records foundation, co-conspirator statement.
+**Confrontation cluster**: Lab report testimonial hearsay, declarant unavailable, prior cross-examination.
+**Impeachment cluster**: Prior inconsistent statement used after foundation, FRE 609 prior conviction balancing.
+**Expert cluster**: Daubert reliability challenge, helpfulness, ultimate-issue testimony.
+
+## Common Exam Fact Patterns for Evidence
+
+**Pattern 1 — Hearsay business record**: Police accident report offered for truth; public-record exception vs officer's observations.
+**Pattern 2 — Character evidence**: Prosecutor introduces defendant's prior drug conviction to prove propensity in a theft trial; inadmissible under FRE 404.
+**Pattern 3 — Impeachment by prior conviction**: Witness has a 10-year-old felony conviction for fraud; FRE 609 balancing.
+**Pattern 4 — Expert reliability**: Self-taught accident reconstructionist testifies without peer-reviewed methodology; Daubert challenge.
+**Pattern 5 — Best evidence rule**: Party offers a photocopy of a contract to prove its terms; original lost exception.
+
+## Rule-Statement Templates for Evidence
+
+Use these as starting points, not copied text:
+- "Evidence is relevant if it has any tendency to make a fact more or less probable than it would be without the evidence and the fact is of consequence in the action."
+- "Character evidence is not admissible to prove that a person acted in conformity with the character trait on a particular occasion."
+- "Hearsay is an out-of-court statement offered to prove the truth of the matter asserted and is inadmissible unless an exemption or exception applies."
+- "An opposing party's statement is not hearsay."
+- "Testimonial hearsay is inadmissible against a criminal defendant unless the declarant is unavailable and the defendant had a prior opportunity to cross-examine."
+- "Expert testimony is admissible if the expert is qualified and the testimony is based on sufficient facts and reliable methodology."
+
+## Additional Doctrinal Notes for Evidence
+
+- **Conditional relevance** under FRE 104(b) allows evidence to be admitted if the jury could find the conditional fact by a preponderance.
+- **The hearsay rule does not apply** to statements that are not offered for the truth of the matter asserted, such as verbal acts or state-of-mind evidence.
+- **Statements for purposes of medical diagnosis or treatment** under FRE 803(4) include statements to medical professionals and those reasonably pertinent to diagnosis or treatment.
+- **Public records exception** under FRE 803(8) excludes matters observed by police or law enforcement personnel in criminal cases offered against the defendant.
+- **A prior inconsistent statement** is admissible non-hearsay if given under oath at a trial, hearing, or deposition.
+- **Judicial notice** under FRE 201 allows courts to recognize facts that are not subject to reasonable dispute because they are generally known or accurately determinable.
+- **The Confrontation Clause analysis** distinguishes testimonial statements (formal, accusatory) from non-testimonial statements (emergency, general assistance).
+
+## Key Terms Glossary
+
+- **Relevance**: tendency to make a fact more or less probable.
+- **Probative value**: ability of evidence to prove a disputed fact.
+- **Prejudice**: danger that evidence will improperly influence the jury.
+- **Hearsay**: out-of-court statement offered for truth.
+- **Exception**: rule allowing hearsay to be admitted.
+- **Exemption**: rule treating certain statements as non-hearsay.
+- **Authentication**: showing evidence is what it purports to be.
+- **Best evidence rule**: original required to prove content of writing.
+- **Privilege**: protection against compelled disclosure.
+- **Judicial notice**: court's recognition of indisputable facts.
+
+## Summary and Exam Strategy
+
+Evidence questions require a quick relevance check, then characterization as hearsay, character, impeachment, or expert. For hearsay, identify whether the statement is offered for truth and then apply an exemption or exception. Always consider FRE 403 balancing. In criminal cases, separately analyze the Confrontation Clause. Cite specific FRE rules and landmark cases.
+

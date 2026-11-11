@@ -1,0 +1,53 @@
+{
+  "target": {
+    "total": 60,
+    "development": 36,
+    "holdout": 24
+  },
+  "batch": 1,
+  "origin_default": "ai_authored_awaiting_human",
+  "cases": [
+    {
+      "file": "family_layers.json",
+      "split": "development",
+      "kind": "irac",
+      "covers": ["valid_alternative", "missing_elements", "false_quotation_eval"]
+    },
+    {
+      "file": "mpt_linden.json",
+      "split": "development",
+      "kind": "mpt",
+      "covers": ["outside_library", "paraphrase_without_cite", "closed_universe"]
+    },
+    {
+      "file": "contracts_mailbox.json",
+      "split": "development",
+      "kind": "irac",
+      "covers": ["paraphrase_without_citation", "valid_alternative"]
+    },
+    {
+      "file": "torts_battery_long.json",
+      "split": "development",
+      "kind": "irac",
+      "covers": ["longer_essay"]
+    },
+    {
+      "file": "crim_larceny.json",
+      "split": "development",
+      "kind": "irac",
+      "covers": ["fresh_wording", "missing_elements"]
+    },
+    {
+      "file": "property_adverse.json",
+      "split": "development",
+      "kind": "irac",
+      "covers": ["valid_paraphrase", "missing_elements", "wrong_material_fact"]
+    },
+    {
+      "file": "holdout/contracts_consideration.json",
+      "split": "holdout",
+      "kind": "irac",
+      "covers": ["missing_elements"]
+    }
+  ]
+}

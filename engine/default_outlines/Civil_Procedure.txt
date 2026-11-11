@@ -1,0 +1,222 @@
+# Civil Procedure Outline
+
+> AI-generated rule-reference outline. Synthesized from public sources including the Federal Rules of Civil Procedure, 28 U.S.C., Cornell LII, the Federal Judicial Center, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: lii_frcp, usc_title_28, fjc_civpro, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Personal Jurisdiction
+
+**Black-letter rule**: A court may exercise personal jurisdiction over a defendant only if the defendant has sufficient minimum contacts with the forum such that exercising jurisdiction does not offend traditional notions of fair play and substantial justice.
+
+**Elements / types**:
+1. **In rem**: jurisdiction over property located in the forum.
+2. **In personam**: jurisdiction over the person.
+3. **Quasi in rem**: jurisdiction over property used to satisfy a personal claim.
+
+**Specific jurisdiction**: arises from the defendant's forum-related activities.
+
+**General jurisdiction**: continuous and systematic contacts render the defendant essentially at home in the forum. Daimler AG v. Bauman, 571 U.S. 117 (2014).
+
+**Exceptions / defenses**: Notice and opportunity to be heard required. Mullane v. Central Hanover Bank & Trust Co., 339 U.S. 306 (1950).
+
+**Exam triggers**: Out-of-state corporation sells one product in forum; internet contact; driver from another state has accident in forum; corporation sued anywhere it is "at home".
+
+**Common student mistakes**: Equating physical presence with general jurisdiction; ignoring the reasonableness/fairness prong; applying in rem to personal claims.
+
+**Citation anchors**: FRCP 4; International Shoe Co. v. Washington, 326 U.S. 310 (1945); Daimler AG v. Bauman.
+
+## Subject-Matter Jurisdiction
+
+**Black-letter rule**: Federal courts are courts of limited jurisdiction; they hear only cases authorized by the Constitution and Congress.
+
+**Elements / categories**:
+1. **Federal question**: 28 U.S.C. § 1331.
+2. **Diversity jurisdiction**: 28 U.S.C. § 1332 — complete diversity and amount in controversy exceeds $75,000.
+
+**Elements of diversity**: citizenship of individuals (domicile), corporations (incorporation and principal place of business), amount in controversy.
+
+**Exceptions / related doctrines**:
+- Supplemental jurisdiction: 28 U.S.C. § 1367.
+- Removal jurisdiction: 28 U.S.C. § 1441.
+
+**Exam triggers**: P sues D for state-law breach of contract and federal civil rights claim; corporation's PPB dispute; plaintiff and defendant from same state; joinder destroys diversity.
+
+**Common student mistakes**: Allowing diversity when any plaintiff and defendant share citizenship; ignoring supplemental jurisdiction exceptions; removing a case without proper basis.
+
+**Citation anchors**: 28 U.S.C. § 1331, § 1332, § 1367, § 1441; Hertz Corp. v. Friend, 559 U.S. 77 (2010).
+
+## Venue and Transfer
+
+**Black-letter rule**: Venue is proper in the judicial district where any defendant resides, where a substantial part of events occurred, or where property is located. 28 U.S.C. § 1391.
+
+**Elements / limits**:
+- Residency: individuals reside in district of domicile; corporations reside in any district where subject to personal jurisdiction.
+- Forum non conveniens dismissal in favor of more appropriate foreign forum.
+- Transfer under § 1404(a) within federal system.
+
+**Exceptions**: Removal cases; fallback venue when no district is proper.
+
+**Exam triggers**: Accident in District A, plaintiff files in District B; all defendants from different districts; foreign corporation seeks forum non conveniens.
+
+**Common student mistakes**: Confusing venue with personal jurisdiction; ignoring the fallback provision of § 1391(b)(3); transferring to a state court under § 1404(a).
+
+**Citation anchors**: 28 U.S.C. § 1391, § 1404, § 1406.
+
+## Pleadings
+
+**Black-letter rule**: Pleadings must give fair notice of the claims or defenses. FRCP 8(a) requires a short and plain statement of the claim showing entitlement to relief, including factual allegations plausible on their face.
+
+**Elements of a complaint**: jurisdiction, claim, demand for relief.
+
+**Elements of an answer**: admit, deny, or lack of knowledge; raise affirmative defenses.
+
+**Exceptions / amendments**: Amendments freely granted under FRCP 15(a). Relation-back doctrine. Rule 11 sanctions.
+
+**Exam triggers**: Vague complaint dismissed under Iqbal; late amendment; relation-back when new defendant named after limitations period.
+
+**Common student mistakes**: Pleading legal conclusions without factual support; conflating notice pleading with plausibility pleading; missing relation-back requirements.
+
+**Citation anchors**: FRCP 8, 9, 11, 12, 15; Bell Atlantic Corp. v. Twombly, 550 U.S. 544 (2007); Ashcroft v. Iqbal, 556 U.S. 662 (2009).
+
+## Discovery
+
+**Black-letter rule**: Parties may obtain discovery regarding any nonprivileged matter relevant to any party's claim or defense and proportional to the needs of the case. FRCP 26(b)(1).
+
+**Elements / scope limits**: proportionality factors, privilege (attorney-client, work product), trial-preparation materials.
+
+**Work-product doctrine**: materials prepared in anticipation of litigation are generally protected; qualified protection for ordinary work product; absolute protection for attorney's mental impressions.
+
+**Required disclosures**: initial disclosures, expert disclosures, pretrial disclosures.
+
+**Exceptions / sanctions**: FRCP 37 for failure to disclose or obey discovery order.
+
+**Exam triggers**: Party withholds email as work product; privileged communication with in-house counsel; failure to disclose expert; proportionality objection.
+
+**Common student mistakes**: Treating all attorney-client communications as privileged regardless of purpose; confusing work product with attorney-client privilege; ignoring the crime-fraud exception.
+
+**Citation anchors**: FRCP 26, 33, 34, 36, 37; Hickman v. Taylor, 329 U.S. 495 (1947).
+
+## Motions and Summary Judgment
+
+**Black-letter rule**: FRCP 12 motions raise defenses before answer; FRCP 56 summary judgment is granted when there is no genuine dispute as to any material fact and movant is entitled to judgment as a matter of law.
+
+**Elements of 12(b) defenses**: lack of personal jurisdiction, improper venue, insufficient process, insufficient service, failure to state a claim, failure to join indispensable party.
+
+**Exceptions / waiver**: 12(b)(6) waived if not raised in pre-answer motion or answer; others may be raised at any time.
+
+**Summary judgment burden**: movant shows absence of genuine dispute; non-movant must produce specific facts.
+
+**Exam triggers**: D moves to dismiss for lack of personal jurisdiction; P moves for summary judgment on undisputed facts; D raises 12(b)(6) after answer.
+
+**Common student mistakes**: Deciding disputed facts on summary judgment; raising 12(b)(6) after answer; confusing sufficiency of the complaint with the merits.
+
+**Citation anchors**: FRCP 12, 56; Celotex Corp. v. Catrett, 477 U.S. 317 (1986); Anderson v. Liberty Lobby, Inc., 477 U.S. 242 (1986).
+
+## Joinder of Claims and Parties
+
+**Black-letter rule**: FRCP allows liberal joinder of claims and parties to promote efficiency and avoid inconsistent judgments.
+
+**Elements / types**:
+- **Compulsory joinder (FRCP 19)**: persons who must be joined if feasible.
+- **Permissive joinder (FRCP 20)**: claims arising from same transaction with common questions.
+- **Interpleader**: stakeholder joins adverse claimants.
+- **Impleader (FRCP 14)**: defending party brings in third party liable to defendant.
+- **Intervention (FRCP 24)**: right or permissive intervention.
+- **Class actions (FRCP 23)**: numerosity, commonality, typicality, adequacy, plus predominance/superiority.
+
+**Exceptions / defenses**: Jurisdictional requirements for supplemental jurisdiction may limit joinder.
+
+**Exam triggers**: Missing necessary party; third-party defendant joined; class action certification dispute.
+
+**Common student mistakes**: Joining parties whose claims do not share common questions; ignoring compulsory-joinder requirements; confusing intervention of right with permissive intervention.
+
+**Citation anchors**: FRCP 19, 20, 22, 23, 24; 28 U.S.C. § 1335.
+
+## Trial and Judgment
+
+**Black-letter rule**: Civil trials are decided by jury if demanded under FRCP 38 and right is preserved.
+
+**Elements / procedures**:
+- Jury demand within 14 days after service of last pleading directed to the issue.
+- Voir dire and challenges; Batson prohibits racially based peremptory strikes.
+- JMOL/directed verdict: no legally sufficient evidentiary basis.
+- Renewed JMOL and new trial under FRCP 59.
+
+**Claim and issue preclusion**: final judgment on the merits bars relitigation of same claim or issues actually litigated and necessary to the judgment.
+
+**Exceptions / defenses**: Collateral estoppel may be mutual or non-mutual.
+
+**Exam triggers**: Untimely jury demand; renewed JMOL without prior motion; collateral estoppel in successive suits.
+
+**Common student mistakes**: Applying claim preclusion to a different cause of action; ignoring the requirement that the issue was actually litigated and essential to the judgment.
+
+**Citation anchors**: FRCP 38, 50, 59; Batson v. Kentucky, 476 U.S. 79 (1986); Parklane Hosiery Co. v. Shore, 439 U.S. 322 (1979).
+
+## Issue-Spotting Checklist for Civil Procedure
+
+1. Personal jurisdiction: minimum contacts, specific/general, fairness, notice/service.
+2. Subject-matter jurisdiction: federal question, diversity (complete diversity + amount in controversy), supplemental, removal.
+3. Venue: proper district, transfer, forum non conveniens.
+4. Pleadings: plausibility under Twombly/Iqbal, answer, affirmative defenses, amendments and relation back.
+5. Discovery: scope, privileges, work product, proportionality, sanctions.
+6. Dispositive motions: 12(b) defenses, summary judgment.
+7. Joinder: compulsory, permissive, impleader, intervention, interpleader, class action.
+8. Trial: jury demand, JMOL, renewed JMOL, new trial.
+9. Preclusion: claim preclusion (res judicata), issue preclusion (collateral estoppel).
+
+Common cross-topic traps: confusing personal jurisdiction with venue; applying 12(b)(6) after answer; ignoring supplemental jurisdiction limits.
+
+## Sample Issue Clusters for Practice
+
+**PJ cluster**: Internet contact, stream of commerce plus targeting, general jurisdiction at home.
+**SMJ cluster**: Federal question with state-law tag-along under § 1367, diversity amount-in-controversy good-faith pleading.
+**Pleading cluster**: Plausibility under Iqbal, relation-back amendment under Rule 15(c), 12(b)(6) waiver.
+**Discovery cluster**: Work-product protection for witness interview notes, proportionality objection, expert disclosure.
+**Summary judgment cluster**: Movant's initial burden, non-movant's specific facts, no credibility weighing.
+**Joinder cluster**: Required party under Rule 19, class-action predominance under Rule 23(b)(3).
+
+## Common Exam Fact Patterns for Civil Procedure
+
+**Pattern 1 — General jurisdiction**: Defendant corporation incorporated in State A, principal place of business in State B; sued in State C based on unrelated contacts.
+**Pattern 2 — Supplemental jurisdiction**: Federal question claim plus state-law claim against a party joined under Rule 20; § 1367(b) limitation.
+**Pattern 3 — Relation-back amendment**: Plaintiff learns correct defendant's identity after limitations period; same conduct/transaction/occurrence.
+**Pattern 4 — Summary judgment**: Defendant moves for summary judgment; plaintiff relies on self-serving affidavit without concrete facts.
+**Pattern 5 — Class action**: Wage-and-hour class; numerosity, commonality, typicality, adequacy, predominance under Rule 23(b)(3).
+
+## Rule-Statement Templates for Civil Procedure
+
+Use these as starting points, not copied text:
+- "A court may exercise personal jurisdiction only if the defendant has sufficient minimum contacts with the forum and jurisdiction is reasonable."
+- "Federal courts have limited jurisdiction: federal-question cases under 28 U.S.C. § 1331 and diversity cases under § 1332."
+- "Venue is proper where any defendant resides, where a substantial part of events occurred, or where property is located."
+- "A complaint must contain a short and plain statement of the claim showing the pleader is entitled to relief."
+- "Summary judgment is appropriate when there is no genuine dispute as to any material fact and the movant is entitled to judgment as a matter of law."
+- "Claim preclusion bars relitigation of the same claim; issue preclusion bars relitigation of issues actually litigated and necessary to the judgment."
+
+## Additional Doctrinal Notes for Civil Procedure
+
+- **Personal jurisdiction has three components**: statutory authorization, constitutional minimum contacts, and reasonable notice.
+- **Ancillary and pendent jurisdiction** have been largely replaced by supplemental jurisdiction under 28 U.S.C. § 1367.
+- **The Erie doctrine** requires federal courts sitting in diversity to apply state substantive law and federal procedural law; outcome-determinative tests and forum-shopping guide the line.
+- **Rule 12(h) waiver rules**: 12(b)(2)-(5) defenses may be raised at any time; 12(b)(6) and 12(h)(2) are waived if not raised in a pre-answer motion or answer.
+- **Class certification requirements** include numerosity, commonality, typicality, adequacy, and, for Rule 23(b)(3), predominance and superiority.
+- **A renewed motion for judgment as a matter of law under Rule 50(b)** requires that the party moved for JMOL at the close of all evidence.
+- **Claim preclusion bars claims that were or should have been raised in a prior action between the same parties or those in privity.
+
+## Key Terms Glossary
+
+- **Personal jurisdiction**: court's power over the defendant.
+- **Subject-matter jurisdiction**: court's authority over the type of case.
+- **Venue**: proper geographic district for trial.
+- **Service of process**: delivery of notice and summons to defendant.
+- **Complaint**: initial pleading stating the plaintiff's claim.
+- **Answer**: defendant's responsive pleading.
+- **Discovery**: pretrial exchange of information.
+- **Summary judgment**: disposition without trial when no genuine dispute exists.
+- **Joinder**: adding parties or claims to a lawsuit.
+- **Res judicata**: claim preclusion; collateral estoppel: issue preclusion.
+
+## Summary and Exam Strategy
+
+Civil-procedure essays move from jurisdiction to merits to preclusion. Address personal jurisdiction, subject-matter jurisdiction, and venue before pleadings and discovery. For summary judgment, focus on genuine disputes and material facts. Class-action and joinder questions require listing the Rule 23 requirements or the relevant joinder rule. Conclude with claim or issue preclusion if the same dispute has been litigated before.
+

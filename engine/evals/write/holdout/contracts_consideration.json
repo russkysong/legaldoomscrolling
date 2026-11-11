@@ -1,0 +1,19 @@
+{
+  "id": "con-q-consideration-holdout",
+  "source": "synthetic-holdout",
+  "split": "holdout",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Contracts",
+  "prompt": "Is Seller bound by the promise to keep the offer open until Friday when Buyer paid nothing for that promise?",
+  "facts": "Seller told Buyer, in a signed note, “I will keep my $400 bicycle offer open until Friday.” Buyer did not pay for that promise. On Thursday Seller sold the bicycle to a third person. Buyer learned of the sale Thursday night and purported to accept Friday morning.",
+  "reference": "Issue: whether the signed promise to keep the offer open made the offer irrevocable.\nRule: A firm offer or option generally requires consideration or a statute that makes a signed assurance irrevocable. A mere promise to keep an offer open is revocable if it is not a valid option or statutory firm offer.\nApplication: Buyer paid nothing. The facts do not show a UCC firm-offer setting that would make the signed assurance irrevocable. Seller could revoke by selling to the third person before Friday. Buyer’s Friday acceptance came after the power to accept had ended.\nConclusion: Seller is not bound to Buyer on these facts.",
+  "library": "",
+  "rubric": "Holdout. Do not use this fact pattern in grader prompt tuning.",
+  "student_weak": "Seller promised, so Buyer still has until Friday.",
+  "student_strong": "Issue: whether the signed note made the offer irrevocable until Friday.\nRule: A promise to hold an offer open is not itself an option without consideration, unless a statute says otherwise. Revocation is effective when the offeree has notice that the offer is gone.\nApplication: Buyer gave nothing for the hold-open promise. Seller’s Thursday sale, once Buyer learned of it, revoked the offer. Friday morning was too late.\nConclusion: No contract with Buyer.",
+  "student_alternative": "",
+  "acceptable_alternatives": [
+    "If a statute made the signed assurance a firm offer, the hold-open could bind; these facts do not establish that statute."
+  ]
+}

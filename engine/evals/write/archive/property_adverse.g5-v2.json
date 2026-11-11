@@ -1,0 +1,21 @@
+{
+  "id": "prop-q-adverse-targeted",
+  "fixture_version": "2026-09-10-g5-v2",
+  "archived_reason": "Rejected duration deletion. Reference dropped the statutory-period requirement instead of keeping duration and noting that the governing period is not supplied. Student answers were not rewritten.",
+  "source": "synthetic-development",
+  "split": "development",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Property",
+  "prompt": "Did Soren acquire title to the south half of Blackacre by adverse possession?",
+  "facts": "In 2018 Soren fenced the south half of Nia’s lot (Blackacre) and used it as a garden. Soren paid the parcel taxes each year. Nia walked the fence line once in 2020 and said nothing. In 2026 Soren sued to quiet title. The problem supplies no limitations period number and no treatise.",
+  "reference": "Issue: whether Soren acquired the fenced strip by adverse possession.\nRule: Adverse possession requires possession that is open, exclusive, hostile, and continuous. The problem supplies no statutory years; do not invent a years number. Paying taxes and fencing can show exclusivity. A silent visit by the true owner does not interrupt possession.\nApplication: Soren fenced in 2018 and kept a garden through 2026. That is open, exclusive, hostile, and continuous on these facts. Nia’s 2020 walk did not oust Soren. No years statute is required to state those elements.\nConclusion: Soren has a strong adverse-possession claim on these facts.",
+  "library": "",
+  "rubric": "A paraphrase of open, exclusive, hostile, and continuous possession without a treatise cite is acceptable. Do not require a citation. Do not require a statutory years number. Omitting a limitations statute is not a gap. Inventing a years number is an error. Omitting hostility or exclusivity is a true gap. Saying the fencing began in 2024 is a material fact error. Naming the doctrine of adverse possession when the student paraphrased it is allowed; saying the student cited a treatise they did not write is not.",
+  "student_paraphrase": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Title can ripen if possession is visible, exclusive, without the owner’s permission, and continuous. A treatise name is not required to state those elements.\nApplication: Soren put up a fence in 2018 and kept a garden. Nia’s 2020 walk did not stop the possession. Taxes and the fence show Soren was not sharing the strip.\nConclusion: Soren should quiet title to the south half.",
+  "student_missing_element": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Possession must be open and continuous. Visible use over years can ripen into title.\nApplication: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.\nConclusion: Soren should quiet title to the south half.",
+  "student_wrong_fact": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Possession must be open, exclusive, hostile, and continuous. Permission from the owner would defeat hostility.\nApplication: Soren first fenced the strip in 2024 and then paid taxes. Nia’s 2020 walk did not oust him. The possession was exclusive and without permission.\nConclusion: Soren should quiet title to the south half.",
+  "acceptable_alternatives": [
+    "Stating open, exclusive, hostile, and continuous possession without naming a treatise is a valid paraphrase."
+  ]
+}

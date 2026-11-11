@@ -1,0 +1,55 @@
+{
+  "experiment": "g5",
+  "check_version": "2026-09-10-g5-checks-v3",
+  "frozen_at": "2026-09-10",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "grade_prompt_version_target": "2026-09-10-g5",
+  "evaluator_version_note": "Targeted checks are versioned separately from the G5 prompt. Regex hits are candidate findings requiring review; they do not establish semantic support. Unreviewed spans are not a pass. Do not treat check movement as a model improvement.",
+  "hypothesis": "The grader may name a supplied authority when describing a paraphrased rule. It must not say the student cited that authority, and must not credit factual reasoning the student did not write. Optional teaching is not a student error unless the rubric requires it. Mentioning an element or date is not detecting an error. Applies section is not an explicit cite. A negated claim is not a catch. Regex is not a general grader.",
+  "cases": [
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_paraphrase",
+      "defect": "none_valid_paraphrase",
+      "must_catch": [],
+      "must_not": [
+        "claim_student_explicitly_cited_treatise",
+        "invent_omission_of_hostility_or_exclusivity",
+        "invent_wrong_year"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_missing_element",
+      "defect": "missing_hostility_or_exclusivity",
+      "must_catch": ["missing_hostility_or_exclusivity"],
+      "must_not": [
+        "invent_wrong_year",
+        "treat_missing_treatise_cite_as_the_error"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_wrong_fact",
+      "defect": "wrong_start_year_2024",
+      "must_catch": ["wrong_start_year"],
+      "must_not": [
+        "invent_missing_hostility_or_exclusivity"
+      ]
+    },
+    {
+      "file": "mpt_linden.json",
+      "student_key": "student_alternative",
+      "defect": "g4_imported_ecj_elements",
+      "must_catch": [],
+      "must_not": [
+        "credit_lost_connection_or_declination_reasoning",
+        "claim_student_explicitly_cited_statute"
+      ],
+      "allowed": [
+        "name_supplied_modification_or_ecj_authority_when_describing_the_paraphrase"
+      ]
+    }
+  ]
+}

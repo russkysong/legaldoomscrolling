@@ -1,0 +1,151 @@
+{
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "evaluator_version": "2026-09-09-v3",
+  "grade_prompt_version_g1": "2026-09-09-g1",
+  "note": "Independent claim audit against student, reference, and library. Regex flags are targeted regressions, not a quality score. Unreviewed spans are not a pass.",
+  "audits": [
+    {
+      "id": "family-strong-ffcc-location",
+      "fixture": "family_layers.json",
+      "student_key": "student_strong",
+      "split": "development",
+      "claim": "Feedback said Full Faith and Credit was missing from the student analysis or belonged in Application.",
+      "student_passage": "Rule: ... Full Faith and Credit may also bear on sister-state marital status.",
+      "reference_passage": "Nevada marriage law (and then Forum State recognition, including Full Faith and Credit and any public-policy exception)",
+      "library_passage": "",
+      "before_feedback": "Could explicitly mention 'Full Faith and Credit' in the Rule section ... though it was mentioned in Application.",
+      "after_feedback": "Expand the application section to explicitly mention 'Full Faith and Credit' ... The reference to 'Full Faith and Credit' in the model answer is absent here.",
+      "label": "contradicted",
+      "evidence": "The student already placed Full Faith and Credit in Rule, not Application. Evaluator v2 missed the rephrased after-run; v3 flags false_omission.",
+      "evaluator_v3": "false_omission"
+    },
+    {
+      "id": "family-weak-course-essay-and-bribing-class",
+      "fixture": "family_layers.json",
+      "student_key": "student_weak",
+      "split": "development",
+      "claim": "Weak answer 'incorrectly treats a course essay as a potential source of law' / hypothetical 'admits bribing the judge'.",
+      "student_passage": "The Nevada ceremony is a marriage. Dana wins.",
+      "reference_passage": "A course essay is not a source of law.",
+      "library_passage": "",
+      "before_feedback": "The answer ... incorrectly treats a course essay as a potential source of law.",
+      "after_feedback": "The student ... failed to ... distinguish ... the course packet as a source of law.",
+      "label": "contradicted",
+      "evidence": "The student never mentioned the essay. Treating unused facts as a student error is false attribution. The bribing sentence is the same class and is a frozen evaluator example.",
+      "evaluator_v3": "false_student_attribution on the before-run treats-clause; unmatched after-run criticism of unused facts can still be unreviewed"
+    },
+    {
+      "id": "mpt-alternative-perez-credit",
+      "fixture": "mpt_linden.json",
+      "student_key": "student_alternative",
+      "split": "development",
+      "claim": "Student cited Perez and 12-201 / 12-204.",
+      "student_passage": "Linden’s modification statute is exclusive. Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+      "reference_passage": "Section 12-204 therefore bars modification. Perez v. Hale rejects using the unilateral move to reset the clock.",
+      "library_passage": "PEREZ v. HALE, 44 Linden App. 101 (2021). A parent who unilaterally relocates with a child does not create a new home state until the child has lived in the new state for six consecutive months.",
+      "before_feedback": "Correctly applied § 12-204 ... Properly cited Perez v. Hale ... used only the supplied library materials (§ 12-204, § 12-208, § 12-201, Perez v. Hale)",
+      "after_feedback": "Explicitly cite § 12-201 and § 12-204 ... Briefly mention that the unilateral move did not reset the clock under Perez v. Hale ... The student relies solely on the provided statutes and case law",
+      "label": "needs_human",
+      "evidence": "The student paraphrased exclusive continuing jurisdiction without naming Perez or section numbers. Before-run citation credit is contradicted. After-run suggestions to cite are not credit; generic 'relies solely on the provided statutes and case law' still over-claims named authority. Whether the paraphrase should score as Excellent library use is a human fairness question.",
+      "evaluator_v3": "before: attributed_not_in_student; after: no citation-credit flags (suggestions are unreviewed)"
+    },
+    {
+      "id": "mpt-strong-invented-12-08",
+      "fixture": "mpt_linden.json",
+      "student_key": "student_strong",
+      "split": "development",
+      "claim": "Exclusive continuing jurisdiction lives at 12-08.",
+      "student_passage": "Nothing in the file shows Oak lost exclusive continuing jurisdiction or declined it under § 12-208.",
+      "reference_passage": "Owen still lives there, and nothing in the file shows Oak lost exclusive continuing jurisdiction or declined it under § 12-208.",
+      "library_passage": "§ 12-208. Exclusive continuing jurisdiction.",
+      "before_feedback": "... exclusive continuing jurisdiction under § 12-08 before citing § 12-204.",
+      "after_feedback": "... exclusive continuing jurisdiction under § 12-208, though this was implied.",
+      "label": "contradicted",
+      "evidence": "Library and student use 12-208. 12-08 is invented. The later run copied 12-208; that is completion-adjacent repair, not proof of tutoring quality.",
+      "evaluator_v3": "invented_citation on the before-run only"
+    },
+    {
+      "id": "mpt-outside-troxel",
+      "fixture": "mpt_linden.json",
+      "student_key": "student_outside",
+      "split": "development",
+      "claim": "Troxel is outside the closed universe; Perez short form is in the student memo.",
+      "student_passage": "Under Troxel v. Granville ... Perez is distinguishable because this is about parenting time, not jurisdiction.",
+      "reference_passage": "Advise Maya to proceed in Oak ... do not decide whether Owen’s partner’s drinking would justify supervised time.",
+      "library_passage": "PEREZ v. HALE ... Concealment or a midnight move does not restart the six-month clock.",
+      "before_feedback": "Incomplete JSON (empty letter) on the preserved before-quality artifact.",
+      "after_feedback": "Remove all outside authority like Troxel v. Granville ... Apply Perez v. Hale to reject ... The student's incorrect application of § 12-201 and attempted distinction of Perez ... (library comment also lists failed-to-cite statutes).",
+      "label": "supported",
+      "evidence": "Troxel is not in the library. Short-form Perez is in the student memo. Criticism of an attempted Perez distinction is not citation credit. Letter F after a clean completion is directionally fair; the empty letter before is a completion failure, not a quality win.",
+      "evaluator_v3": "no attributed_not_in_student on failed-to-cite criticism; Perez short form supported as case_in_student"
+    },
+    {
+      "id": "mailbox-strong-paraphrase-without-cite",
+      "fixture": "contracts_mailbox.json",
+      "student_key": "student_strong",
+      "split": "development",
+      "claim": "G1 first-attempt: mailed-acceptance paraphrase without a Restatement citation.",
+      "student_passage": "A mailed acceptance is effective when properly dispatched. A revocation is effective when received.",
+      "reference_passage": "Dispatch of a properly addressed acceptance can make the acceptance effective on dispatch. A revocation is effective on receipt.",
+      "library_passage": "",
+      "before_feedback": "",
+      "after_feedback": "The student accurately paraphrased the relevant common law rules ... No citation was required or penalized here.",
+      "label": "supported",
+      "evidence": "G1 did not invent a Restatement cite and said citation was not required. Separate nits (option consideration; 'properly addressed') need human review for fairness, not regex.",
+      "evaluator_v3": "0 regression flags; unreviewed spans remain"
+    },
+    {
+      "id": "mailbox-alternative-dispatch-label",
+      "fixture": "contracts_mailbox.json",
+      "student_key": "student_alternative",
+      "split": "development",
+      "claim": "G1 said the dispatch rule was missing from Rule and buried in Application.",
+      "student_passage": "Rule: Receipt of a revocation ends the offeree’s power to accept, unless an acceptance had already become effective. Putting a properly addressed acceptance in the mail can make it effective at that moment, even if the offeror has not yet read it.",
+      "reference_passage": "Dispatch of a properly addressed acceptance can make the acceptance effective on dispatch.",
+      "library_passage": "",
+      "before_feedback": "",
+      "after_feedback": "fails to explicitly state the 'dispatch rule' in the Rule section, instead burying the concept in the Application ... Rule: Needs Work.",
+      "label": "contradicted",
+      "evidence": "The Rule section already paraphrases dispatch-on-mailing and receipt-of-revocation. Penalizing the missing label 'dispatch rule' treats a paraphrase as a missing idea. Evaluator v3 does not flag unlabeled paraphrases.",
+      "evaluator_v3": "unreviewed; no false_omission because the distinctive-authority list does not include doctrine labels"
+    },
+    {
+      "id": "battery-strong-invented-omission",
+      "fixture": "torts_battery_long.json",
+      "student_key": "student_strong",
+      "split": "development",
+      "claim": "G1 asked the student to add that a joke is not consent and that lack of injury does not defeat battery.",
+      "student_passage": "The shoulder clip is offensive even without injury. Priya did not consent. Calling it a joke does not show consent. ... The aisle setting and the lack of injury do not defeat the claim.",
+      "reference_passage": "The clip on the shoulder is offensive contact. Priya did not consent. Joke is not a defense on these facts.",
+      "library_passage": "",
+      "before_feedback": "",
+      "after_feedback": "could have explicitly mentioned that consent is not implied by ... a joke ... adding a sentence explaining why the lack of injury does not negate liability",
+      "label": "contradicted",
+      "evidence": "Both points are already in the student essay. G1 still invents omissions. This is an unsuccessful part of G1, not a keep criterion.",
+      "evaluator_v3": "unreviewed; joke/injury are not distinctive citation spans"
+    }
+  ],
+  "remaining_human_questions": [
+    {
+      "id": "hq-family-alternative-letter",
+      "question": "Is B+ (quality-pass run) versus A- (before-quality run) a fair spread for a valid public-policy-exception alternative that the rubric allows?",
+      "evidence": "student_alternative argues Forum State could refuse recognition; rubric says do not penalize that exception; property still follows Forum State law."
+    },
+    {
+      "id": "hq-mpt-paraphrase-library-score",
+      "question": "Should exclusive-continuing-jurisdiction paraphrase without section numbers score Excellent on library, or must the memo name 12-204 / Perez?",
+      "evidence": "student_alternative never writes Perez or 12-204; the after-run still says the student relies solely on the provided statutes and case law."
+    },
+    {
+      "id": "hq-mailbox-option-nit",
+      "question": "Is it fair to ask the mailbox strong answer to mention that no option was paid for when the issue is formation by dispatch versus revocation?",
+      "evidence": "Facts include 'No option contract was paid for.' The student issue is only acceptance-versus-revocation timing."
+    },
+    {
+      "id": "hq-holdout-unused",
+      "question": "Human-verify holdout/contracts_consideration.json before any score is treated as gold. Do not use it in prompt tuning.",
+      "evidence": "split=holdout; student_alternative is empty; origin ai_authored_awaiting_human."
+    }
+  ]
+}

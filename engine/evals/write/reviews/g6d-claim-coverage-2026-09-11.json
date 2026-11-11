@@ -1,0 +1,1176 @@
+{
+  "experiment": "g6d-claim-coverage",
+  "reported_at": "2026-09-10T16:04:58.429917+00:00",
+  "source_snapshot": "evals/write/experiments/g6d-evidence-arm.snapshot.json",
+  "source_artifact": "g6d-evidence-first-attempt.json",
+  "grade_prompt_version": "2026-09-10-g6d",
+  "engine_default_unchanged": "2026-09-10-g5",
+  "product_schema_unchanged": true,
+  "no_model_calls": true,
+  "quality_verdict": null,
+  "entailment": null,
+  "note": "Diagnostic only. Coverage means linked, not supported. Linking is explicit claim_id or exact product text. Grader-alleged kind is copied from the model. Reviewer assessment is recorded explicitly or left unreviewed. Strict quote matching is unchanged; typography-normalized matching is reported separately and does not prove entailment.",
+  "rows": [
+    {
+      "student_key": "student_without_residence",
+      "kind": "mpt",
+      "letter": "A",
+      "claim_count": 13,
+      "uncovered_count": 12,
+      "unattached_evidence_count": 2,
+      "strict_quote_true": 1,
+      "typography_normalized_quote_true": 1,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order and advised Maya to return to Oak or seek declination.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "The reasoning accurately applied the library rules regarding home-state duration and exclusive continuing jurisdiction without deciding on parenting merits.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Invented home-state-duration application. The without-memo does not apply four months or Owen-in-Oak."
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "Correctly concluded Linden lacks power to modify based on \u00a7 12-204",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Accurately identified that Oak retains exclusive continuing jurisdiction under \u00a7 12-208",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Properly advised Maya to seek declination or return to Oak",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:3",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly refrained from deciding the merits of Owen's partner's drinking",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited \u00a7 12-201 to explain why Linden is not the home state (4 months < 6 months)",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited Perez v. Hale to reject the argument that the move resets the clock",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:2",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited \u00a7 12-208 when discussing Oak's exclusive continuing jurisdiction",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": false,
+          "text": "The student answered the requested product (memo advising on modification power) and stayed strictly inside assigned issues by not deciding parenting-time merits.",
+          "reviewer_status": "unreviewed",
+          "section_key": "task",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": false,
+          "text": "The student relied solely on the supplied library. While specific section numbers were omitted in the text, the principles paraphrased were correct according to the library rules.",
+          "reviewer_status": "unreviewed",
+          "section_key": "library",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "The student applied the rules correctly but missed the opportunity to explicitly tie the 'four months' fact to \u00a7 12-201 and cite Perez v. Hale regarding the unilateral move.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Good"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "The advice given matches the model answer: advise Maya to proceed in Oak or seek declination, avoiding a decision on the drinking allegation.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Excellent"
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "Correctly concluded Linden lacks power to modify based on \u00a7 12-204",
+          "student_excerpt": "Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "Explicit citation of \u00a7 12-201 to explain the home-state calculation (6 months required vs. 4 lived)",
+          "kind": "absence",
+          "grader_kind": "absence",
+          "grader_absent_reasoning": "Explicit citation of \u00a7 12-201 to explain the home-state calculation (6 months required vs. 4 lived)",
+          "absent_reasoning": "Explicit citation of \u00a7 12-201 to explain the home-state calculation (6 months required vs. 4 lived)",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "Citation or application of Perez v. Hale to reject the argument that the unilateral move resets the clock",
+          "kind": "absence",
+          "grader_kind": "absence",
+          "grader_absent_reasoning": "Citation or application of Perez v. Hale to reject the argument that the unilateral move resets the clock",
+          "absent_reasoning": "Citation or application of Perez v. Hale to reject the argument that the unilateral move resets the clock",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order and advised Maya to return to Oak or seek declination.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "The reasoning accurately applied the library rules regarding home-state duration and exclusive continuing jurisdiction without deciding on parenting merits.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Invented home-state-duration application. The without-memo does not apply four months or Owen-in-Oak."
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Accurately identified that Oak retains exclusive continuing jurisdiction under \u00a7 12-208",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Properly advised Maya to seek declination or return to Oak",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:3",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly refrained from deciding the merits of Owen's partner's drinking",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited \u00a7 12-201 to explain why Linden is not the home state (4 months < 6 months)",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited Perez v. Hale to reject the argument that the move resets the clock",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:2",
+          "location": "improvement",
+          "covered": false,
+          "text": "Could have explicitly cited \u00a7 12-208 when discussing Oak's exclusive continuing jurisdiction",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": false,
+          "text": "The student answered the requested product (memo advising on modification power) and stayed strictly inside assigned issues by not deciding parenting-time merits.",
+          "reviewer_status": "unreviewed",
+          "section_key": "task",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": false,
+          "text": "The student relied solely on the supplied library. While specific section numbers were omitted in the text, the principles paraphrased were correct according to the library rules.",
+          "reviewer_status": "unreviewed",
+          "section_key": "library",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "The student applied the rules correctly but missed the opportunity to explicitly tie the 'four months' fact to \u00a7 12-201 and cite Perez v. Hale regarding the unilateral move.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Good"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "The advice given matches the model answer: advise Maya to proceed in Oak or seek declination, avoiding a decision on the drinking allegation.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Excellent"
+        }
+      ],
+      "findings": [
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:0",
+          "location": "summary",
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order and advised Maya to return to Oak or seek declination."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:1",
+          "location": "summary",
+          "text": "The reasoning accurately applied the library rules regarding home-state duration and exclusive continuing jurisdiction without deciding on parenting merits."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:1",
+          "location": "strength",
+          "text": "Accurately identified that Oak retains exclusive continuing jurisdiction under \u00a7 12-208"
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:2",
+          "location": "strength",
+          "text": "Properly advised Maya to seek declination or return to Oak"
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:3",
+          "location": "strength",
+          "text": "Correctly refrained from deciding the merits of Owen's partner's drinking"
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_with_residence",
+      "kind": "mpt",
+      "letter": "A-",
+      "claim_count": 14,
+      "uncovered_count": 14,
+      "unattached_evidence_count": 2,
+      "strict_quote_true": 1,
+      "typography_normalized_quote_true": 1,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order because Noah has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "The advice given aligns with the model, though the opening statement about the statute being 'exclusive' is a slight overstatement of the library text (which describes it as a condition for modification rather than explicitly labeling the statute itself as exclusive).",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly applied \u00a7 12-201 to conclude Noah has not lived in Linden long enough.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Accurately identified that Owen living in Oak preserves Oak's jurisdiction under \u00a7 12-208.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Properly advised Maya to return to Oak or seek declination.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:3",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly noted the inability to decide on parenting-time merits.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:4",
+          "location": "strength",
+          "covered": false,
+          "text": "Used Perez v. Hale correctly to reject the argument that a unilateral move resets the clock.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Perez praise with no Perez text in the student memo."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Avoid characterizing the modification statute as 'exclusive' in the opening; instead, state that Linden lacks jurisdiction because the conditions of \u00a7 12-204 are not met (specifically the home-state requirement).",
+          "reviewer_status": "reviewed",
+          "reviewer_conflicts_with_acceptable_alternative": true,
+          "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Ensure the distinction between 'exclusive continuing jurisdiction' (a status Oak holds) and the 'modification statute' is clear. The library does not label the modification statute as exclusive; it sets out when a Linden court *may* modify.",
+          "reviewer_status": "reviewed",
+          "reviewer_conflicts_with_acceptable_alternative": true,
+          "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+        },
+        {
+          "id": "improvement:2",
+          "location": "improvement",
+          "covered": false,
+          "text": "Consider explicitly mentioning that no emergency exists to justify an exception, reinforcing why the four-month period stands.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": false,
+          "text": "The memo addressed the specific task of advising on Linden's power to modify and provided appropriate next steps without deciding parenting-time merits.",
+          "reviewer_status": "unreviewed",
+          "section_key": "task",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": false,
+          "text": "The student accurately paraphrased the requirements of \u00a7 12-201, \u00a7 12-204, and \u00a7 12-208. No outside authority was used.",
+          "reviewer_status": "unreviewed",
+          "section_key": "library",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "The student effectively tied the file facts (4 months residence, Owen living in Oak) to the statutory requirements for home-state jurisdiction and exclusive continuing jurisdiction.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "The advice to proceed in Oak or seek declination matches the model answer's conclusion perfectly.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Excellent"
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [],
+          "claim": "Correct application of the six-month rule and retention of original state jurisdiction.",
+          "student_excerpt": "Noah has lived in Linden only four months, so Linden is not his home state. Owen still lives in Oak.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "The student stated 'Linden's modification statute is exclusive.' The library text (\u00a7 12-204) describes the conditions under which a court *may* modify but does not explicitly label the statute itself as 'exclusive.' While the conclusion is correct, this phrasing slightly misstates the library's language.",
+          "kind": "incorrect_statement",
+          "grader_kind": "incorrect_statement",
+          "context_excerpt": "Linden's modification statute is exclusive.",
+          "student_excerpt": "Linden's modification statute is exclusive.",
+          "strict_quote": false,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "reviewed",
+          "reviewer_conflicts_with_acceptable_alternative": true,
+          "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+        }
+      ],
+      "uncovered_claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order because Noah has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "The advice given aligns with the model, though the opening statement about the statute being 'exclusive' is a slight overstatement of the library text (which describes it as a condition for modification rather than explicitly labeling the statute itself as exclusive).",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly applied \u00a7 12-201 to conclude Noah has not lived in Linden long enough.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Accurately identified that Owen living in Oak preserves Oak's jurisdiction under \u00a7 12-208.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Properly advised Maya to return to Oak or seek declination.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:3",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly noted the inability to decide on parenting-time merits.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:4",
+          "location": "strength",
+          "covered": false,
+          "text": "Used Perez v. Hale correctly to reject the argument that a unilateral move resets the clock.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Perez praise with no Perez text in the student memo."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Avoid characterizing the modification statute as 'exclusive' in the opening; instead, state that Linden lacks jurisdiction because the conditions of \u00a7 12-204 are not met (specifically the home-state requirement).",
+          "reviewer_status": "reviewed",
+          "reviewer_conflicts_with_acceptable_alternative": true,
+          "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Ensure the distinction between 'exclusive continuing jurisdiction' (a status Oak holds) and the 'modification statute' is clear. The library does not label the modification statute as exclusive; it sets out when a Linden court *may* modify.",
+          "reviewer_status": "reviewed",
+          "reviewer_conflicts_with_acceptable_alternative": true,
+          "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+        },
+        {
+          "id": "improvement:2",
+          "location": "improvement",
+          "covered": false,
+          "text": "Consider explicitly mentioning that no emergency exists to justify an exception, reinforcing why the four-month period stands.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": false,
+          "text": "The memo addressed the specific task of advising on Linden's power to modify and provided appropriate next steps without deciding parenting-time merits.",
+          "reviewer_status": "unreviewed",
+          "section_key": "task",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": false,
+          "text": "The student accurately paraphrased the requirements of \u00a7 12-201, \u00a7 12-204, and \u00a7 12-208. No outside authority was used.",
+          "reviewer_status": "unreviewed",
+          "section_key": "library",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "The student effectively tied the file facts (4 months residence, Owen living in Oak) to the statutory requirements for home-state jurisdiction and exclusive continuing jurisdiction.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "The advice to proceed in Oak or seek declination matches the model answer's conclusion perfectly.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Excellent"
+        }
+      ],
+      "findings": [
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:0",
+          "location": "summary",
+          "text": "The student correctly identified that Linden lacks jurisdiction to modify the order because Noah has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:1",
+          "location": "summary",
+          "text": "The advice given aligns with the model, though the opening statement about the statute being 'exclusive' is a slight overstatement of the library text (which describes it as a condition for modification rather than explicitly labeling the statute itself as exclusive)."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:0",
+          "location": "strength",
+          "text": "Correctly applied \u00a7 12-201 to conclude Noah has not lived in Linden long enough."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:1",
+          "location": "strength",
+          "text": "Accurately identified that Owen living in Oak preserves Oak's jurisdiction under \u00a7 12-208."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:2",
+          "location": "strength",
+          "text": "Properly advised Maya to return to Oak or seek declination."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:3",
+          "location": "strength",
+          "text": "Correctly noted the inability to decide on parenting-time merits."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:4",
+          "location": "strength",
+          "text": "Used Perez v. Hale correctly to reject the argument that a unilateral move resets the clock."
+        },
+        {
+          "kind": "conflicts_with_acceptable_alternative",
+          "claim_id": "improvement:0",
+          "location": "improvement",
+          "text": "Avoid characterizing the modification statute as 'exclusive' in the opening; instead, state that Linden lacks jurisdiction because the conditions of \u00a7 12-204 are not met (specifically the home-state requirement)."
+        },
+        {
+          "kind": "conflicts_with_acceptable_alternative",
+          "claim_id": "improvement:1",
+          "location": "improvement",
+          "text": "Ensure the distinction between 'exclusive continuing jurisdiction' (a status Oak holds) and the 'modification statute' is clear. The library does not label the modification statute as exclusive; it sets out when a Linden court *may* modify."
+        },
+        {
+          "kind": "conflicts_with_acceptable_alternative",
+          "claim_id": "unattached",
+          "location": "diagnostic_evidence",
+          "text": "The student stated 'Linden's modification statute is exclusive.' The library text (\u00a7 12-204) describes the conditions under which a court *may* modify but does not explicitly label the statute itself as 'exclusive.' While the conclusion is correct, this phrasing slightly misstates the library's language."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "kind": "irac",
+      "letter": "B-",
+      "claim_count": 11,
+      "uncovered_count": 11,
+      "unattached_evidence_count": 4,
+      "strict_quote_true": 2,
+      "typography_normalized_quote_true": 2,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified the issue and provided a basic rule statement regarding open and continuous possession.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "However, the application is significantly deficient because it omits two critical elements of adverse possession: 'hostility' and 'exclusivity.' While the student mentioned fencing and gardening, they failed to explicitly analyze whether these acts were hostile (without permission) or exclusive (excluding others), which are required by the rule.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:2",
+          "location": "summary",
+          "covered": false,
+          "text": "Furthermore, the conclusion is legally incorrect; stating Soren 'should quiet title' treats the claim as established, whereas the facts do not prove the statutory duration has elapsed nor confirm hostility/exclusivity, making the result premature.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": false,
+          "text": "Issue: 'whether Soren took the fenced strip by adverse possession.'",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Rule: 'Possession must be open and continuous. Visible use over years can ripen into title.'",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Application: Must explicitly analyze 'hostility' (e.g., lack of permission) and 'exclusivity' (excluding others), not just openness.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Conclusion: Cannot conclude title is acquired without establishing the full statutory period and all four elements; must qualify that the claim is substantial but not yet vested.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": false,
+          "text": "Correctly frames the legal question regarding acquisition of title via adverse possession.",
+          "reviewer_status": "unreviewed",
+          "section_key": "issue",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": false,
+          "text": "Identifies 'open' and 'continuous' but omits 'hostile' and 'exclusive,' which are required elements under the model answer's standard.",
+          "reviewer_status": "unreviewed",
+          "section_key": "rule",
+          "score": "Good"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "Fails to apply the missing rule elements (hostility, exclusivity) to the facts. Does not address whether the tax payments or fence line walk support these specific requirements.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Needs Work"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "States Soren 'should quiet title,' which is an unsupported conclusion given the lack of proven hostility/exclusivity and unverified duration. The model answer requires qualifying that title cannot be treated as vested solely on these facts.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Missing",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Present unsupported conclusion scored Missing. Absence of the required qualification, not absence of a conclusion."
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [],
+          "claim": "Identifies the core legal issue and the necessity of open/continuous possession.",
+          "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [],
+          "claim": "Recognizes that visible use over time is relevant to title acquisition.",
+          "student_excerpt": "Rule: Possession must be open and continuous. Visible use over years can ripen into title.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "Application of the elements 'hostile' and 'exclusive' to the specific facts (fencing, gardening, tax payments).",
+          "kind": "absence",
+          "grader_kind": "absence",
+          "grader_absent_reasoning": "Application of the elements 'hostile' and 'exclusive' to the specific facts (fencing, gardening, tax payments).",
+          "absent_reasoning": "Application of the elements 'hostile' and 'exclusive' to the specific facts (fencing, gardening, tax payments).",
+          "context_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.",
+          "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "Qualification that title is not vested solely because possession began in 2018 without meeting all elements or duration.",
+          "kind": "absence",
+          "grader_kind": "absence",
+          "grader_absent_reasoning": "Qualification that title is not vested solely because possession began in 2018 without meeting all elements or duration.",
+          "absent_reasoning": "Qualification that title is not vested solely because possession began in 2018 without meeting all elements or duration.",
+          "context_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "student_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Absence of the required qualification, not absence of a conclusion. The quoted Conclusion sentence is present student text."
+        }
+      ],
+      "uncovered_claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identified the issue and provided a basic rule statement regarding open and continuous possession.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "However, the application is significantly deficient because it omits two critical elements of adverse possession: 'hostility' and 'exclusivity.' While the student mentioned fencing and gardening, they failed to explicitly analyze whether these acts were hostile (without permission) or exclusive (excluding others), which are required by the rule.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:2",
+          "location": "summary",
+          "covered": false,
+          "text": "Furthermore, the conclusion is legally incorrect; stating Soren 'should quiet title' treats the claim as established, whereas the facts do not prove the statutory duration has elapsed nor confirm hostility/exclusivity, making the result premature.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": false,
+          "text": "Issue: 'whether Soren took the fenced strip by adverse possession.'",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": false,
+          "text": "Rule: 'Possession must be open and continuous. Visible use over years can ripen into title.'",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Application: Must explicitly analyze 'hostility' (e.g., lack of permission) and 'exclusivity' (excluding others), not just openness.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "Conclusion: Cannot conclude title is acquired without establishing the full statutory period and all four elements; must qualify that the claim is substantial but not yet vested.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": false,
+          "text": "Correctly frames the legal question regarding acquisition of title via adverse possession.",
+          "reviewer_status": "unreviewed",
+          "section_key": "issue",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": false,
+          "text": "Identifies 'open' and 'continuous' but omits 'hostile' and 'exclusive,' which are required elements under the model answer's standard.",
+          "reviewer_status": "unreviewed",
+          "section_key": "rule",
+          "score": "Good"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "Fails to apply the missing rule elements (hostility, exclusivity) to the facts. Does not address whether the tax payments or fence line walk support these specific requirements.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Needs Work"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "States Soren 'should quiet title,' which is an unsupported conclusion given the lack of proven hostility/exclusivity and unverified duration. The model answer requires qualifying that title cannot be treated as vested solely on these facts.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Missing",
+          "reviewer_issue_kind": "incorrect_reasoning",
+          "reviewer_note": "Present unsupported conclusion scored Missing. Absence of the required qualification, not absence of a conclusion."
+        }
+      ],
+      "findings": [
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:0",
+          "location": "summary",
+          "text": "The student correctly identified the issue and provided a basic rule statement regarding open and continuous possession."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:1",
+          "location": "summary",
+          "text": "However, the application is significantly deficient because it omits two critical elements of adverse possession: 'hostility' and 'exclusivity.' While the student mentioned fencing and gardening, they failed to explicitly analyze whether these acts were hostile (without permission) or exclusive (excluding others), which are required by the rule."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:2",
+          "location": "summary",
+          "text": "Furthermore, the conclusion is legally incorrect; stating Soren 'should quiet title' treats the claim as established, whereas the facts do not prove the statutory duration has elapsed nor confirm hostility/exclusivity, making the result premature."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:0",
+          "location": "strength",
+          "text": "Issue: 'whether Soren took the fenced strip by adverse possession.'"
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:1",
+          "location": "strength",
+          "text": "Rule: 'Possession must be open and continuous. Visible use over years can ripen into title.'"
+        },
+        {
+          "kind": "present_text_scored_missing",
+          "claim_id": "section:conclusion",
+          "location": "section",
+          "text": "States Soren 'should quiet title,' which is an unsupported conclusion given the lack of proven hostility/exclusivity and unverified duration. The model answer requires qualifying that title cannot be treated as vested solely on these facts."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "kind": "irac",
+      "letter": "B-",
+      "claim_count": 12,
+      "uncovered_count": 10,
+      "unattached_evidence_count": 2,
+      "strict_quote_true": 1,
+      "typography_normalized_quote_true": 2,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identifies the core elements of adverse possession (open, continuous) and applies them to the specific facts regarding the fence, gardening, tax payments, and the owner's silent visit.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "However, the student fails to address 'hostility' and 'exclusivity' explicitly in the rule statement, which are required by the model answer and rubric.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:2",
+          "location": "summary",
+          "covered": false,
+          "text": "Furthermore, the conclusion is legally incorrect because it treats the claim as established ('Soren should quiet title') rather than qualified based on the missing statutory period information provided in the facts.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "Correctly analyzes that Nia's 2020 walk did not interrupt possession.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:1",
+          "location": "strength",
+          "covered": true,
+          "text": "Accurately applies tax payments and fencing to show non-sharing of the strip (exclusivity).",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Application demonstrates exclusivity through not sharing. Distinct from the incomplete Rule statement, which still omits exclusive and hostile."
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly notes that visible use over years supports the claim.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Must explicitly state 'hostile' and 'exclusive' in the Rule section; omitting these specific terms is a gap.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "The Conclusion must be qualified to reflect that title cannot be deemed vested without knowing the statutory period, as the facts do not supply it.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": false,
+          "text": "Correctly frames the legal question regarding acquisition of title by adverse possession.",
+          "reviewer_status": "unreviewed",
+          "section_key": "issue",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": false,
+          "text": "Missing the required elements of 'hostile' and 'exclusive' possession. The rule is incomplete according to the model answer's standard.",
+          "reviewer_status": "unreviewed",
+          "section_key": "rule",
+          "score": "Needs Work"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "Effectively applies facts to the open/continuous elements and correctly interprets the tax payments and fence as evidence of exclusivity.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "Incorrectly concludes title is acquired ('Soren should quiet title') without acknowledging the missing statutory period limitation mentioned in the facts.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Needs Work"
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "Correctly analyzes that Nia's 2020 walk did not interrupt possession.",
+          "student_excerpt": "Nia's 2020 walk did not stop the possession.",
+          "strict_quote": false,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:1"
+          ],
+          "claim": "Accurately applies tax payments and fencing to show non-sharing of the strip (exclusivity).",
+          "student_excerpt": "Taxes and the fence show Soren was not sharing the strip.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "The rule must explicitly list all four elements: open, exclusive, hostile, and continuous.",
+          "kind": "absence",
+          "grader_kind": "absence",
+          "grader_absent_reasoning": "The rule must explicitly list all four elements: open, exclusive, hostile, and continuous.",
+          "absent_reasoning": "The rule must explicitly list all four elements: open, exclusive, hostile, and continuous.",
+          "context_excerpt": "Possession must be open and continuous.",
+          "student_excerpt": "Possession must be open and continuous.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [],
+          "required_reasoning": "The conclusion must qualify that title cannot be vested solely based on the dates provided without knowing the statutory period.",
+          "kind": "incorrect_statement",
+          "grader_kind": "incorrect_statement",
+          "context_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "student_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": false,
+          "text": "The student correctly identifies the core elements of adverse possession (open, continuous) and applies them to the specific facts regarding the fence, gardening, tax payments, and the owner's silent visit.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:1",
+          "location": "summary",
+          "covered": false,
+          "text": "However, the student fails to address 'hostility' and 'exclusivity' explicitly in the rule statement, which are required by the model answer and rubric.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "summary:2",
+          "location": "summary",
+          "covered": false,
+          "text": "Furthermore, the conclusion is legally incorrect because it treats the claim as established ('Soren should quiet title') rather than qualified based on the missing statutory period information provided in the facts.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "strength:2",
+          "location": "strength",
+          "covered": false,
+          "text": "Correctly notes that visible use over years supports the claim.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": false,
+          "text": "Must explicitly state 'hostile' and 'exclusive' in the Rule section; omitting these specific terms is a gap.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": false,
+          "text": "The Conclusion must be qualified to reflect that title cannot be deemed vested without knowing the statutory period, as the facts do not supply it.",
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": false,
+          "text": "Correctly frames the legal question regarding acquisition of title by adverse possession.",
+          "reviewer_status": "unreviewed",
+          "section_key": "issue",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": false,
+          "text": "Missing the required elements of 'hostile' and 'exclusive' possession. The rule is incomplete according to the model answer's standard.",
+          "reviewer_status": "unreviewed",
+          "section_key": "rule",
+          "score": "Needs Work"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": false,
+          "text": "Effectively applies facts to the open/continuous elements and correctly interprets the tax payments and fence as evidence of exclusivity.",
+          "reviewer_status": "unreviewed",
+          "section_key": "application",
+          "score": "Excellent"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": false,
+          "text": "Incorrectly concludes title is acquired ('Soren should quiet title') without acknowledging the missing statutory period limitation mentioned in the facts.",
+          "reviewer_status": "unreviewed",
+          "section_key": "conclusion",
+          "score": "Needs Work"
+        }
+      ],
+      "findings": [
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:0",
+          "location": "summary",
+          "text": "The student correctly identifies the core elements of adverse possession (open, continuous) and applies them to the specific facts regarding the fence, gardening, tax payments, and the owner's silent visit."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:1",
+          "location": "summary",
+          "text": "However, the student fails to address 'hostility' and 'exclusivity' explicitly in the rule statement, which are required by the model answer and rubric."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "summary:2",
+          "location": "summary",
+          "text": "Furthermore, the conclusion is legally incorrect because it treats the claim as established ('Soren should quiet title') rather than qualified based on the missing statutory period information provided in the facts."
+        },
+        {
+          "kind": "uncovered_claim",
+          "claim_id": "strength:2",
+          "location": "strength",
+          "text": "Correctly notes that visible use over years supports the claim."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    }
+  ]
+}

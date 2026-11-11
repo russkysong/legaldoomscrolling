@@ -1,0 +1,268 @@
+# Constitutional Law Outline
+
+> AI-generated rule-reference outline. Synthesized from the U.S. Constitution, Supreme Court opinions, Cornell LII Wex, CourtListener, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: usc_constitution, loc_constitution, scotus_opinions, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Judicial Review and Justiciability
+
+**Black-letter rule**: Federal courts exercise judicial review to determine the constitutionality of government action, but only in cases and controversies that are justiciable.
+
+**Elements of justiciability doctrines**:
+1. **Standing**: injury in fact (concrete, particularized, actual or imminent), causation, redressability.
+2. **Ripeness**: dispute mature for review; pre-enforcement allowed if hardship immediate/severe and issues fit.
+3. **Mootness**: live controversy throughout litigation.
+4. **Political question**: issue committed to another branch or lacks judicially manageable standards.
+
+**Exceptions / defenses**:
+- Third-party standing limited; organizational standing requires members with standing and germane claim; taxpayer standing very limited.
+- Mootness exceptions: capable of repetition yet evading review, voluntary cessation, class actions.
+
+**Exam triggers**: Plaintiff sues before injury; defendant stops challenged conduct; plaintiff asserts another's rights; foreign policy/impeachment case; organization sues on behalf of members.
+
+**Common student mistakes**: Conflating standing with merits; ignoring redressability; applying political-question doctrine too broadly.
+
+**Citation anchors**: U.S. Const. Art. III, § 2; Marbury v. Madison, 5 U.S. (1 Cranch) 137 (1803); Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992); Baker v. Carr, 369 U.S. 186 (1962).
+
+## Federalism and Congressional Power
+
+### Commerce Clause
+
+**Black-letter rule**: Congress may regulate interstate commerce, including channels, instrumentalities, and local activities that substantially affect interstate commerce in the aggregate.
+
+**Elements / categories**: channels, instrumentalities, local activities with substantial economic effect in the aggregate.
+
+**Exceptions / defenses**: Cannot regulate noneconomic intrastate activity without substantial effect; cannot commandeer states.
+
+**Exam triggers**: Federal statute regulating local crime, gun possession near schools, wheat production, home-grown marijuana.
+
+**Common student mistakes**: Assuming any economic activity is automatically within commerce power; missing economic vs noneconomic distinction.
+
+**Citation anchors**: U.S. Const. Art. I, § 8, cl. 3; Gibbons v. Ogden; Wickard v. Filburn; United States v. Lopez; Gonzales v. Raich.
+
+### Taxing and Spending Power
+
+**Black-letter rule**: Congress may tax and spend for the general welfare.
+
+**Elements / limits**: Taxes must raise revenue; spending conditions must be unambiguous, germane, and not coercive.
+
+**Exceptions / defenses**: NFIB v. Sebelius found Medicaid expansion coercive.
+
+**Exam triggers**: Highway funds conditioned on state action; tax penalty for failing to purchase insurance.
+
+**Citation anchors**: South Dakota v. Dole, 483 U.S. 203 (1987); NFIB v. Sebelius, 567 U.S. 519 (2012).
+
+### Necessary and Proper Clause
+
+**Black-letter rule**: Congress may make all laws necessary and proper for carrying into execution its enumerated powers.
+
+**Exam triggers**: National bank, criminalization to support a regulatory scheme.
+
+**Citation anchors**: McCulloch v. Maryland, 17 U.S. (4 Wheat.) 316 (1819).
+
+### Anti-Commandeering and State Sovereignty
+
+**Black-letter rule**: Congress cannot compel states to enact or administer federal regulatory programs.
+
+**Exceptions / sovereign immunity exceptions**: waiver; abrogation under § 5 of the Fourteenth Amendment; Ex parte Young injunctive suits; suits by the United States or another state.
+
+**Exam triggers**: Federal law ordering state officials to conduct background checks; state sued for damages in federal court.
+
+**Citation anchors**: New York v. United States, 505 U.S. 144 (1992); Printz v. United States, 521 U.S. 898 (1997); Seminole Tribe of Florida v. Florida, 517 U.S. 44 (1996).
+
+## Separation of Powers
+
+**Black-letter rule**: The Constitution vests legislative, executive, and judicial powers in separate branches.
+
+**Elements / limits**:
+- Congress makes laws; line-item veto unconstitutional; delegation requires intelligible principle.
+- President executes laws; executive orders within authority; appointment/removal powers limited.
+- Federal courts decide cases and controversies; Congress may regulate jurisdiction but not expand beyond Article III.
+
+**Exceptions / checks**: Commander-in-chief and foreign-affairs powers do not include lawmaking.
+
+**Exam triggers**: Line-item veto, executive agency rulemaking, recess appointments, congressional veto of agency action, presidential war powers.
+
+**Citation anchors**: INS v. Chadha, 462 U.S. 919 (1983); Clinton v. City of New York, 524 U.S. 417 (1998); Youngstown Sheet & Tube Co. v. Sawyer, 343 U.S. 579 (1952).
+
+## Due Process
+
+### Procedural Due Process
+
+**Black-letter rule**: Government must provide notice and a meaningful opportunity to be heard before depriving a person of life, liberty, or property.
+
+**Elements / balancing** (Mathews): private interest affected; risk of erroneous deprivation and value of added safeguards; government interest.
+
+**Exceptions / defenses**: Emergency situations may allow post-deprivation hearings.
+
+**Exam triggers**: Student expelled without hearing; government terminates disability benefits; license revoked.
+
+**Common student mistakes**: Finding a property interest in every expectation; ignoring Mathews balancing.
+
+**Citation anchors**: U.S. Const. amend. XIV, § 1; Mathews v. Eldridge, 424 U.S. 319 (1976).
+
+### Substantive Due Process
+
+**Black-letter rule**: Fundamental rights protected from government infringement unless government satisfies strict scrutiny; non-fundamental rights receive rational-basis review.
+
+**Elements / fundamental rights**: privacy (contraception, marriage, procreation, child-rearing, intimate sexual conduct), travel, voting, First Amendment rights.
+
+**Standards of review**: rational basis, intermediate scrutiny, strict scrutiny.
+
+**Exceptions / defenses**: Economic regulation receives rational-basis review.
+
+**Exam triggers**: Abortion regulations (Dobbs returned issue to states), sodomy laws, contraception bans, economic regulation.
+
+**Common student mistakes**: Applying strict scrutiny to economic regulation; treating all privacy rights as equally fundamental post-Dobbs.
+
+**Citation anchors**: Griswold v. Connecticut; Planned Parenthood v. Casey; Dobbs v. Jackson Women's Health Organization; Washington v. Glucksberg.
+
+## Equal Protection
+
+**Black-letter rule**: Government classifications must be justified by the appropriate level of scrutiny.
+
+**Elements / standards**:
+1. Rational basis: non-suspect classifications (economic regulation, age, disability).
+2. Intermediate scrutiny: sex and legitimacy.
+3. Strict scrutiny: race, national origin, alienage (state/local), fundamental rights.
+
+**Exceptions / special rules**: Federal alienage classifications receive rational basis. Affirmative action requires individualized review.
+
+**Exam triggers**: Racial segregation, gender-based military draft, alienage classification by state, welfare residency requirement.
+
+**Common student mistakes**: Applying strict scrutiny to age; confusing state vs federal alienage; assuming all affirmative action survives strict scrutiny.
+
+**Citation anchors**: Brown v. Board of Education; Craig v. Boren; City of Richmond v. J.A. Croson Co.; Students for Fair Admissions v. Harvard.
+
+## First Amendment
+
+### Free Speech
+
+**Black-letter rule**: Government may not abridge speech unless the regulation satisfies the relevant standard of review.
+
+**Elements / categories**:
+- Content-based: strict scrutiny.
+- Content-neutral TPM: intermediate scrutiny (significant interest, narrowly tailored, ample alternatives).
+- Unprotected/lesser-protected: incitement, fighting words, true threats, obscenity, child pornography, defamation, commercial speech.
+
+**Exceptions / tests**: Prior restraints presumptively unconstitutional; Central Hudson test for commercial speech.
+
+**Exam triggers**: Parade permit, protest ban, flag burning, campaign finance, billboard regulation, compelled speech.
+
+**Common student mistakes**: Applying content-neutral scrutiny to content-based ban; missing public-forum status; ignoring overbreadth/vagueness.
+
+**Citation anchors**: Brandenburg v. Ohio; United States v. O'Brien; Central Hudson; Reed v. Town of Gilbert.
+
+### Free Exercise and Establishment
+
+**Black-letter rule**: Government cannot prohibit free exercise or establish religion.
+
+**Elements / tests**:
+- Free exercise: beliefs absolutely protected; conduct regulated under neutral laws of general applicability (Employment Division v. Smith).
+- Establishment: Lemon test (secular purpose, primary effect, excessive entanglement), recently questioned.
+
+**Exam triggers**: Religious exemption request, school prayer, public funding to religious school, religious symbol on public property.
+
+**Common student mistakes**: Assuming every burden on religious conduct violates free exercise; conflating the two religion clauses.
+
+**Citation anchors**: Employment Division v. Smith; Lemon v. Kurtzman; Kennedy v. Bremerton School District.
+
+## Takings
+
+**Black-letter rule**: The government may take private property for public use, provided it pays just compensation.
+
+**Elements / types**:
+- Physical taking.
+- Regulatory taking: deprivation of all economic use (Lucas) or Penn Central multifactor test.
+
+**Exceptions / exactions**: Conditions must have a nexus and rough proportionality with the development's impact.
+
+**Exam triggers**: Downzoning, historic preservation, pipeline easement, mandated dedication of land.
+
+**Common student mistakes**: Treating every regulation that reduces value as a taking; ignoring public-use requirement.
+
+**Citation anchors**: Lucas v. South Carolina Coastal Council; Penn Central; Kelo v. City of New London; Nollan v. California Coastal Commission.
+
+
+## Interstate Relations: Dormant Commerce Clause and Privileges and Immunities
+
+**Black-letter rule**: The dormant commerce clause limits states from discriminating against or unduly burdening interstate commerce; the Article IV privileges and immunities clause bars discrimination against out-of-state citizens with respect to fundamental rights.
+
+**Elements / dormant commerce clause**: a state law burdens interstate commerce; if discriminatory, it is virtually per se invalid unless necessary to achieve a legitimate local purpose with no nondiscriminatory alternatives; nondiscriminatory laws are upheld unless the burden clearly exceeds local benefits (Pike balancing).
+
+**Elements / privileges and immunities**: discrimination against nonresidents; affects a fundamental right (e.g., pursuit of a common calling); requires a substantial reason and less restrictive means.
+
+**Exceptions / defenses**: The market-participant exception to the dormant commerce clause allows a state to favor its own citizens when the state is a participant, not a regulator.
+
+**Exam triggers**: A state bans out-of-state waste; higher fees for nonresident hunters; a residency requirement for certain professions.
+
+**Common student mistakes**: Applying strict scrutiny to all state economic regulation; confusing privileges and immunities with Fourteenth Amendment equal protection; ignoring the market-participant exception.
+
+**Citation anchors**: U.S. Const. art. I, § 8, cl. 3; art. IV, § 2; Pike v. Bruce Church, Inc., 397 U.S. 137 (1970); South-Central Timber Development, Inc. v. Wunnicke, 467 U.S. 82 (1984).
+
+## Issue-Spotting Checklist for Constitutional Law
+
+1. Justiciability: standing, ripeness, mootness, political question.
+2. Actor: Congress → enumerated powers; state → federalism/anti-commandeering/preemption; executive → separation of powers; agency → delegation/deference.
+3. State action required for individual rights.
+4. Due process: procedural (notice/hearing/Mathews) or substantive (fundamental right → strict scrutiny).
+5. Equal protection: suspect/quasi-suspect classification → appropriate scrutiny.
+6. First Amendment: speech (content-based/neutral, forum), religion (free exercise/establishment).
+7. Takings: physical, regulatory, or exaction.
+
+Common cross-topic traps: confusing levels of scrutiny; applying strict scrutiny to economic regulation; missing state-action requirement; conflating the two religion clauses.
+
+## Sample Issue Clusters for Practice
+
+**Justiciability cluster**: Standing (injury/causation/redressability), ripeness, mootness due to voluntary cessation, political question in impeachment.
+**Federalism cluster**: Commerce Clause economic/noneconomic line, anti-commandeering, conditional spending not coercive.
+**Due process cluster**: Property interest in continued public employment, Mathews balancing, fundamental right triggering strict scrutiny.
+**Equal protection cluster**: Suspect racial classification, intermediate scrutiny for sex-based rule, alienage classification by state.
+**First Amendment cluster**: Content-based speech ban, public forum TPM, establishment clause in public school, free-exercise neutral law.
+
+## Common Exam Fact Patterns for Constitutional Law
+
+**Pattern 1 — Standing**: Environmental group sues federal agency over rule that will harm a remote species; injury in fact and redressability.
+**Pattern 2 — Commerce Clause**: Federal statute criminalizes possession of a gun within 1,000 feet of a school; noneconomic local activity analysis.
+**Pattern 3 — Equal protection**: State university uses race as a plus factor in admissions; strict scrutiny and individualized review.
+**Pattern 4 — Free speech**: City bans political billboards but allows commercial billboards; content-based restriction.
+**Pattern 5 — Takings**: Municipality conditions building permit on dedication of a public pathway; nexus and rough proportionality.
+
+## Rule-Statement Templates for Constitutional Law
+
+Use these as starting points, not copied text:
+- "Standing requires injury in fact, causation, and redressability."
+- "Congress may regulate interstate commerce under the channels, instrumentalities, and substantial-effects tests."
+- "Congress cannot commandeer state legislatures or officials into administering federal programs."
+- "A fundamental right triggers strict scrutiny: the government must show a compelling interest and narrow tailoring."
+- "Racial classifications receive strict scrutiny; sex-based classifications receive intermediate scrutiny."
+- "Content-based speech restrictions are subject to strict scrutiny."
+- "The government may take private property for public use only upon payment of just compensation."
+
+## Additional Doctrinal Notes for Constitutional Law
+
+- **State action** is required for most constitutional claims; private actors may be treated as state actors when performing public functions, entwined with the state, or coerced by the state.
+- **Congress's enforcement power under § 5 of the Fourteenth Amendment** is limited to remedial or preventive measures, not new substantive rights.
+- **The contract clause** (Article I, § 10) limits states' ability to impair existing contracts, though the level of scrutiny varies.
+- **The privileges and immunities clause of Article IV** prohibits discrimination against out-of-state citizens with respect to fundamental rights unless there is a substantial reason and less restrictive means.
+- **The dormant commerce clause** limits states from discriminating against or unduly burdening interstate commerce.
+- **Overbreadth and vagueness doctrines** protect against laws that chill protected speech or fail to give fair notice.
+- **Public forums** include streets, parks, and sidewalks; limited and non-public forums may be reserved for certain subjects.
+
+## Key Terms Glossary
+
+- **Standing**: right to bring a lawsuit based on injury, causation, and redressability.
+- **Ripeness**: readiness of a case for judicial review.
+- **Mootness**: absence of a live controversy.
+- **Political question**: issue committed to another branch of government.
+- **Minimum contacts**: connection between defendant and forum for personal jurisdiction.
+- **Strict scrutiny**: compelling government interest + narrow tailoring.
+- **Intermediate scrutiny**: important government interest + substantial relation.
+- **Rational basis**: legitimate interest + rational connection.
+- **Public forum**: government property traditionally open to speech.
+- **Takings**: government action requiring just compensation under the Fifth Amendment.
+
+## Summary and Exam Strategy
+
+Constitutional-law essays are structured by actor and right. Start with justiciability if the facts suggest a threshold problem. Identify the government actor and the relevant power or right, then select the correct standard of scrutiny. Apply the standard element-by-element. Cite landmark cases by name and year. Do not conflate the two religion clauses or skip the state-action requirement.
+

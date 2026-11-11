@@ -1,0 +1,4 @@
+{
+  "_about": "Reviewed endings that scripts/check-truncated-text.mjs flags but are not truncation, plus entries whose cut-off wording cannot be recovered from repo history (reason starts with UNRECOVERABLE). Matched on the sha256 of the exact text: any edit to an entry re-arms the check. \"ends\" is a reading aid only. This public tree ships an empty list; the hosted build overlays the reviewed list with the question bank.",
+  "exceptions": {}
+}

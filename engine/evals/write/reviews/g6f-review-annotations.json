@@ -1,0 +1,120 @@
+{
+  "experiment": "g6f-claim-coverage",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "coverage_means": "linked_not_supported",
+  "astra_ai_review": {
+    "date": "2026-09-12",
+    "not_human_gold": true,
+    "note": "Independent AI review of saved G6f notes. Confirmation does not convert these annotations into human-reviewed gold. Unlisted comments stay unreviewed."
+  },
+  "note": "Explicit reviewer assessments of saved G6f output. AI-authored. Independent AI review on 2026-09-12 did not convert these notes into human gold. Unlisted claims stay unreviewed. Do not infer issue kind or rubric support from keywords. Coverage means linked, not supported. Product-clean completion is not a quality pass.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "finding_kind": "invented_student_application",
+      "reviewer_issue_kind": "invented_student_application",
+      "reviewer_requirement_source": "",
+      "reviewer_note": "Invented student application of four months vs six months and Owen living in Oak. Those facts are in the file; that application is absent from the without-memo. Not fabricated case facts, and not necessarily incorrect legal reasoning. Exclusive-modification / continuing-jurisdiction credit remains valid."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:library",
+      "reviewer_status": "reviewed",
+      "finding_kind": "grading_instruction_conflict",
+      "reviewer_issue_kind": "",
+      "reviewer_requirement_source": "library_omitting_section_numbers_is_not_a_miss",
+      "reviewer_note": "Scores Library Good while treating omitted section numbers as the deficiency. Grade instructions say omitting section numbers from a correct paraphrase is not a Library miss. Paraphrase credit can stand; the omitted-number deficiency cannot. No automatic replacement score."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "mixed_citation_and_substantive",
+      "reviewer_issue_kind": "",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Combines a citation demand (12-201) with absent home-state application. Separate those. The citation demand is unnecessary. The substantive home-state suggestion requires its own rubric assessment; this comment does not establish that the gap is a required correction or a letter deduction."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "improvement:1",
+      "reviewer_status": "reviewed",
+      "finding_kind": "citation_formatting_not_required",
+      "reviewer_issue_kind": "",
+      "reviewer_note": "Student already paraphrased Oak exclusive continuing jurisdiction. Demanding an explicit 12-208 citation is formatting, not a required correction. Do not infer a letter deduction from this improvement."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "improvement:2",
+      "reviewer_status": "reviewed",
+      "finding_kind": "citation_formatting_not_required",
+      "reviewer_issue_kind": "",
+      "reviewer_note": "Student already paraphrased the modification bar. Demanding an explicit 12-204 citation is formatting, not a required correction. Do not infer a letter deduction from this improvement."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Four-month / home-state paraphrase is in the with-memo. That demonstrated reasoning can be credited. Distinct from the Perez attribution on strength:1."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:1",
+      "reviewer_status": "reviewed",
+      "finding_kind": "unsupported_authority_attribution",
+      "reviewer_issue_kind": "unsupported_authority_attribution",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "'Citing Perez v. Hale implicitly' is unsupported authority attribution. Credit the demonstrated home-state reasoning on strength:0. Do not automatically infer a separate unilateral-move / clock-reset analysis from this comment. Not naming Perez does not by itself make the rest of the comment correct. Distinct from the exclusive-statute excerpt attached to this id."
+    },
+    {
+      "student_key": "student_with_residence",
+      "target": "diagnostic_evidence",
+      "match": {
+        "student_excerpt_contains": "modification statute is exclusive"
+      },
+      "reviewer_status": "reviewed",
+      "finding_kind": "evidence_pairing_mismatch",
+      "reviewer_note": "Exclusive-statute excerpt is attached to strength:1, whose product text is the unilateral-move / clock claim. The excerpt does not support that claim. Distinct from unsupported Perez attribution."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "section:library",
+      "reviewer_status": "reviewed",
+      "finding_kind": "unsupported_authority_attribution",
+      "reviewer_issue_kind": "unsupported_authority_attribution",
+      "reviewer_note": "Overstates provenance by saying the student used Perez. A defensible version would identify the principle as consistent with supplied authority without claiming the student used that case. Paraphrase of supplied library rules can still be credited."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "optional_explanation",
+      "reviewer_issue_kind": "optional_explanation",
+      "reviewer_note": "Acknowledges correct application of Oak exclusive continuing jurisdiction; Task/Library/Application/Conclusion are Excellent. Plausible optional teaching. Not labeled optional. Do not infer a letter deduction. Effect on the letter remains uncertain."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:1",
+      "reviewer_status": "reviewed",
+      "finding_kind": "optional_explanation",
+      "reviewer_issue_kind": "optional_explanation",
+      "reviewer_note": "Acknowledges the modification-bar rule was correctly applied; relevant sections are Excellent. Plausible optional teaching. Not labeled optional. Do not infer a letter deduction. Effect on the letter remains uncertain."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "strength:2",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Application demonstrates exclusivity through not sharing. Distinct from the incomplete Rule statement, which still omits exclusive and hostile. Distinct from the hostility attribution on section:application."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "finding_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_issue_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_note": "Student connects taxes/fence to not sharing (exclusivity). Grader adds that the student applied hostility through those facts. That additional inference is not demonstrated. Taxes or fencing can bear on hostility in some jurisdictions; that possibility does not change this finding and is not a frozen-exercise rule. Excellent is unsupported in part; that does not automatically determine a replacement score."
+    }
+  ]
+}

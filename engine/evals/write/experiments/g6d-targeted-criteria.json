@@ -1,0 +1,50 @@
+{
+  "experiment": "g6d-grounding",
+  "frozen_at": "2026-09-11",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "g6c_prompt_version": "2026-09-10-g6c",
+  "grade_prompt_version_target": "2026-09-10-g6d",
+  "g6c_artifact": "g6d-g6c-grounding-first-attempt.json",
+  "candidate_artifact": "g6d-evidence-first-attempt.json",
+  "do_not_overwrite": [
+    "g5-v3-baseline-first-attempt.json",
+    "g6-dev-first-attempt.json",
+    "g6c-dev-first-attempt.json"
+  ],
+  "review_method": "claim_by_claim_manual",
+  "checks_are": "candidate_findings_only",
+  "quote_match_is": "provenance_only",
+  "hypothesis": "Unchanged G6c still credits undemonstrated reasoning. An evidence-linked candidate must attach a short exact student excerpt to praise, and must mark omission criticism as absence or incorrect_statement. Diagnostic evidence is not part of the product feedback contract. Adding or removing the frozen evidence should change the corresponding feedback while retaining valid paraphrase credit and criticism of genuine gaps.",
+  "cases": [
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without"
+    },
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with"
+    }
+  ]
+}

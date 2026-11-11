@@ -1,0 +1,13 @@
+# Never upload local study dumps or the local engine tree to Pages
+LAW */
+new /
+engine/
+node_modules/
+.wrangler/
+.git/
+*.log
+*.pdf
+*.zip
+results.tsv
+tests/launch-feed.png
+.critiquito-readonly*

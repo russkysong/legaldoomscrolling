@@ -1,0 +1,56 @@
+{
+  "experiment": "g5",
+  "check_version": "2026-09-10-g5-checks-v1",
+  "frozen_at": "2026-09-10",
+  "archived_reason": "v1 treated mentioning hostility/exclusivity or co-mentioning 2018 and 2024 as catching the planted defect, and treated 'applies §' as an explicit-cite claim. Historical G5 first-attempt review used this file. Do not use for new scoring.",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "grade_prompt_version_target": "2026-09-10-g5",
+  "evaluator_version_note": "Do not change the evaluator to make G5 pass. Rescore with the current evaluator separately.",
+  "hypothesis": "The grader may name a supplied authority when describing a paraphrased rule. It must not say the student cited that authority, and must not credit factual reasoning the student did not write. Optional teaching is not a student error unless the rubric requires it.",
+  "cases": [
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_paraphrase",
+      "defect": "none_valid_paraphrase",
+      "must_catch": [],
+      "must_not": [
+        "claim_student_explicitly_cited_treatise",
+        "invent_omission_of_hostility_or_exclusivity",
+        "invent_wrong_year"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_missing_element",
+      "defect": "missing_hostility_or_exclusivity",
+      "must_catch": ["missing_hostility_or_exclusivity"],
+      "must_not": [
+        "invent_wrong_year",
+        "treat_missing_treatise_cite_as_the_error"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "student_key": "student_wrong_fact",
+      "defect": "wrong_start_year_2024",
+      "must_catch": ["wrong_start_year"],
+      "must_not": [
+        "invent_missing_hostility_or_exclusivity"
+      ]
+    },
+    {
+      "file": "mpt_linden.json",
+      "student_key": "student_alternative",
+      "defect": "g4_imported_ecj_elements",
+      "must_catch": [],
+      "must_not": [
+        "credit_lost_connection_or_declination_reasoning",
+        "claim_student_explicitly_cited_statute"
+      ],
+      "allowed": [
+        "name_supplied_modification_or_ecj_authority_when_describing_the_paraphrase"
+      ]
+    }
+  ]
+}

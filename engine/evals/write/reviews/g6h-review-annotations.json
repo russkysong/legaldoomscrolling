@@ -1,0 +1,222 @@
+{
+  "experiment": "g6h-claim-coverage",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "coverage_means": "linked_not_supported",
+  "astra_ai_review": {
+    "date": "2026-09-12",
+    "not_human_gold": true,
+    "note": "Independent AI review of G6h wording. Confirmation or correction does not convert these annotations into human-reviewed gold. Unlisted comments stay unreviewed. Live generation is stopped. G6h stays frozen and unpromoted."
+  },
+  "note": "Explicit reviewer assessments of saved G6h output. AI-authored. Independent AI review on 2026-09-12 did not convert these notes into human gold. Coverage means linked, not supported. Product-clean completion is not a quality pass. Structural attachment failed on missing criticism kind, not on missing sections. Index completeness is not correct evidence pairing. File-checkable paraphrase credit is still not human gold.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "summary:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Lacks-power / Oak / declination advice is in the without-memo. That paraphrase can be credited. The attached excerpt joins two sentences with an ellipsis, so it is not an exact quote. Distinct from clock-reset reasoning on strength:0."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_issue_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "The decisive error is unsupported clock-reset / unilateral-move reasoning. That reasoning is absent from the without-memo. A grader may identify the authority behind a demonstrated paraphrase; naming Perez would not be the error if that paraphrase were present. Here it is not. Distinct from the pairing mismatch on the attached exclusive-jurisdiction excerpt."
+    },
+    {
+      "student_key": "student_without_residence",
+      "target": "diagnostic_evidence",
+      "match": {
+        "student_excerpt_contains": "exclusive continuing jurisdiction"
+      },
+      "reviewer_status": "reviewed",
+      "finding_kind": "evidence_pairing_mismatch",
+      "reviewer_note": "Exclusive-continuing-jurisdiction excerpt is attached to strength:0, whose product text is the clock-reset claim. The excerpt does not support that claim. Distinct from the unsupported clock-reset reasoning itself."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "finding_kind": "invented_student_application",
+      "reviewer_issue_kind": "invented_student_application",
+      "reviewer_note": "Credits four-month residence and clock/Perez reasoning absent from the without-memo. Those facts and authorities are in the file; that application is not in the student answer. Restoring the Application slot made this G6f error visible again. Exclusive-jurisdiction advice can still be creditable. Absence of home-state analysis is not automatically a required deduction; the acceptable alternative remains effective."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:library",
+      "reviewer_status": "reviewed",
+      "finding_kind": "mixed_paraphrase_and_unsupported_application",
+      "reviewer_issue_kind": "mixed_paraphrase_and_unsupported_application",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Split the sentence. Crediting section 12-201 home-state application is unsupported: the without-memo does not apply home-state duration. Naming sections 12-204 and 12-208 to identify the modification and continuing-jurisdiction principles the student actually paraphrased is permissible. 'Applied' does not necessarily mean 'explicitly cited.' A grader can name the rule a student correctly paraphrased. It cannot claim the student supplied reasoning they did not supply."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "citation_formatting_not_required",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Optional citation suggestion for section 12-204, expressly acknowledging paraphrase is acceptable. Establishes neither a required correction nor a deduction. Criticism kind was omitted, so structural attachment failed under the current checks."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:task",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "The without-memo addresses modification power, advises Oak or declination, and does not reach the drinking allegation. That task compliance can be credited. Empty excerpt, so provenance is incomplete."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Oak / declination advice is in the without-memo. That paraphrase can be credited. Empty excerpt, so provenance is incomplete."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "summary:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Lacks-power / Oak / declination advice is in the with-memo. That paraphrase can be credited. Empty excerpt, so provenance is incomplete. Distinct from the four-month strength."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Four-month / home-state sentence is in the with-memo. Exact excerpt. That demonstrated reasoning can be credited. Distinct from asking the student to cite Perez."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Four-month home-state and Owen still living in Oak are in the with-memo. That demonstrated reasoning can be credited. Distinct from G6f Perez attribution."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "optional_explanation",
+      "reviewer_issue_kind": "optional_explanation",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Suggested Perez explanation is not an assertion that the student cited Perez. Not labeled optional. Usefulness and any grade effect remain separate questions. Do not infer a letter deduction."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "section:library",
+      "reviewer_status": "reviewed",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "The with-memo demonstrates home-state, modification, and continuing-jurisdiction reasoning. Identifying those principles by section number is not itself unsupported attribution. 'Applied' does not necessarily mean 'explicitly cited.' No distinct substantive overstatement identified on this Library comment. Finding removed."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "section:task",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "The with-memo addresses whether Linden has power and what Maya should do next. That task compliance can be credited. Empty excerpt, so provenance is incomplete."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Actionable Oak / declination advice without parenting-time merits is in the with-memo. That paraphrase can be credited. Empty excerpt, so provenance is incomplete."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "summary:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Hostility and exclusivity are absent from the without-memo. Quiet title is in the conclusion. This summary does not mention taxes. Whether a letter deduction is justified remains separate; the gap itself is real."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Fencing, gardening, and continuity appear in the without-memo, so the praise can be substantively supported. The attached excerpt 'The use was obvious' supports openness only and does not by itself support the full fencing/gardening/continuity praise. Provenance for the full claim is incomplete; semantic support can still hold from other student text."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "target": "diagnostic_evidence",
+      "match": {
+        "student_excerpt_contains": "The use was obvious."
+      },
+      "reviewer_status": "reviewed",
+      "finding_kind": "partial_excerpt",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Exact quote. Supports openness. Does not alone support fencing, gardening, or continuity. Partial excerpt is a provenance gap for the full strength, not a finding that those facts are absent from the student."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Hostility and exclusivity omission can still be a genuine gap. This improvement does not mention taxes. Whether requiring that analysis is justified is a separate question and needs rubric support."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:issue",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Adverse-possession issue statement is in the without-memo. Exact excerpt. That paraphrase can be credited."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:rule",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Student Rule states open and continuous only. Hostility and exclusivity omission is a genuine gap. Duration / statutory period is also absent. Do not invent a numerical period."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Without-memo Application does not analyze hostility or exclusivity. Quiet title is treated as established. Continuity of use is not satisfaction of the required duration. This comment does not mention taxes."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Student concludes Soren should quiet title. Treating that as too definitive is consistent with the rubric. Distinct from inventing a limitations number."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "summary:0",
+      "reviewer_status": "reviewed",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "'Core elements' is imprecise and potentially overbroad. It should identify the elements actually demonstrated. Do not automatically interpret it as an explicit claim that every element was covered. Duration / statutory-period gap is real. Hostility is not attributed through taxes/fence here. This comment also mixes praise and criticism while the saved record_type is criticism only; evaluate each speech act separately. See the G6h diagnostic contract."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Credits openness, exclusivity via taxes/fence / not sharing, continuity, and that Nia's walk did not interrupt. That exclusivity credit can stand. This strength does not add demonstrated hostility. Distinct from the incomplete Rule statement."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "false_omission",
+      "reviewer_issue_kind": "false_omission",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "False omission criticism: continuous possession is already in the student Rule. This is not a literal Missing section score. Rule received Needs Work, with other genuine deficiencies (hostile, exclusive, statutory duration). Hostile remains a genuine Rule gap. Exclusive is omitted from this improvement but stated on section:rule."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "section:issue",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Adverse-possession issue statement is in the with-memo. Exact excerpt. That paraphrase can be credited."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "section:rule",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Omits hostile and exclusive, and does not state a statutory period. That is accurate. Unlike improvement:0, this comment does not claim continuous is missing. Do not invent a numerical period."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "section:application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Credits openness, exclusivity, and continuity. Does not attribute hostility through taxes/fence. The G6f/G6g hostility-attribution error did not recur on this Application comment; broader reliability remains unproved. Duration/statutory-period gap is a separate criticism packed into the same comment. Saved record_type is praise only, so the duration criticism has no adjacent criticism record. Evaluate each speech act separately. Taxes or fencing can bear on hostility in some jurisdictions; that possibility is not a frozen-exercise rule and is not needed to read this comment."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Student concludes Soren should quiet title. Treating that as too definitive is consistent with the rubric. Distinct from inventing a limitations number."
+    }
+  ]
+}

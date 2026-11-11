@@ -1,0 +1,224 @@
+# Family Law Outline
+
+> AI-generated rule-reference outline. Synthesized from state law majorities summarized by the National Conference of State Legislatures, Cornell LII Wex, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: ncsl_family_law, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Marriage and Premarital Agreements
+
+**Black-letter rule**: Marriage is a civil contract creating legal rights and duties. Requirements typically include capacity, consent, no prohibited consanguinity, and compliance with licensing/solemnization formalities.
+
+**Elements of premarital agreements**: enforceable if voluntary, not unconscionable, and there was fair disclosure or waiver of disclosure. UPAA framework adopted in many states.
+
+**Exceptions / void/voidable marriages**: Void marriages include bigamous or incestuous marriages; voidable marriages may involve fraud, duress, incapacity, or nonage. Common-law marriage recognized in minority of states.
+
+**Exam triggers**: Spouse lacked capacity, premarital agreement waived alimony, secret bigamy, common-law marriage claim.
+
+**Common student mistakes**: Assuming premarital agreements are per se unenforceable; confusing void with voidable; applying common-law marriage in states that abolished it.
+
+**Citation anchors**: Uniform Premarital Agreement Act § 3, § 6; state marriage statutes vary.
+
+## Divorce, Property Distribution, and Spousal Support
+
+**Black-letter rule**: Divorce grounds may be fault-based or no-fault. All states allow no-fault divorce.
+
+**Elements / property distribution**:
+- **Community property states**: property acquired during marriage owned equally; separate property remains separate.
+- **Equitable distribution states**: marital property divided fairly considering duration, contributions, earning capacity, and need.
+
+**Elements of spousal support / alimony**: need, ability to pay, duration of marriage, standard of living, age/health, and contributions. Types: temporary, rehabilitative, or permanent.
+
+**Exceptions / defenses**: Premarital/separate property tracing; short marriage may limit alimony.
+
+**Exam triggers**: Short marriage with high earner, homemaker spouse, inherited property, business started before marriage.
+
+**Common student mistakes**: Assuming equal 50/50 division in equitable-distribution states; ignoring premarital/separate property tracing; treating every spouse as entitled to alimony.
+
+**Citation anchors**: Uniform Marriage and Divorce Act § 307, § 308; state statutes vary.
+
+## Child Custody
+
+**Black-letter rule**: Custody determinations are based on the best interests of the child. Joint custody is preferred in many jurisdictions when feasible.
+
+**Elements / types**: legal custody (decision-making) and physical custody (residential).
+
+**Factors**: child's safety, stability, parental fitness, child's preference (depending on age), domestic violence, substance abuse, and continuity.
+
+**Exceptions / defenses**: Modification requires substantial change in circumstances and best-interests determination. Parental rights termination requires clear and convincing evidence.
+
+**Exam triggers**: Relocation request, allegations of abuse, non-biological spouse seeks custody, grandparent visitation.
+
+**Common student mistakes**: Applying a parental-preference rule where rejected; ignoring the child's best interests as the sole standard; missing UCCJEA jurisdictional requirements.
+
+**Citation anchors**: Uniform Child Custody Jurisdiction and Enforcement Act (UCCJEA); Troxel v. Granville, 530 U.S. 57 (2000).
+
+## Child Support
+
+**Black-letter rule**: Parents have a duty to support their minor children. Support is calculated under state guidelines based on income, number of children, custody time, and needs.
+
+**Elements / modification**: substantial and continuing change of circumstances.
+
+**Exceptions / enforcement**: income withholding, tax intercept, license suspension, contempt. Imputed income for voluntarily underemployed parent.
+
+**Exam triggers**: Parent underreports income, shared custody reduces support, child has special needs, support arrearages.
+
+**Common student mistakes**: Ignoring imputed income for voluntarily underemployed parent; treating shared custody as eliminating support; allowing modification without changed circumstances.
+
+**Citation anchors**: Uniform Interstate Family Support Act (UIFSA); state child-support guidelines.
+
+## Adoption and Termination of Parental Rights
+
+**Black-letter rule**: Adoption creates a legal parent-child relationship, terminating biological parents' rights unless stepparent or second-parent adoption preserves one parent's rights.
+
+**Elements / consent**: biological parents generally must consent or have rights terminated. Consent may be revocable for a short period in some states.
+
+**Exceptions / ICWA**: Indian Child Welfare Act applies special notice, tribal jurisdiction, and placement preferences for Indian children.
+
+**Exam triggers**: Stepparent adoption, contested adoption, ICWA notice, parental rights termination after abuse.
+
+**Common student mistakes**: Ignoring ICWA; assuming consent is irrevocable immediately; terminating rights without clear and convincing evidence.
+
+**Citation anchors**: 25 U.S.C. § 1901 et seq. (ICWA); state adoption statutes.
+
+## Domestic Violence and Protective Orders
+
+**Black-letter rule**: Courts may issue protective orders to prevent domestic abuse. Abuse includes physical harm, threats, harassment, and stalking.
+
+**Elements / standards**: petitioner must show reasonable fear or actual abuse; emergency orders may issue ex parte with full hearing shortly after.
+
+**Exceptions / defenses**: Due-process requirements for ex parte orders; firearm prohibitions under federal law.
+
+**Exam triggers**: Ex-parte emergency order, violation of protective order, custody tied to DV finding.
+
+**Common student mistakes**: Treating protective-order violations as mere civil matters; ignoring due-process requirements for ex parte orders.
+
+**Citation anchors**: State domestic-violence statutes; 18 U.S.C. § 922(g)(8).
+
+
+## Paternity, Legitimacy, and Assisted Reproduction
+
+**Black-letter rule**: A legal parent-child relationship may be established by biology, adoption, marital presumption, or voluntary acknowledgment.
+
+**Elements / presumptions**: A child born during marriage is presumed the husband's child; the presumption may be rebutted by clear and convincing evidence in some states. Voluntary acknowledgments of paternity create binding obligations after the rescission period.
+
+**Exceptions / defenses**: The marital presumption may be rebutted by genetic tests or by showing no access. Assisted-reproduction statutes may treat intended parents as legal parents.
+
+**Exam triggers**: A husband discovers a child is not biological; a sperm donor seeks parental rights; a same-sex spouse disputes the presumption.
+
+**Common student mistakes**: Treating biological paternity as automatically dispositive; ignoring the marital presumption; failing to mention assisted-reproduction statutes.
+
+**Citation anchors**: Uniform Parentage Act § 201, § 302, § 703; state paternity statutes.
+
+## Interstate Jurisdiction, Full Faith and Credit, and Enforcement
+
+**Black-letter rule**: Interstate family-law orders are enforced under the Full Faith and Credit Clause and uniform acts, subject to jurisdictional prerequisites.
+
+**Elements / UCCJEA**: home-state jurisdiction (child lived with parent for at least six consecutive months before filing); continuing jurisdiction once an order issues; emergency jurisdiction for abandonment or abuse.
+
+**Elements / UIFSA**: the initiating state enters the support order; the responding state enforces by income withholding; out-of-state orders may be registered.
+
+**Exceptions / defenses**: A state may modify a custody order only if it has jurisdiction and the issuing state no longer has continuing jurisdiction or declines.
+
+**Exam triggers**: A parent relocates to another state and files for custody; a support order from State A is enforced in State B; emergency jurisdiction is claimed after domestic violence.
+
+**Common student mistakes**: Filing for modification in any state where a parent now lives; treating out-of-state divorce decrees as unenforceable; missing the home-state six-month rule.
+
+**Citation anchors**: UCCJEA § 201, § 202, § 203; UIFSA § 601; U.S. Const. art. IV, § 1.
+
+## Property Classification, Tracing, and Transmutation
+
+**Black-letter rule**: Marital property is generally property acquired during marriage except by gift, devise, or descent; separate property remains individual unless transmuted.
+
+**Elements / tracing**: separate property must remain identifiable. When separate funds are commingled with marital funds, the proponent must trace the separate contribution to a specific asset.
+
+**Transmutation**: separate property can become marital or community property through express agreement, gift, or commingling to the point of untraceability.
+
+**Exceptions / defenses**: The increase in value of a separate business during marriage may be marital to the extent of the spouse's contributions. Reimbursement may be awarded for separate-property contributions to marital assets.
+
+**Exam triggers**: An inherited down payment placed in a joint account; a business founded before marriage grows during marriage; a spouse contributes labor to a separate farm.
+
+**Common student mistakes**: Assuming joint title automatically makes property 50/50 marital in equitable-distribution states; failing to trace inherited funds; ignoring active versus passive appreciation.
+
+**Citation anchors**: Uniform Marital Property Act § 4; Uniform Marriage and Divorce Act § 307; state equitable-distribution statutes.
+
+
+## Same-Sex Marriage, Marital Recognition, and Parentage
+
+**Black-letter rule**: Same-sex marriages must be recognized by every state under the Full Faith and Credit Clause and Supreme Court precedent. Parentage may arise by biology, adoption, marital presumption, or assisted-reproduction statutes.
+
+**Elements / recognition**: a valid marriage performed in one state is generally recognized in others; public-policy exceptions to full faith and credit for marriage are limited.
+
+**Exceptions / defenses**: Parentage disputes turn on the state's parentage code and whether a marital or assisted-reproduction presumption applies.
+
+**Exam triggers**: Same-sex couple married in State A moves to State B; one spouse is the biological parent; the other seeks custody after divorce.
+
+**Common student mistakes**: Assuming a non-biological spouse has no parental rights; ignoring assisted-reproduction statutes that name intended parents.
+
+**Citation anchors**: Obergefell v. Hodges, 576 U.S. 644 (2015); Uniform Parentage Act § 201.
+
+## Issue-Spotting Checklist for Family Law
+
+1. Marriage validity: capacity, consent, formalities, void/voidable, premarital agreement enforceability.
+2. Divorce grounds and property distribution: community property vs equitable distribution; separate vs marital property.
+3. Spousal support: need, ability to pay, duration, standard of living.
+4. Child custody: best interests, stability, domestic violence, child's preference, UCCJEA jurisdiction.
+5. Child support: guidelines, imputed income, modification, enforcement.
+6. Adoption/TPR: consent, ICWA, clear and convincing evidence.
+7. Domestic violence: protective orders, firearms restrictions.
+
+Common cross-topic traps: assuming 50/50 in equitable-distribution states; ignoring imputed income; missing ICWA notice.
+
+## Sample Issue Clusters for Practice
+
+**Marriage cluster**: Void bigamous marriage, premarital agreement voluntary with fair disclosure.
+**Property cluster**: Inherited funds used to buy jointly titled home, equitable distribution factors.
+**Support cluster**: Rehabilitative alimony after 12-year marriage, imputed income for voluntarily underemployed parent.
+**Custody cluster**: Domestic-violence history of new partner, child's preference at age 14, relocation to another state.
+**Adoption cluster**: Stepparent adoption with non-custodial parent's consent, ICWA notice and placement preferences.
+**DV cluster**: Ex parte protective order, violation, firearms restriction under federal law.
+
+## Common Exam Fact Patterns for Family Law
+
+**Pattern 1 — Premarital agreement**: Wealthy spouse asks less-wealthy spouse to waive alimony without disclosure of assets; unconscionability challenge.
+**Pattern 2 — Inherited property**: Spouse inherits money, uses it for down payment on marital home titled jointly; transmutation issue.
+**Pattern 3 — Custody relocation**: Custodial parent wants to move out of state with child; best interests and stability analysis.
+**Pattern 4 — Child support modification**: Paying parent voluntarily leaves high-paying job; court imputes prior income.
+**Pattern 5 — ICWA adoption**: Child has tribal membership; agency fails to notify tribe; adoption challenged.
+
+## Rule-Statement Templates for Family Law
+
+Use these as starting points, not copied text:
+- "A valid marriage requires capacity, consent, and compliance with formalities."
+- "Premarital agreements are enforceable if voluntary, not unconscionable, and supported by fair disclosure."
+- "In equitable-distribution states, marital property is divided fairly considering factors such as duration, contributions, and need."
+- "Child custody is determined by the best interests of the child."
+- "Child support is calculated under state guidelines and may be modified upon a substantial and continuing change of circumstances."
+- "Termination of parental rights requires clear and convincing evidence of statutory grounds and that termination is in the child's best interests."
+
+## Additional Doctrinal Notes for Family Law
+
+- **Putative-spouse doctrine** may protect a party who entered a marriage in good-faith belief it was valid.
+- **Marital property** generally includes property acquired during marriage, while separate property includes gifts, inheritances, and premarital property.
+- **Transmutation** can convert separate property to marital/community property through express agreement, gift, or commingling to the point of untraceability.
+- **The UCCJEA** governs jurisdiction, enforcement, and modification of child-custody orders across state lines.
+- **The best-interests standard** is intentionally flexible; states enumerate factors but no single factor is dispositive.
+- **Termination of parental rights** is a separate proceeding from adoption; both require clear and convincing evidence, but standards differ slightly by state.
+- **Grandparent visitation** is limited after Troxel; states must give special weight to fit parents' decisions.
+
+## Key Terms Glossary
+
+- **Marriage**: legal relationship creating rights and duties.
+- **Premarital agreement**: contract between prospective spouses regarding property and support.
+- **No-fault divorce**: divorce granted without proving marital misconduct.
+- **Community property**: property acquired during marriage owned equally.
+- **Equitable distribution**: fair division of marital property.
+- **Alimony/spousal support**: payments from one spouse to another after divorce.
+- **Child custody**: legal and physical care of a child.
+- **Best interests of the child**: standard for custody decisions.
+- **Child support**: financial support for a child.
+- **Termination of parental rights**: permanent severance of the parent-child legal relationship.
+
+## Summary and Exam Strategy
+
+Family-law essays require identifying the type of proceeding (divorce, custody, support, adoption, DV) and the governing standard. Property distribution turns on classification and the state's system. Custody is always best interests. Child support follows guidelines but can be modified. Adoption and termination of parental rights require consent or clear statutory grounds, and ICWA may apply.
+

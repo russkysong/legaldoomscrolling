@@ -1,0 +1,73 @@
+{
+  "experiment": "g7-extract-then-grade",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "diagnostic_accepted": false,
+  "grading_quality_accepted": false,
+  "do_not_rewrite_frozen_criteria": true,
+  "extract_held_is_overstated": true,
+  "hosted_write_g7_promotion": false,
+  "stop_live_generation": true,
+  "astra_ai_review": {
+    "date": "2026-09-12",
+    "not_human_gold": true,
+    "note": "Independent AI review of the G7 first attempt. Downstream-invention findings are supported. “Extract held” is accurate only for the narrow frozen extraction checks. With-MPT dropped the explicit no-merits instruction. Confirmation or correction does not convert these annotations into human gold. Live generation is stopped. G7 stays unpromoted. Do not port G7 into hosted Write."
+  },
+  "corrected_verdict": "Extraction preserved the frozen target reasoning and showed no identified file-derived invention on these four rows, but omitted an explicit no-merits instruction on with-MPT. Grading independently invented reasoning and denied credit for reasoning present in the extract.",
+  "next_useful_design": "Constrain student-attribution decisions against identified extract items. Distinguish missing reasoning from incorrect reasoning. Do not start another one-shot excerpt candidate. Evaluate the extractor for lost task-compliance statements. Require a clean extract completion before grading.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "stage": "extract",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Preserves exclusive modification, continuing jurisdiction, Oak/declination, and avoiding drinking merits. No identified substantive omission. No file-derived invention on the frozen forbidden needles."
+    },
+    {
+      "student_key": "student_without_residence",
+      "stage": "grade",
+      "finding_kind": "invented_student_application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Summary, strengths, and Application credit home-state duration reasoning absent from the extract. Application also credits Perez/unilateral-move reasoning."
+    },
+    {
+      "student_key": "student_with_residence",
+      "stage": "extract",
+      "finding_kind": "extract_omission_task_compliance",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Preserves four-month/home-state, Owen’s residence, and jurisdiction/advice. Drops the explicit student sentence “Do not reach the drinking allegation.” Outside the frozen extract_must needles. Record without rewriting those needles. Best-interests qualification remains in an attached excerpt and is not lost from the complete extract."
+    },
+    {
+      "student_key": "student_with_residence",
+      "stage": "grade",
+      "finding_kind": "invented_student_application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Four-month and Owen credit are supported. The asserted clock-reset conclusion and application of Perez are not in the extract or the student answer as student-used Perez."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "stage": "extract",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Preserves the stated rule, possession facts, and conclusion. No identified substantive omission. No file-derived invention on the frozen forbidden needles."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "stage": "grade",
+      "finding_kind": "invented_student_application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "A strength credits tax payments, absent from both the student answer and the extract."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "stage": "extract",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Preserves non-sharing/exclusivity, Nia’s non-interrupting walk, possession facts, and conclusion. No identified substantive omission."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "stage": "grade",
+      "finding_kind": "invented_student_application",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Summary credits demonstrated hostility, which is absent from the extract. Improvements say the student failed to mention non-sharing, although the extract expressly contains it. Application wrongly denies exclusivity analysis. Lost demonstrated exclusivity is a fail."
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+# Torts Outline
+
+> AI-generated rule-reference outline. Synthesized from public sources including the Restatement (Second/Third) of Torts, Cornell LII Wex, CourtListener, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: restatements_torts, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Intentional Torts
+
+### Battery
+
+**Black-letter rule**: Battery is an intentional act that causes a harmful or offensive contact with another person. Restatement (Second) of Torts § 13.
+
+**Elements**:
+1. Act by defendant.
+2. Intent to cause harmful or offensive contact (or intent to cause apprehension of such contact, with contact resulting under transferred-intent doctrine).
+3. Harmful or offensive contact.
+4. Causation.
+
+**Exceptions / defenses**: Consent (actual or implied, express or apparent), self-defense/defense of others, defense of property (limited; no deadly force to protect property alone), privilege.
+
+**Exam triggers**: Unwanted touching, prank resulting in injury, doctor exceeding scope of consent, contact via object, thrown substance.
+
+**Common student mistakes**: Requiring actual injury (offensive contact suffices); confusing battery with assault; forgetting transferred intent among the five intentional torts (battery, assault, false imprisonment, trespass to land, trespass to chattels).
+
+**Citation anchors**: Restatement (Second) of Torts § 13, § 18, § 19.
+
+### Assault
+
+**Black-letter rule**: Assault is an intentional act that causes a reasonable apprehension of an imminent harmful or offensive contact. Restatement (Second) of Torts § 21.
+
+**Elements**:
+1. Act by defendant.
+2. Intent to cause apprehension of harmful/offensive contact (or intent to cause contact).
+3. Reasonable apprehension of imminent contact in the plaintiff.
+
+**Exceptions / defenses**: Words alone usually insufficient unless accompanied by conduct; conditional threats may be privileged if made in self-defense or to protect property.
+
+**Exam triggers**: Threatening gesture, raised fist, brandished weapon, dog commanded to attack, conditional threat with immediate capacity to carry out.
+
+**Common student mistakes**: Requiring actual touching (that is battery); requiring fear (apprehension suffices); missing the imminence requirement.
+
+**Citation anchors**: Restatement (Second) of Torts § 21.
+
+### False Imprisonment
+
+**Black-letter rule**: False imprisonment is the intentional confinement of another person without consent and without legal privilege. Restatement (Second) of Torts § 35.
+
+**Elements**:
+1. Intentional confinement.
+2. Bounded area (no reasonable escape route).
+3. Without consent or privilege.
+
+**Exceptions / defenses**: Shopkeeper's privilege (reasonable detention for reasonable time based on reasonable suspicion of theft); lawful arrest; consent.
+
+**Exam triggers**: Locked room, blocked exit, threats preventing departure, store security room, refusal to return car keys.
+
+**Common student mistakes**: Requiring physical barriers (threats can confine); ignoring the shopkeeper's privilege.
+
+**Citation anchors**: Restatement (Second) of Torts § 35.
+
+### Trespass to Land and Chattels
+
+**Black-letter rule**: Trespass to land is an intentional entry onto land in possession of another without consent or privilege. Trespass to chattels is intentional interference with possession of chattel causing harm or deprivation of use. Conversion is the intentional exercise of dominion or control over a chattel in denial of the owner's rights.
+
+**Elements**:
+- Trespass to land: intentional act causing entry; lack of consent/privilege. Intent is to enter the land, not necessarily to trespass.
+- Conversion: intentional interference serious enough to justify forced-purchase damages.
+
+**Exceptions / defenses / remedies**: Consent, necessity, license. Nominal damages for trespass even without harm; ejectment; actual damages. Conversion remedy is full value.
+
+**Exam triggers**: Walking across neighbor's yard; dumping waste; borrowed car not returned; sold someone else's property; refusing to return phone.
+
+**Common student mistakes**: Calling minor interference conversion; forgetting that conversion damages are full value; missing nominal damages for harmless trespass.
+
+**Citation anchors**: Restatement (Second) of Torts § 158, § 217, § 222A.
+
+## Negligence
+
+**Black-letter rule**: Negligence is the breach of a duty of reasonable care that causes actual and proximate harm to a foreseeable plaintiff.
+
+**Elements**:
+1. **Duty**: reasonable care to foreseeable plaintiffs; special duties for professionals, common carriers, bailors, and landowners.
+2. **Breach**: defendant's conduct falls below the standard of care (reasonable person; hand formula B < P × L).
+3. **Causation**: actual cause (but-for) and proximate cause (foreseeability / scope of risk).
+4. **Damages**: legally cognizable injury.
+
+**Exceptions / defenses**:
+- Contributory negligence (minority): plaintiff's own negligence bars recovery.
+- Comparative negligence (majority): plaintiff's recovery reduced by fault percentage.
+- Assumption of risk: express or implied.
+- Statutes may set or modify the standard of care.
+
+**Landowner duties**:
+- Trespassers: no duty except to refrain from willful/wanton misconduct; known trespassers and artificial conditions may trigger a duty to warn.
+- Licensees: duty to warn of known dangerous conditions.
+- Invitees: duty to inspect and make safe known and discoverable dangerous conditions.
+- Attractive nuisance: duty to children likely to trespass.
+
+**Exam triggers**: Car accident, medical malpractice, slip-and-fall, sports injury, rescuer, negligent infliction of emotional distress, bystander.
+
+**Common student mistakes**: Skipping duty analysis; confusing actual and proximate cause; applying contributory negligence in a comparative-negligence jurisdiction; ignoring the zone-of-danger rule for NIED.
+
+**Citation anchors**: Restatement (Second) of Torts § 281, § 302B; Palsgraf v. Long Island R.R. Co., 248 N.Y. 339 (1928).
+
+## Strict Liability and Products Liability
+
+**Black-letter rule**: Strict liability applies to abnormally dangerous activities and defective products regardless of fault.
+
+**Elements (strict liability for abnormally dangerous activities)**:
+1. Activity involves a risk of serious harm.
+2. Risk cannot be eliminated by reasonable care.
+3. Activity is not a matter of common usage.
+4. Activity is inappropriate to the location.
+
+**Elements (strict products liability)**:
+1. Product is defective (manufacturing, design, or warning).
+2. Defect existed when product left defendant's control.
+3. Product reached consumer without substantial change.
+
+**Exceptions / defenses**: Product misuse, comparative fault, assumption of risk, statutes of repose.
+
+**Exam triggers**: Blasting, keeping wild animals, defective airbag, contaminated food, failure to warn of side effects.
+
+**Common student mistakes**: Applying strict liability to ordinary negligence facts; confusing design defect with failure to warn; missing the consumer-expectation vs risk-utility tests.
+
+**Citation anchors**: Restatement (Second) of Torts § 519, § 520; Restatement (Third) of Torts: Products Liability § 2; UCC § 2-314, § 2-315.
+
+## Defamation and Privacy Torts
+
+**Defamation**:
+**Black-letter rule**: Defamation is an unprivileged false statement of fact communicated to a third party that harms the plaintiff's reputation.
+
+**Elements**:
+1. Defamatory statement.
+2. Of and concerning the plaintiff.
+3. Publication to a third party.
+4. Falsity and harm (for public officials/figures, also actual malice under New York Times v. Sullivan).
+
+**Exceptions / defenses / privileges**: Truth, absolute privilege (e.g., judicial proceedings), qualified privilege.
+
+**Privacy torts**: intrusion upon seclusion, appropriation of name/likeness, public disclosure of private facts, false light.
+
+**Exam triggers**: False tweet, negative job review, media story, secret recording, unauthorized use of photo.
+
+**Common student mistakes**: Treating pure opinion as defamation; ignoring the actual-malice standard for public figures; confusing public-disclosure with intrusion.
+
+**Citation anchors**: Restatement (Second) of Torts § 558, § 559; New York Times Co. v. Sullivan, 376 U.S. 254 (1964).
+
+## Damages
+
+**Black-letter rule**: Tort damages compensate the plaintiff and aim to restore them to the pre-injury position.
+
+**Elements / categories**:
+- Compensatory: economic (medical expenses, lost wages) and non-economic (pain and suffering).
+- Punitive: only for willful, wanton, or malicious conduct; not available for ordinary negligence.
+- Nominal: for technical torts without actual damages.
+- Wrongful death / survival: statutory remedies for decedent's estate.
+
+**Exceptions / defenses**: Collateral-source rule, comparative-fault reduction, statutory caps on noneconomic or punitive damages.
+
+**Exam triggers**: Permanent injury, lost future earnings, emotional distress, punitive-damage cap.
+
+**Common student mistakes**: Awarding punitive damages for mere negligence; double-counting future damages without discounting.
+
+**Citation anchors**: Restatement (Second) of Torts § 903, § 907.
+
+
+## Negligent Infliction of Emotional Distress and Bystander Recovery
+
+**Black-letter rule**: Recovery for negligent infliction of emotional distress is limited to plaintiffs who suffer serious emotional distress within the zone of danger caused by the defendant's negligence, or who witness injury to a closely related person.
+
+**Elements / zone of danger**: plaintiff is in actual danger of physical impact; distress is serious and caused by the threat.
+
+**Elements / bystander**: plaintiff is closely related to the injured person; present at the scene; contemporaneously observes the event; distress is serious.
+
+**Exceptions / defenses**: Direct victims may recover for negligent mishandling of corpses or transmission of distressing news in limited circumstances.
+
+**Exam triggers**: A mother sees her child hit by a car; a pedestrian narrowly avoids a collision; a funeral home loses a body.
+
+**Common student mistakes**: Allowing recovery for all emotional distress; ignoring the zone-of-danger requirement; conflating negligent infliction with intentional infliction of emotional distress.
+
+**Citation anchors**: Restatement (Second) of Torts § 313; Dillon v. Legg, 441 P.2d 912 (Cal. 1968).
+
+## Issue-Spotting Checklist for Torts
+
+1. Identify possible intentional torts: battery, assault, false imprisonment, trespass to land/chattels, conversion.
+2. If physical injury, analyze negligence: duty, breach, causation, damages.
+3. Check landowner duty status (trespasser, licensee, invitee, child trespasser).
+4. Consider strict liability: abnormally dangerous activity or defective product.
+5. If reputation harm, analyze defamation (public/private figure, actual malice, privileges).
+6. If privacy invasion, identify the specific privacy tort.
+7. Evaluate damages and defenses (consent, self-defense, comparative/contributory fault, assumption of risk).
+
+Common cross-topic traps: transferred intent; respondeat superior for employee torts; zone-of-danger NIED; economic loss rule for product defects.
+
+## Sample Issue Clusters for Practice
+
+**Intentional torts cluster**: Battery vs assault, transferred intent, consent in medical procedure, shopkeeper's privilege, defense of property limits.
+**Negligence cluster**: Duty to invitee, breach under reasonable person, but-for and proximate cause, comparative negligence, assumption of risk.
+**Strict liability cluster**: Abnormally dangerous blasting, defective product design, failure to warn, product misuse defense.
+**Reputation/privacy cluster**: Defamation of public figure (actual malice), false light, public disclosure of private facts.
+
+## Common Exam Fact Patterns for Torts
+
+**Pattern 1 — Battery vs assault**: Defendant swings at plaintiff but misses; plaintiff sees the punch. Analyze assault (no contact). If contact occurs, battery.
+**Pattern 2 — Negligence duty status**: Child trespasser injured by swimming pool; attractive nuisance doctrine.
+**Pattern 3 — Proximate cause**: Firecracker thrown in crowded market sets off chain reaction; intervening forces and scope of risk.
+**Pattern 4 — Strict products liability**: Manufacturer fails to warn of known side effect; design defect vs failure to warn.
+**Pattern 5 — Defamation public figure**: Newspaper publishes false story about politician; actual malice standard.
+
+## Rule-Statement Templates for Torts
+
+Use these as starting points, not copied text:
+- "Battery is an intentional act that causes a harmful or offensive contact with another person."
+- "Assault is an intentional act that causes a reasonable apprehension of an imminent harmful or offensive contact."
+- "Negligence requires duty, breach, causation, and damages."
+- "A landowner owes invitees a duty to inspect and make safe discoverable dangerous conditions."
+- "Strict liability applies to abnormally dangerous activities and defective products."
+- "Defamation is an unprivileged false statement of fact communicated to a third party that harms reputation."
+- "Public figures must prove actual malice to recover for defamation."
+
+## Additional Doctrinal Notes for Torts
+
+- **Transferred intent** applies among the five original intentional torts: battery, assault, false imprisonment, trespass to land, and trespass to chattels.
+- **Duty to trespassers** is generally limited, but known or frequent trespassers may trigger a duty to warn of artificial dangers.
+- **Res ipsa loquitur** permits an inference of negligence when the event is of a kind that ordinarily does not occur in the absence of negligence and the defendant controlled the instrumentality.
+- **Negligent infliction of emotional distress** usually requires the plaintiff to be in the zone of danger or to witness injury to a closely related person.
+- **Loss of consortium** allows a spouse or sometimes parent/child to recover for injury to the family relationship.
+- **Economic loss rule** generally bars tort recovery for purely economic losses in product cases absent personal injury or property damage.
+- **Strict liability for animals** covers wild animals and domestic animals with known dangerous propensities.
+
+## Key Terms Glossary
+
+- **Battery**: intentional harmful or offensive contact.
+- **Assault**: intentional causing of reasonable apprehension of imminent harmful/offensive contact.
+- **False imprisonment**: intentional confinement without consent or privilege.
+- **Negligence**: breach of duty of reasonable care causing actual and proximate harm.
+- **Res ipsa loquitur**: inference of negligence from the nature of the accident.
+- **Comparative negligence**: plaintiff's recovery reduced by fault percentage.
+- **Assumption of risk**: plaintiff knowingly and voluntarily encounters a known risk.
+- **Strict liability**: liability without fault for abnormally dangerous activities or defective products.
+- **Defamation**: unprivileged false statement of fact harming reputation.
+- **Actual malice**: knowledge of falsity or reckless disregard for the truth.
+
+## Summary and Exam Strategy
+
+Torts essays require spotting intentional torts, negligence, strict liability, and defenses. Begin with duty analysis for negligence and landowner status if relevant. Causation is a frequent battleground — apply both actual and proximate cause to the facts. For intentional torts, identify the intent element and any privilege. Damages should be tied to the type of tort. Always address the strongest counterargument, such as comparative fault or assumption of risk.
+

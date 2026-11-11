@@ -1,0 +1,239 @@
+# Criminal Procedure Outline
+
+> AI-generated rule-reference outline. Synthesized from the U.S. Constitution, Supreme Court opinions, Cornell LII Wex, CourtListener, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: usc_constitution, scotus_opinions, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Fourth Amendment: Search and Seizure
+
+**Black-letter rule**: The Fourth Amendment protects against unreasonable searches and seizures. A search occurs when government conduct violates a reasonable expectation of privacy (Katz) or constitutes a physical trespass for investigative purposes (Jones).
+
+**Elements / warrant requirement**: Searches and seizures generally require a warrant supported by probable cause and particular description. Warrantless searches are presumptively unreasonable.
+
+**Exceptions to the warrant requirement**:
+1. Search incident to lawful arrest.
+2. Automobile exception (probable cause to search vehicle).
+3. Plain view.
+4. Consent.
+5. Exigent circumstances.
+6. Stop and frisk (Terry stop): reasonable suspicion of criminal activity and reasonable belief suspect is armed and dangerous.
+7. Special needs (schools, checkpoints, administrative searches).
+
+**Elements of a seizure of a person**: under totality of circumstances, a reasonable person would not feel free to leave.
+
+**Exam triggers**: Police search a car trunk, pat-down after a Terry stop, cell-phone search incident to arrest, dog sniff at front door.
+
+**Common student mistakes**: Applying the automobile exception without probable cause; ignoring the warrant particularity requirement; treating a Terry stop as requiring probable cause.
+
+**Citation anchors**: U.S. Const. amend. IV; Katz v. United States, 389 U.S. 347 (1967); Terry v. Ohio, 392 U.S. 1 (1968); Arizona v. Gant, 556 U.S. 332 (2009); Riley v. California, 573 U.S. 373 (2014).
+
+## Fourth Amendment: Warrants and Exceptions
+
+**Elements of a valid warrant**: oath or affirmation, probable cause, particular description of place and things/persons.
+
+**Exceptions / defenses**:
+- Knock-and-announce generally required; no-knock entry permitted under exigent circumstances.
+- Wiretaps and electronic surveillance require warrant based on probable cause.
+- Standing: only persons with a legitimate expectation of privacy may challenge the search.
+- Fruit of the poisonous tree: evidence derived from unlawful search generally inadmissible.
+- Attenuation, independent source, inevitable discovery exceptions.
+
+**Exam triggers**: Overbroad warrant affidavit, no-knock raid, passenger challenges search of driver's car, GPS tracking.
+
+**Common student mistakes**: Allowing anyone in the car to challenge a search; ignoring the independent-source doctrine; missing the knock-and-announce rule.
+
+**Citation anchors**: Wong Sun v. United States, 371 U.S. 471 (1963); Murray v. United States, 487 U.S. 533 (1988); Rakas v. Illinois, 439 U.S. 128 (1978); Hudson v. Michigan, 547 U.S. 586 (2006).
+
+## Fifth Amendment: Self-Incrimination and Miranda
+
+**Black-letter rule**: The Fifth Amendment privilege against self-incrimination applies to testimonial evidence compelled by the government. Miranda requires warnings before custodial interrogation.
+
+**Elements of custody**: objective restraint on freedom of movement of the degree associated with formal arrest.
+
+**Elements of interrogation**: express questioning or its functional equivalent.
+
+**Miranda warnings**: right to remain silent, anything said can be used against you, right to counsel, counsel provided if indigent.
+
+**Exceptions / defenses**: Public-safety exception (Quarles); routine booking questions; undercover agents in jail.
+
+**Invocation rules**: suspect must unambiguously invoke right to silence or counsel; police must cease after counsel invocation.
+
+**Exam triggers**: Suspect questioned at police station, roadside questioning, jailhouse informant, public-safety bomb question.
+
+**Common student mistakes**: Applying Miranda to non-custodial questioning; assuming any request for a lawyer is an invocation; ignoring the public-safety exception.
+
+**Citation anchors**: U.S. Const. amend. V; Miranda v. Arizona, 384 U.S. 436 (1966); Rhode Island v. Innis, 446 U.S. 291 (1979); New York v. Quarles, 467 U.S. 649 (1984); Edwards v. Arizona, 451 U.S. 477 (1981).
+
+## Sixth Amendment: Right to Counsel
+
+**Black-letter rule**: The Sixth Amendment guarantees the right to counsel at all critical stages of a criminal prosecution after formal charges have been filed.
+
+**Elements / critical stages**: arraignment, post-indictment interrogation, trial, sentencing, lineups after formal charges, plea negotiations.
+
+**Exceptions / defenses**: Right is offense-specific. Waiver must be knowing, voluntary, and intelligent.
+
+**Ineffective assistance of counsel**: Strickland — deficient performance and prejudice.
+
+**Exam triggers**: Police question indicted suspect without counsel; defendant represents self at trial; lineup after charges; lawyer fails to investigate.
+
+**Common student mistakes**: Applying Sixth Amendment right to counsel to pre-charge custodial interrogation (that's Miranda/Fifth Amendment); ignoring the prejudice prong of Strickland.
+
+**Citation anchors**: U.S. Const. amend. VI; Gideon v. Wainwright, 372 U.S. 335 (1963); Massiah v. United States, 377 U.S. 201 (1964); Strickland v. Washington, 466 U.S. 668 (1984).
+
+## Identification Procedures and Confessions
+
+**Black-letter rule**: Pretrial identification procedures may be challenged under the Due Process Clause if unnecessarily suggestive and conducive to irreparable mistaken identification.
+
+**Elements of reliability test** (Manson): opportunity to view, degree of attention, accuracy of prior description, level of certainty, time between crime and confrontation.
+
+**Exceptions / defenses**: Show-ups are inherently suggestive but may be admissible if reliability factors support it.
+
+**Confessions**: voluntariness under Due Process Clause; Miranda compliance for custodial interrogation; Sixth Amendment right to counsel after charges.
+
+**Exam triggers**: Single-photo show-up, suggestive lineup, coerced confession, witness identifies suspect in police car.
+
+**Common student mistakes**: Assuming all show-ups are per se inadmissible; confusing due-process voluntariness with Miranda.
+
+**Citation anchors**: Manson v. Brathwaite, 432 U.S. 98 (1977); Neil v. Biggers, 409 U.S. 188 (1972).
+
+## Exclusionary Rule
+
+**Black-letter rule**: Evidence obtained in violation of the Fourth, Fifth, or Sixth Amendment is generally inadmissible against the defendant in a criminal case.
+
+**Exceptions / defenses**:
+- Good-faith exception: officers reasonably relied on defective warrant.
+- Impeachment exception: unlawfully obtained statements may be used to impeach defendant's trial testimony.
+- Habeas corpus: exclusionary-rule claims generally not cognizable on habeas if state provided full and fair litigation.
+
+**Exam triggers**: Defective warrant admitted, defendant testifies inconsistently, habeas petitioner challenges search.
+
+**Common student mistakes**: Applying the exclusionary rule when the defendant lacks standing; ignoring the good-faith exception; allowing illegally seized evidence in civil cases.
+
+**Citation anchors**: Mapp v. Ohio, 367 U.S. 643 (1961); United States v. Leon, 468 U.S. 897 (1984); Stone v. Powell, 428 U.S. 465 (1976).
+
+
+## Pretrial Release and Bail
+
+**Black-letter rule**: A defendant may be detained or required to post bail to assure appearance and protect community safety; bail must not be excessive.
+
+**Elements / statutory framework**: The Bail Reform Act permits pretrial detention after an adversary hearing for specific serious crimes or flight risk; less restrictive conditions are preferred.
+
+**Exceptions / defenses**: The Excessive Bail Clause limits monetary conditions unrelated to risk; individualized findings are required; preventive detention is upheld for dangerousness after a hearing.
+
+**Exam triggers**: A high-profile murder defendant is held without a hearing; an indigent defendant is jailed solely because he cannot pay; a risk-assessment tool is used without individualized inquiry.
+
+**Common student mistakes**: Assuming all defendants are entitled to release on personal recognizance; ignoring the preventive-detention exception; conflating inability to pay with no bail having been set.
+
+**Citation anchors**: U.S. Const. amend. VIII; United States v. Salerno, 481 U.S. 739 (1987); Stack v. Boyle, 342 U.S. 1 (1951).
+
+## Plea Bargaining and Guilty Pleas
+
+**Black-letter rule**: A guilty plea is a waiver of constitutional trial rights and is valid only if knowing, voluntary, and supported by a factual basis.
+
+**Elements / rights waived**: jury trial, confrontation, self-incrimination, and proof beyond a reasonable doubt.
+
+**Exceptions / defenses**: The court must advise the defendant of rights and ensure understanding; a plea may be withdrawn if counsel misadvised the defendant or the prosecutor breached the agreement; ineffective-assistance claims (Strickland) apply to plea advice.
+
+**Exam triggers**: Defendant pleads to avoid a mandatory minimum; prosecutor reneges on a sentencing recommendation; counsel fails to explain collateral consequences.
+
+**Common student mistakes**: Treating the plea colloquy as perfunctory; ignoring that collateral-consequence advice varies by jurisdiction; confusing breach of a plea agreement with a due-process violation.
+
+**Citation anchors**: Boykin v. Alabama, 395 U.S. 238 (1969); Brady v. United States, 397 U.S. 742 (1970); Missouri v. Frye, 566 U.S. 134 (2012); Lafler v. Cooper, 566 U.S. 156 (2012).
+
+## Trial Rights: Jury, Confrontation, and Speedy Trial
+
+**Black-letter rule**: The Sixth Amendment guarantees a speedy and public trial by an impartial jury and the right to confront witnesses.
+
+**Elements / jury trial**: the right attaches to serious offenses (punishable by more than six months); the jury must be representative; peremptory challenges may not be exercised discriminatorily (Batson).
+
+**Elements / confrontation**: out-of-court testimonial statements are admissible only if the declarant is unavailable and the defendant had a prior opportunity to cross-examine.
+
+**Elements / speedy trial**: courts balance the length of delay, reason for delay, assertion of the right, and prejudice to the defense.
+
+**Exceptions / defenses**: Forfeiture by wrongdoing removes the confrontation objection; waiver by the defendant removes a speedy-trial claim; emergency delays are analyzed case by case.
+
+**Exam triggers**: Only a six-person jury, witness statement admitted after intimidation, years of pretrial delay, peremptory strikes of jurors of one race.
+
+**Common student mistakes**: Applying the Sixth Amendment jury right to petty offenses; treating all hearsay as barred by the Confrontation Clause; ignoring the prejudice prong of the speedy-trial test.
+
+**Citation anchors**: U.S. Const. amend. VI; Barker v. Wingo, 407 U.S. 514 (1972); Batson v. Kentucky, 476 U.S. 79 (1986); Crawford v. Washington, 541 U.S. 36 (2004).
+
+## Double Jeopardy
+
+**Black-letter rule**: The Fifth Amendment protects against being twice put in jeopardy for the same offense.
+
+**Elements / tests**: same sovereign; same offense (Blockburger—each statutory provision requires proof of an element the other does not); attachment of jeopardy (jury sworn or first witness sworn in a bench trial).
+
+**Exceptions / defenses**: Dual sovereignty permits successive federal and state prosecutions; retrial is allowed after a hung jury or manifest necessity; greater-included-offense analysis applies to lesser-included verdicts.
+
+**Exam triggers**: State acquittal followed by federal charge; defendant convicted of robbery and later tried for felony murder based on the same act; mistrial declared after jury deadlock.
+
+**Common student mistakes**: Assuming dual sovereignty violates double jeopardy; applying Blockburger without considering legislative intent; ignoring that civil forfeiture may not always be punishment.
+
+**Citation anchors**: U.S. Const. amend. V; Blockburger v. United States, 284 U.S. 299 (1932); Heath v. Alabama, 474 U.S. 82 (1985); United States v. Halper, 490 U.S. 435 (1989).
+
+## Issue-Spotting Checklist for Criminal Procedure
+
+1. Fourth Amendment: was there a search/seizure? Was there a warrant? If not, which exception applies?
+2. Standing: did the defendant have a reasonable expectation of privacy?
+3. Fifth Amendment: was the statement testimonial? Was it custodial interrogation requiring Miranda warnings?
+4. Miranda invocation: unambiguous request for counsel or silence; Edwards rule.
+5. Sixth Amendment: right to counsel after formal charges; Massiah; ineffective assistance (Strickland).
+6. Identification: was the procedure unnecessarily suggestive and unreliable?
+7. Exclusionary rule: good-faith exception, impeachment exception, attenuation.
+
+Common cross-topic traps: applying Miranda to non-custodial questioning; confusing Fifth and Sixth Amendment counsel; ignoring the public-safety exception.
+
+## Sample Issue Clusters for Practice
+
+**Search cluster**: Warrantless car search under automobile exception, Terry stop based on reasonable suspicion, cell phone search incident to arrest (Riley).
+**Miranda cluster**: Custodial interrogation in police station, public-safety exception, unambiguous invocation of right to counsel.
+**Counsel cluster**: Post-indictment interrogation without lawyer (Massiah), lineup after charges, Strickland deficient performance + prejudice.
+**Identification cluster**: Single-photo show-up reliability, unnecessarily suggestive procedure.
+**Exclusion cluster**: Good-faith reliance on defective warrant, impeachment use of unlawfully obtained statement.
+
+## Common Exam Fact Patterns for Criminal Procedure
+
+**Pattern 1 — Automobile exception**: Police stop car for speeding, smell marijuana, search trunk without warrant; probable cause.
+**Pattern 2 — Miranda custody**: Suspect questioned at police station, not free to leave; warnings required.
+**Pattern 3 — Sixth Amendment lineup**: Defendant indicted, then placed in one-on-one show-up without counsel; Massiah issue.
+**Pattern 4 — Exclusionary rule good faith**: Police rely on warrant later found defective because of stale probable cause; Leon exception.
+**Pattern 5 — Terry stop**: Officer pats down suspect after seeing a bulge; reasonable suspicion of weapon.
+
+## Rule-Statement Templates for Criminal Procedure
+
+Use these as starting points, not copied text:
+- "The Fourth Amendment protects against unreasonable searches and seizures; warrants require probable cause and particularity."
+- "A warrantless search is unreasonable unless an exception applies, such as search incident to arrest, automobile, plain view, consent, exigent circumstances, or Terry stop."
+- "Miranda warnings are required before custodial interrogation."
+- "A suspect must unambiguously invoke the right to counsel; police must then cease interrogation."
+- "The Sixth Amendment right to counsel attaches after formal charges and applies at all critical stages."
+- "Evidence obtained in violation of the Fourth, Fifth, or Sixth Amendment is generally inadmissible, subject to the good-faith and impeachment exceptions."
+
+## Additional Doctrinal Notes for Criminal Procedure
+
+- **The exclusionary rule is a judicially created remedy**, not a constitutional right; its scope has been limited by good-faith, impeachment, and attenuation doctrines.
+- **A seizure of property** occurs when there is a meaningful interference with the possessory interest, even without a search.
+- **The special needs doctrine** allows suspicionless searches for administrative purposes, such as drunk-driving checkpoints and airport screening.
+- **The public-safety exception to Miranda** is narrowly construed to genuine emergencies and is not a general loophole.
+- **The Massiah rule** applies after formal charges; statements deliberately elicited from the defendant by government agents without counsel are inadmissible.
+- **The Strickland prejudice prong** requires a reasonable probability that, but for counsel's errors, the result would have been different.
+- **Harmless-error review** applies to many constitutional violations at trial if the error was harmless beyond a reasonable doubt.
+
+## Key Terms Glossary
+
+- **Search**: government intrusion violating a reasonable expectation of privacy.
+- **Seizure**: government action that restrains a person's freedom.
+- **Probable cause**: fair probability that evidence or contraband will be found.
+- **Reasonable suspicion**: articulable facts supporting a brief investigatory stop.
+- **Warrant**: judicial authorization based on probable cause and particularity.
+- **Custodial interrogation**: questioning by police while defendant is in custody.
+- **Miranda warnings**: notice of rights before custodial interrogation.
+- **Right to counsel**: Sixth Amendment guarantee after formal charges.
+- **Exclusionary rule**: suppression of illegally obtained evidence.
+- **Good-faith exception**: admission of evidence obtained under a defective warrant if reliance was reasonable.
+
+## Summary and Exam Strategy
+
+Criminal-procedure essays follow the chronology of the investigation: search/seizure, Miranda, lineup/trial, and remedies. For each Fourth Amendment issue, ask whether there was a search, whether there was a warrant, and if not, which exception applies. Distinguish Fifth Amendment Miranda rights from Sixth Amendment right-to-counsel rights. End with the exclusionary rule and any exceptions.
+

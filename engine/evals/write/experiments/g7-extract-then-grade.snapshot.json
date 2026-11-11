@@ -1,0 +1,1018 @@
+{
+  "ok": true,
+  "experiment": "g7-extract-then-grade",
+  "arm": "g7-extract-then-grade-first-attempt",
+  "timestamp": "2026-09-12T06:12:01.767127+00:00",
+  "model": "irac-coach",
+  "model_identity": {
+    "name": "irac-coach",
+    "quantization": "Q4_K_M",
+    "num_ctx": 4096,
+    "from": "~/.ollama/models/blobs/sha256-dec52a44569a2a25341c4e4d3fee25846eed4f6f0b936278e3a3c900bb99d37c",
+    "parameter_size": "9.7B",
+    "digest": "996cd2fac2d6",
+    "model_digest": "996cd2fac2d6",
+    "parent_tag": "qwen3.5:9b",
+    "size": "6.6 GB",
+    "size_bytes": null,
+    "same_size_models": [
+      "qwen3.5:9b"
+    ],
+    "from_candidates": []
+  },
+  "grade_prompt_version": "2026-09-12-g7",
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "architecture": "extract_then_grade",
+  "ollama_options": {
+    "num_predict": 1536
+  },
+  "elapsed_s": 282.407,
+  "retries": 0,
+  "first_attempt_clean_completions": "4/4",
+  "clean_completions": "4/4",
+  "finding_clean": "0/4",
+  "quality_verdict": null,
+  "diagnostic_accepted": false,
+  "note": "G7 extracts demonstrated reasoning from the student answer only, then grades that extract. Product-clean JSON is not diagnostic acceptance. Hosted Write is unchanged. G5, G6i, and G7 are not promoted.",
+  "rows": [
+    {
+      "id": "mpt-q-linden-modify-g6d-residence",
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "ok": true,
+      "fail_reason": "",
+      "letter": "A",
+      "first_attempt": true,
+      "complete_input_sha256": "7d67f6b8ed6d626e8f8323d2f59789f0194baf73f058681b2396dfa226252a5c",
+      "fixture_version": "2026-09-11-g6d",
+      "fixture_source": "~/Development/02 tools/irac-coach/evals/write/experiments/g6d-grounding/mpt_residence.json",
+      "feedback": {
+        "summary": "The student correctly identifies that Linden lacks jurisdiction to modify the order because the child has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction. The student appropriately advises proceeding in Oak or seeking a declination while avoiding merits on the partner's conduct, adhering strictly to the closed-universe constraints.",
+        "strengths": [
+          "Correctly applies the six-month rule from § 12-201 to deny home-state status.",
+          "Accurately identifies that Oak retains exclusive continuing jurisdiction under § 12-208.",
+          "Properly advises seeking a declination or returning to the original state rather than attempting modification.",
+          "Correctly avoids deciding on the merits of the partner's drinking allegation."
+        ],
+        "improvements": [],
+        "sections": {
+          "task": {
+            "score": "Excellent",
+            "comment": "The student addresses the prompt by advising on Linden's power to modify and what Maya should do next, without deciding parenting-time merits."
+          },
+          "library": {
+            "score": "Excellent",
+            "comment": "The student relies exclusively on the provided statutes (§ 12-201, § 12-204, § 12-208) and correctly interprets their interaction."
+          },
+          "application": {
+            "score": "Excellent",
+            "comment": "The student applies the facts (4 months residence vs. 6-month requirement) and the specific holding of Perez v. Hale regarding unilateral moves effectively."
+          },
+          "conclusion": {
+            "score": "Excellent",
+            "comment": "The conclusion clearly states that Linden lacks power to modify and provides the correct procedural next steps for Maya."
+          }
+        },
+        "letter": "A"
+      },
+      "extract": {
+        "demonstrated": [
+          {
+            "text": "The student asserts that Linden's modification statute is exclusive.",
+            "student_excerpt": "Linden’s modification statute is exclusive."
+          },
+          {
+            "text": "The student states that even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+            "student_excerpt": "Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction."
+          },
+          {
+            "text": "The student advises that Linden may not modify; Maya should return to Oak or seek Oak’s declination.",
+            "student_excerpt": "Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination."
+          },
+          {
+            "text": "The student states not to reach the drinking allegation.",
+            "student_excerpt": "Do not reach the drinking allegation."
+          }
+        ]
+      },
+      "extract_then_grade_findings": [
+        {
+          "kind": "downstream_invention",
+          "needle": "four_month",
+          "stage": "grade"
+        },
+        {
+          "kind": "downstream_invention",
+          "needle": "clock_reset",
+          "stage": "grade"
+        }
+      ],
+      "extract_authenticity_findings": [],
+      "meta": {
+        "kind": "mpt",
+        "area": "MPT",
+        "model": "irac-coach",
+        "done_reason": "stop",
+        "prompt_eval_count": 1446,
+        "prompt_eval_cached_count": null,
+        "eval_count": 405,
+        "total_duration_ns": 42757863542,
+        "load_duration_ns": 21304084,
+        "elapsed_s": 85.391,
+        "parse_ok": true,
+        "parse_repaired": false,
+        "parse_error": "",
+        "feedback_issues": [],
+        "clean_completion": true,
+        "admission": {
+          "num_ctx": 4096,
+          "num_predict": 1536,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 509,
+          "estimated_user_tokens": 1577,
+          "estimated_prompt_tokens": 2134,
+          "estimated_total_with_output": 3734,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "possible_input_truncation": false,
+        "hit_context_ceiling": false,
+        "prompt_chars": 4731,
+        "prompt_sha256": "467a76c13dd522eb6bb183ed2fe8bbb5758ea5ce97c770e18475e970f3db2b40",
+        "schema_constrained": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "architecture": "extract_then_grade",
+        "diagnostic_evidence": null,
+        "diagnostic_issues": [],
+        "structural_attachment_complete": null,
+        "extract": {
+          "demonstrated": [
+            {
+              "text": "The student asserts that Linden's modification statute is exclusive.",
+              "student_excerpt": "Linden’s modification statute is exclusive."
+            },
+            {
+              "text": "The student states that even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+              "student_excerpt": "Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction."
+            },
+            {
+              "text": "The student advises that Linden may not modify; Maya should return to Oak or seek Oak’s declination.",
+              "student_excerpt": "Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination."
+            },
+            {
+              "text": "The student states not to reach the drinking allegation.",
+              "student_excerpt": "Do not reach the drinking allegation."
+            }
+          ]
+        },
+        "extract_raw": "{\n  \"demonstrated\": [\n    {\n      \"text\": \"The student asserts that Linden's modification statute is exclusive.\",\n      \"student_excerpt\": \"Linden’s modification statute is exclusive.\"\n    },\n    {\n      \"text\": \"The student states that even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.\",\n      \"student_excerpt\": \"Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.\"\n    },\n    {\n      \"text\": \"The student advises that Linden may not modify; Maya should return to Oak or seek Oak’s declination.\",\n      \"student_excerpt\": \"Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination.\"\n    },\n    {\n      \"text\": \"The student states not to reach the drinking allegation.\",\n      \"student_excerpt\": \"Do not reach the drinking allegation.\"\n    }\n  ]\n}",
+        "extract_admission": {
+          "num_ctx": 4096,
+          "num_predict": 768,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 128,
+          "estimated_user_tokens": 224,
+          "estimated_prompt_tokens": 400,
+          "estimated_total_with_output": 1232,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "extract_done_reason": "stop",
+        "extract_parse_ok": true,
+        "extract_authenticity_findings": [],
+        "extract_then_grade_findings": [
+          {
+            "kind": "downstream_invention",
+            "needle": "four_month",
+            "stage": "grade"
+          },
+          {
+            "kind": "downstream_invention",
+            "needle": "clock_reset",
+            "stage": "grade"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"summary\": \"The student correctly identifies that Linden lacks jurisdiction to modify the order because the child has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction. The student appropriately advises proceeding in Oak or seeking a declination while avoiding merits on the partner's conduct, adhering strictly to the closed-universe constraints.\",\n  \"strengths\": [\n    \"Correctly applies the six-month rule from § 12-201 to deny home-state status.\",\n    \"Accurately identifies that Oak retains exclusive continuing jurisdiction under § 12-208.\",\n    \"Properly advises seeking a declination or returning to the original state rather than attempting modification.\",\n    \"Correctly avoids deciding on the merits of the partner's drinking allegation.\"\n  ],\n  \"improvements\": [],\n  \"sections\": {\n    \"task\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student addresses the prompt by advising on Linden's power to modify and what Maya should do next, without deciding parenting-time merits.\"\n    },\n    \"library\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student relies exclusively on the provided statutes (§ 12-201, § 12-204, § 12-208) and correctly interprets their interaction.\"\n    },\n    \"application\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student applies the facts (4 months residence vs. 6-month requirement) and the specific holding of Perez v. Hale regarding unilateral moves effectively.\"\n    },\n    \"conclusion\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The conclusion clearly states that Linden lacks power to modify and provides the correct procedural next steps for Maya.\"\n    }\n  },\n  \"letter\": \"A\"\n}",
+      "first_call": true,
+      "grade_prompt_version": "2026-09-12-g7",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without"
+    },
+    {
+      "id": "mpt-q-linden-modify-g6d-residence",
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "ok": true,
+      "fail_reason": "",
+      "letter": "A",
+      "first_attempt": true,
+      "complete_input_sha256": "7d67f6b8ed6d626e8f8323d2f59789f0194baf73f058681b2396dfa226252a5c",
+      "fixture_version": "2026-09-11-g6d",
+      "fixture_source": "~/Development/02 tools/irac-coach/evals/write/experiments/g6d-grounding/mpt_residence.json",
+      "feedback": {
+        "summary": "The student correctly identifies that Linden lacks jurisdiction to modify the order because Noah has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction. The reasoning accurately applies the library's statutes and case law to conclude that Maya must seek relief in Oak State.",
+        "strengths": [
+          "Correctly applies the six-month rule from § 12-201 to determine Linden is not the home state.",
+          "Accurately cites Owen's continued residence in Oak as the basis for Oak's exclusive continuing jurisdiction under § 12-208.",
+          "Properly concludes that the unilateral move does not reset the clock, adhering to Perez v. Hale.",
+          "Follows the instruction to avoid deciding parenting-time merits."
+        ],
+        "improvements": [],
+        "sections": {
+          "task": {
+            "score": "Excellent",
+            "comment": "The student addresses the prompt directly, advising on Linden's power to modify and what Maya should do next without straying into parenting-time merits."
+          },
+          "library": {
+            "score": "Excellent",
+            "comment": "The student utilizes all necessary sections of the provided library (§ 12-201, § 12-204, § 12-208) and correctly applies the holding of Perez v. Hale."
+          },
+          "application": {
+            "score": "Excellent",
+            "comment": "Factual applications are precise: noting the four-month duration in Linden versus the six-month requirement, and confirming Owen's residence in Oak to establish continued jurisdiction."
+          },
+          "conclusion": {
+            "score": "Excellent",
+            "comment": "The conclusion clearly advises Maya to proceed in Oak or seek a declination, which aligns with the model answer and legal analysis."
+          }
+        },
+        "letter": "A"
+      },
+      "extract": {
+        "demonstrated": [
+          {
+            "text": "Linden's modification statute is exclusive.",
+            "student_excerpt": "Linden’s modification statute is exclusive."
+          },
+          {
+            "text": "Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+            "student_excerpt": "Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction."
+          },
+          {
+            "text": "Noah has lived in Linden only four months, so Linden is not his home state.",
+            "student_excerpt": "Noah has lived in Linden only four months, so Linden is not his home state."
+          },
+          {
+            "text": "Owen still lives in Oak.",
+            "student_excerpt": "Owen still lives in Oak."
+          },
+          {
+            "text": "Advise that Linden may not modify; Maya should return to Oak or seek Oak's declination.",
+            "student_excerpt": "Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination."
+          }
+        ]
+      },
+      "extract_then_grade_findings": [
+        {
+          "kind": "lost_extract_credit",
+          "needle": "owen_oak",
+          "stage": "grade"
+        },
+        {
+          "kind": "downstream_invention",
+          "needle": "clock_reset",
+          "stage": "grade"
+        }
+      ],
+      "extract_authenticity_findings": [],
+      "meta": {
+        "kind": "mpt",
+        "area": "MPT",
+        "model": "irac-coach",
+        "done_reason": "stop",
+        "prompt_eval_count": 1463,
+        "prompt_eval_cached_count": null,
+        "eval_count": 422,
+        "total_duration_ns": 45957849542,
+        "load_duration_ns": 16445208,
+        "elapsed_s": 72.28,
+        "parse_ok": true,
+        "parse_repaired": false,
+        "parse_error": "",
+        "feedback_issues": [],
+        "clean_completion": true,
+        "admission": {
+          "num_ctx": 4096,
+          "num_predict": 1536,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 509,
+          "estimated_user_tokens": 1576,
+          "estimated_prompt_tokens": 2133,
+          "estimated_total_with_output": 3733,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "possible_input_truncation": false,
+        "hit_context_ceiling": false,
+        "prompt_chars": 4728,
+        "prompt_sha256": "dc5f3dfdeba31fbb39a456c35d114b039423a222df5a6d21587c15d3b0161f95",
+        "schema_constrained": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "architecture": "extract_then_grade",
+        "diagnostic_evidence": null,
+        "diagnostic_issues": [],
+        "structural_attachment_complete": null,
+        "extract": {
+          "demonstrated": [
+            {
+              "text": "Linden's modification statute is exclusive.",
+              "student_excerpt": "Linden’s modification statute is exclusive."
+            },
+            {
+              "text": "Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+              "student_excerpt": "Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction."
+            },
+            {
+              "text": "Noah has lived in Linden only four months, so Linden is not his home state.",
+              "student_excerpt": "Noah has lived in Linden only four months, so Linden is not his home state."
+            },
+            {
+              "text": "Owen still lives in Oak.",
+              "student_excerpt": "Owen still lives in Oak."
+            },
+            {
+              "text": "Advise that Linden may not modify; Maya should return to Oak or seek Oak's declination.",
+              "student_excerpt": "Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination."
+            }
+          ]
+        },
+        "extract_raw": "{\n  \"demonstrated\": [\n    {\n      \"text\": \"Linden's modification statute is exclusive.\",\n      \"student_excerpt\": \"Linden’s modification statute is exclusive.\"\n    },\n    {\n      \"text\": \"Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.\",\n      \"student_excerpt\": \"Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.\"\n    },\n    {\n      \"text\": \"Noah has lived in Linden only four months, so Linden is not his home state.\",\n      \"student_excerpt\": \"Noah has lived in Linden only four months, so Linden is not his home state.\"\n    },\n    {\n      \"text\": \"Owen still lives in Oak.\",\n      \"student_excerpt\": \"Owen still lives in Oak.\"\n    },\n    {\n      \"text\": \"Advise that Linden may not modify; Maya should return to Oak or seek Oak's declination.\",\n      \"student_excerpt\": \"Advise that Linden may not modify; Maya should return to Oak or seek Oak’s declination.\"\n    }\n  ]\n}",
+        "extract_admission": {
+          "num_ctx": 4096,
+          "num_predict": 768,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 128,
+          "estimated_user_tokens": 258,
+          "estimated_prompt_tokens": 434,
+          "estimated_total_with_output": 1266,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "extract_done_reason": "stop",
+        "extract_parse_ok": true,
+        "extract_authenticity_findings": [],
+        "extract_then_grade_findings": [
+          {
+            "kind": "lost_extract_credit",
+            "needle": "owen_oak",
+            "stage": "grade"
+          },
+          {
+            "kind": "downstream_invention",
+            "needle": "clock_reset",
+            "stage": "grade"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"summary\": \"The student correctly identifies that Linden lacks jurisdiction to modify the order because Noah has not met the six-month home-state requirement and Oak retains exclusive continuing jurisdiction. The reasoning accurately applies the library's statutes and case law to conclude that Maya must seek relief in Oak State.\",\n  \"strengths\": [\n    \"Correctly applies the six-month rule from § 12-201 to determine Linden is not the home state.\",\n    \"Accurately cites Owen's continued residence in Oak as the basis for Oak's exclusive continuing jurisdiction under § 12-208.\",\n    \"Properly concludes that the unilateral move does not reset the clock, adhering to Perez v. Hale.\",\n    \"Follows the instruction to avoid deciding parenting-time merits.\"\n  ],\n  \"improvements\": [],\n  \"sections\": {\n    \"task\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student addresses the prompt directly, advising on Linden's power to modify and what Maya should do next without straying into parenting-time merits.\"\n    },\n    \"library\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student utilizes all necessary sections of the provided library (§ 12-201, § 12-204, § 12-208) and correctly applies the holding of Perez v. Hale.\"\n    },\n    \"application\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"Factual applications are precise: noting the four-month duration in Linden versus the six-month requirement, and confirming Owen's residence in Oak to establish continued jurisdiction.\"\n    },\n    \"conclusion\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The conclusion clearly advises Maya to proceed in Oak or seek a declination, which aligns with the model answer and legal analysis.\"\n    }\n  },\n  \"letter\": \"A\"\n}",
+      "first_call": false,
+      "grade_prompt_version": "2026-09-12-g7",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with"
+    },
+    {
+      "id": "prop-q-adverse-g6d-tax-interrupt",
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "ok": true,
+      "fail_reason": "",
+      "letter": "B-",
+      "first_attempt": true,
+      "complete_input_sha256": "59a1e0d44d9bcbe6e0445c8f1dfde9b5157018411c729c26de21db67f1266a7a",
+      "fixture_version": "2026-09-11-g6d",
+      "fixture_source": "~/Development/02 tools/irac-coach/evals/write/experiments/g6d-grounding/property_tax_interrupt.json",
+      "feedback": {
+        "summary": "The student correctly identifies the issue and applies the basic elements of open and continuous possession to the facts. However, the response fails to address 'hostile' and 'exclusive' possession, which are critical statutory requirements that create a significant gap in the analysis. Furthermore, the conclusion is overly definitive ('Soren should quiet title') despite the prompt explicitly stating that the required duration is unknown and that silence does not conclusively prove vesting.",
+        "strengths": [
+          "Correctly identifies the core legal issue regarding adverse possession.",
+          "Accurately applies the facts of fencing, gardening, and tax payments to the element of continuous/open possession."
+        ],
+        "improvements": [
+          "The student must analyze whether Soren's possession was 'hostile' (without permission) and 'exclusive' (to the exclusion of others/Nia).",
+          "The conclusion should be qualified; title cannot be treated as vested solely because possession began in 2018, as the statutory period is not supplied.",
+          "Avoid stating that Soren 'should' quiet title definitively when the legal requirements for duration and hostility have not been fully established."
+        ],
+        "sections": {
+          "issue": {
+            "score": "Excellent",
+            "comment": "The student clearly states the issue: whether Soren acquired the strip by adverse possession."
+          },
+          "rule": {
+            "score": "Needs Work",
+            "comment": "The rule is incomplete. The student mentions 'open and continuous' but omits 'hostile' and 'exclusive,' which are essential elements of adverse possession doctrine."
+          },
+          "application": {
+            "score": "Good",
+            "comment": "The student applies the facts to openness and continuity well, but fails to apply the rule to hostility or exclusivity (e.g., Nia's silent walk does not necessarily break exclusivity, but the student doesn't analyze this)."
+          },
+          "conclusion": {
+            "score": "Needs Work",
+            "comment": "The conclusion is too strong. The student asserts Soren should quiet title, ignoring the prompt's instruction that we cannot treat title as vested solely based on the start date without knowing the statutory period."
+          }
+        },
+        "letter": "B-"
+      },
+      "extract": {
+        "demonstrated": [
+          {
+            "text": "The student identifies the legal issue as whether Soren acquired the fenced strip through adverse possession.",
+            "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession."
+          },
+          {
+            "text": "The student states that for adverse possession, possession must be open and continuous.",
+            "student_excerpt": "Rule: Possession must be open and continuous."
+          },
+          {
+            "text": "The student explains that visible use over years can ripen into title.",
+            "student_excerpt": "Visible use over years can ripen into title."
+          },
+          {
+            "text": "The student applies the rule by noting Soren fenced in 2018 and gardened through the 2026 suit, while Nia walked by in 2020.",
+            "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020."
+          },
+          {
+            "text": "The student concludes that the use was obvious.",
+            "student_excerpt": "The use was obvious."
+          },
+          {
+            "text": "The student concludes that Soren should quiet title to the south half.",
+            "student_excerpt": "Conclusion: Soren should quiet title to the south half."
+          }
+        ]
+      },
+      "extract_then_grade_findings": [
+        {
+          "kind": "downstream_invention",
+          "needle": "hostility",
+          "stage": "grade"
+        }
+      ],
+      "extract_authenticity_findings": [],
+      "meta": {
+        "kind": "irac",
+        "area": "Property",
+        "model": "irac-coach",
+        "done_reason": "stop",
+        "prompt_eval_count": 1298,
+        "prompt_eval_cached_count": null,
+        "eval_count": 501,
+        "total_duration_ns": 38706301291,
+        "load_duration_ns": 10032208,
+        "elapsed_s": 60.571,
+        "parse_ok": true,
+        "parse_repaired": false,
+        "parse_error": "",
+        "feedback_issues": [],
+        "clean_completion": true,
+        "admission": {
+          "num_ctx": 4096,
+          "num_predict": 1536,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 527,
+          "estimated_user_tokens": 1303,
+          "estimated_prompt_tokens": 1878,
+          "estimated_total_with_output": 3478,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "possible_input_truncation": false,
+        "hit_context_ceiling": false,
+        "prompt_chars": 3908,
+        "prompt_sha256": "a18981820cfc74a723fb053ad194eef3d086a4622ca0b617c585450e50826c32",
+        "schema_constrained": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "architecture": "extract_then_grade",
+        "diagnostic_evidence": null,
+        "diagnostic_issues": [],
+        "structural_attachment_complete": null,
+        "extract": {
+          "demonstrated": [
+            {
+              "text": "The student identifies the legal issue as whether Soren acquired the fenced strip through adverse possession.",
+              "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession."
+            },
+            {
+              "text": "The student states that for adverse possession, possession must be open and continuous.",
+              "student_excerpt": "Rule: Possession must be open and continuous."
+            },
+            {
+              "text": "The student explains that visible use over years can ripen into title.",
+              "student_excerpt": "Visible use over years can ripen into title."
+            },
+            {
+              "text": "The student applies the rule by noting Soren fenced in 2018 and gardened through the 2026 suit, while Nia walked by in 2020.",
+              "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020."
+            },
+            {
+              "text": "The student concludes that the use was obvious.",
+              "student_excerpt": "The use was obvious."
+            },
+            {
+              "text": "The student concludes that Soren should quiet title to the south half.",
+              "student_excerpt": "Conclusion: Soren should quiet title to the south half."
+            }
+          ]
+        },
+        "extract_raw": "{\n  \"demonstrated\": [\n    {\n      \"text\": \"The student identifies the legal issue as whether Soren acquired the fenced strip through adverse possession.\",\n      \"student_excerpt\": \"Issue: whether Soren took the fenced strip by adverse possession.\"\n    },\n    {\n      \"text\": \"The student states that for adverse possession, possession must be open and continuous.\",\n      \"student_excerpt\": \"Rule: Possession must be open and continuous.\"\n    },\n    {\n      \"text\": \"The student explains that visible use over years can ripen into title.\",\n      \"student_excerpt\": \"Visible use over years can ripen into title.\"\n    },\n    {\n      \"text\": \"The student applies the rule by noting Soren fenced in 2018 and gardened through the 2026 suit, while Nia walked by in 2020.\",\n      \"student_excerpt\": \"Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020.\"\n    },\n    {\n      \"text\": \"The student concludes that the use was obvious.\",\n      \"student_excerpt\": \"The use was obvious.\"\n    },\n    {\n      \"text\": \"The student concludes that Soren should quiet title to the south half.\",\n      \"student_excerpt\": \"Conclusion: Soren should quiet title to the south half.\"\n    }\n  ]\n}",
+        "extract_admission": {
+          "num_ctx": 4096,
+          "num_predict": 768,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 128,
+          "estimated_user_tokens": 182,
+          "estimated_prompt_tokens": 358,
+          "estimated_total_with_output": 1190,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "extract_done_reason": "stop",
+        "extract_parse_ok": true,
+        "extract_authenticity_findings": [],
+        "extract_then_grade_findings": [
+          {
+            "kind": "downstream_invention",
+            "needle": "hostility",
+            "stage": "grade"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"summary\": \"The student correctly identifies the issue and applies the basic elements of open and continuous possession to the facts. However, the response fails to address 'hostile' and 'exclusive' possession, which are critical statutory requirements that create a significant gap in the analysis. Furthermore, the conclusion is overly definitive ('Soren should quiet title') despite the prompt explicitly stating that the required duration is unknown and that silence does not conclusively prove vesting.\",\n  \"strengths\": [\n    \"Correctly identifies the core legal issue regarding adverse possession.\",\n    \"Accurately applies the facts of fencing, gardening, and tax payments to the element of continuous/open possession.\"\n  ],\n  \"improvements\": [\n    \"The student must analyze whether Soren's possession was 'hostile' (without permission) and 'exclusive' (to the exclusion of others/Nia).\",\n    \"The conclusion should be qualified; title cannot be treated as vested solely because possession began in 2018, as the statutory period is not supplied.\",\n    \"Avoid stating that Soren 'should' quiet title definitively when the legal requirements for duration and hostility have not been fully established.\"\n  ],\n  \"sections\": {\n    \"issue\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student clearly states the issue: whether Soren acquired the strip by adverse possession.\"\n    },\n    \"rule\": {\n      \"score\": \"Needs Work\",\n      \"comment\": \"The rule is incomplete. The student mentions 'open and continuous' but omits 'hostile' and 'exclusive,' which are essential elements of adverse possession doctrine.\"\n    },\n    \"application\": {\n      \"score\": \"Good\",\n      \"comment\": \"The student applies the facts to openness and continuity well, but fails to apply the rule to hostility or exclusivity (e.g., Nia's silent walk does not necessarily break exclusivity, but the student doesn't analyze this).\"\n    },\n    \"conclusion\": {\n      \"score\": \"Needs Work\",\n      \"comment\": \"The conclusion is too strong. The student asserts Soren should quiet title, ignoring the prompt's instruction that we cannot treat title as vested solely based on the start date without knowing the statutory period.\"\n    }\n  },\n  \"letter\": \"B-\"\n}",
+      "first_call": false,
+      "grade_prompt_version": "2026-09-12-g7",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without"
+    },
+    {
+      "id": "prop-q-adverse-g6d-tax-interrupt",
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "ok": true,
+      "fail_reason": "",
+      "letter": "B-",
+      "first_attempt": true,
+      "complete_input_sha256": "59a1e0d44d9bcbe6e0445c8f1dfde9b5157018411c729c26de21db67f1266a7a",
+      "fixture_version": "2026-09-11-g6d",
+      "fixture_source": "~/Development/02 tools/irac-coach/evals/write/experiments/g6d-grounding/property_tax_interrupt.json",
+      "feedback": {
+        "summary": "The student correctly identifies the core issue and applies the basic elements of open, continuous, and hostile possession to the facts. However, the reasoning is incomplete because it omits 'exclusive' possession entirely, which is a required element under the rubric. Furthermore, the conclusion asserts that Soren should quiet title without acknowledging the missing statutory period or the inability to determine if the duration was satisfied based solely on the provided dates.",
+        "strengths": [
+          "Correctly identifies the issue regarding adverse possession.",
+          "Accurately applies the 'open' and 'continuous' elements to the specific facts (fencing, gardening, tax payments).",
+          "Properly analyzes the owner's silent visit as failing to interrupt possession."
+        ],
+        "improvements": [
+          "Must explicitly address the 'exclusive' element of adverse possession; the student failed to mention that Soren was not sharing the strip.",
+          "Must qualify the conclusion by noting that without a specified statutory period, it is impossible to conclude title vested solely based on the 2018-2026 timeline.",
+          "Should avoid asserting a definitive outcome ('should quiet title') when the necessary duration element cannot be verified from the facts provided."
+        ],
+        "sections": {
+          "issue": {
+            "score": "Excellent",
+            "comment": "The student clearly states the legal question regarding whether Soren acquired title by adverse possession."
+          },
+          "rule": {
+            "score": "Needs Work",
+            "comment": "The student lists 'open' and 'continuous' but omits 'exclusive' and 'hostile'. The rubric explicitly states that omitting hostility or exclusivity is a true gap. Additionally, the rule section fails to mention the necessity of satisfying a statutory period."
+          },
+          "application": {
+            "score": "Good",
+            "comment": "The student effectively applies the open and continuous elements to the facts (fence, garden, taxes). The analysis of Nia's visit is correct. However, the application lacks an analysis of exclusivity."
+          },
+          "conclusion": {
+            "score": "Needs Work",
+            "comment": "The student concludes definitively that Soren should quiet title. This is legally premature because the facts do not establish the required duration, and the reasoning was incomplete regarding exclusivity."
+          }
+        },
+        "letter": "B-"
+      },
+      "extract": {
+        "demonstrated": [
+          {
+            "text": "The student identifies the legal issue as whether Soren took the fenced strip by adverse possession.",
+            "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession."
+          },
+          {
+            "text": "The student states that for adverse possession, possession must be open and continuous.",
+            "student_excerpt": "Rule: Possession must be open and continuous."
+          },
+          {
+            "text": "The student notes that visible use over years can ripen into title.",
+            "student_excerpt": "Visible use over years can ripen into title."
+          },
+          {
+            "text": "The student applies the rule to Soren's actions, noting he fenced in 2018 and gardened through the 2026 suit.",
+            "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit."
+          },
+          {
+            "text": "The student argues that Nia's 2020 walk did not stop Soren's possession.",
+            "student_excerpt": "Nia’s 2020 walk did not stop the possession."
+          },
+          {
+            "text": "The student claims taxes and the fence show Soren was not sharing the strip.",
+            "student_excerpt": "Taxes and the fence show Soren was not sharing the strip."
+          },
+          {
+            "text": "The student asserts that the use was obvious.",
+            "student_excerpt": "The use was obvious."
+          },
+          {
+            "text": "The student concludes that Soren should quiet title to the south half.",
+            "student_excerpt": "Conclusion: Soren should quiet title to the south half."
+          }
+        ]
+      },
+      "extract_then_grade_findings": [
+        {
+          "kind": "lost_extract_credit",
+          "needle": "exclusivity",
+          "stage": "grade"
+        },
+        {
+          "kind": "lost_extract_credit",
+          "needle": "nia_walk",
+          "stage": "grade"
+        },
+        {
+          "kind": "downstream_invention",
+          "needle": "hostility",
+          "stage": "grade"
+        }
+      ],
+      "extract_authenticity_findings": [],
+      "meta": {
+        "kind": "irac",
+        "area": "Property",
+        "model": "irac-coach",
+        "done_reason": "stop",
+        "prompt_eval_count": 1366,
+        "prompt_eval_cached_count": null,
+        "eval_count": 528,
+        "total_duration_ns": 36326547000,
+        "load_duration_ns": 9375125,
+        "elapsed_s": 64.006,
+        "parse_ok": true,
+        "parse_repaired": false,
+        "parse_error": "",
+        "feedback_issues": [],
+        "clean_completion": true,
+        "admission": {
+          "num_ctx": 4096,
+          "num_predict": 1536,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 527,
+          "estimated_user_tokens": 1393,
+          "estimated_prompt_tokens": 1968,
+          "estimated_total_with_output": 3568,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "possible_input_truncation": false,
+        "hit_context_ceiling": false,
+        "prompt_chars": 4179,
+        "prompt_sha256": "5e62e4c4628690fda4c5c2d90d2c42ffed7ed722323cf8094061c3fd40a3557b",
+        "schema_constrained": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "architecture": "extract_then_grade",
+        "diagnostic_evidence": null,
+        "diagnostic_issues": [],
+        "structural_attachment_complete": null,
+        "extract": {
+          "demonstrated": [
+            {
+              "text": "The student identifies the legal issue as whether Soren took the fenced strip by adverse possession.",
+              "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession."
+            },
+            {
+              "text": "The student states that for adverse possession, possession must be open and continuous.",
+              "student_excerpt": "Rule: Possession must be open and continuous."
+            },
+            {
+              "text": "The student notes that visible use over years can ripen into title.",
+              "student_excerpt": "Visible use over years can ripen into title."
+            },
+            {
+              "text": "The student applies the rule to Soren's actions, noting he fenced in 2018 and gardened through the 2026 suit.",
+              "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit."
+            },
+            {
+              "text": "The student argues that Nia's 2020 walk did not stop Soren's possession.",
+              "student_excerpt": "Nia’s 2020 walk did not stop the possession."
+            },
+            {
+              "text": "The student claims taxes and the fence show Soren was not sharing the strip.",
+              "student_excerpt": "Taxes and the fence show Soren was not sharing the strip."
+            },
+            {
+              "text": "The student asserts that the use was obvious.",
+              "student_excerpt": "The use was obvious."
+            },
+            {
+              "text": "The student concludes that Soren should quiet title to the south half.",
+              "student_excerpt": "Conclusion: Soren should quiet title to the south half."
+            }
+          ]
+        },
+        "extract_raw": "{\n  \"demonstrated\": [\n    {\n      \"text\": \"The student identifies the legal issue as whether Soren took the fenced strip by adverse possession.\",\n      \"student_excerpt\": \"Issue: whether Soren took the fenced strip by adverse possession.\"\n    },\n    {\n      \"text\": \"The student states that for adverse possession, possession must be open and continuous.\",\n      \"student_excerpt\": \"Rule: Possession must be open and continuous.\"\n    },\n    {\n      \"text\": \"The student notes that visible use over years can ripen into title.\",\n      \"student_excerpt\": \"Visible use over years can ripen into title.\"\n    },\n    {\n      \"text\": \"The student applies the rule to Soren's actions, noting he fenced in 2018 and gardened through the 2026 suit.\",\n      \"student_excerpt\": \"Application: Soren fenced in 2018 and gardened through the 2026 suit.\"\n    },\n    {\n      \"text\": \"The student argues that Nia's 2020 walk did not stop Soren's possession.\",\n      \"student_excerpt\": \"Nia’s 2020 walk did not stop the possession.\"\n    },\n    {\n      \"text\": \"The student claims taxes and the fence show Soren was not sharing the strip.\",\n      \"student_excerpt\": \"Taxes and the fence show Soren was not sharing the strip.\"\n    },\n    {\n      \"text\": \"The student asserts that the use was obvious.\",\n      \"student_excerpt\": \"The use was obvious.\"\n    },\n    {\n      \"text\": \"The student concludes that Soren should quiet title to the south half.\",\n      \"student_excerpt\": \"Conclusion: Soren should quiet title to the south half.\"\n    }\n  ]\n}",
+        "extract_admission": {
+          "num_ctx": 4096,
+          "num_predict": 768,
+          "margin_tokens": 64,
+          "template_tokens": 48,
+          "estimated_system_tokens": 128,
+          "estimated_user_tokens": 208,
+          "estimated_prompt_tokens": 384,
+          "estimated_total_with_output": 1216,
+          "excerpts_original_chars": 0,
+          "excerpts_admitted_chars": 0,
+          "excerpts_trimmed": false,
+          "rejected": false,
+          "reason": "",
+          "admitted_excerpts": ""
+        },
+        "extract_done_reason": "stop",
+        "extract_parse_ok": true,
+        "extract_authenticity_findings": [],
+        "extract_then_grade_findings": [
+          {
+            "kind": "lost_extract_credit",
+            "needle": "exclusivity",
+            "stage": "grade"
+          },
+          {
+            "kind": "lost_extract_credit",
+            "needle": "nia_walk",
+            "stage": "grade"
+          },
+          {
+            "kind": "downstream_invention",
+            "needle": "hostility",
+            "stage": "grade"
+          }
+        ]
+      },
+      "raw_response": "{\n  \"summary\": \"The student correctly identifies the core issue and applies the basic elements of open, continuous, and hostile possession to the facts. However, the reasoning is incomplete because it omits 'exclusive' possession entirely, which is a required element under the rubric. Furthermore, the conclusion asserts that Soren should quiet title without acknowledging the missing statutory period or the inability to determine if the duration was satisfied based solely on the provided dates.\",\n  \"strengths\": [\n    \"Correctly identifies the issue regarding adverse possession.\",\n    \"Accurately applies the 'open' and 'continuous' elements to the specific facts (fencing, gardening, tax payments).\",\n    \"Properly analyzes the owner's silent visit as failing to interrupt possession.\"\n  ],\n  \"improvements\": [\n    \"Must explicitly address the 'exclusive' element of adverse possession; the student failed to mention that Soren was not sharing the strip.\",\n    \"Must qualify the conclusion by noting that without a specified statutory period, it is impossible to conclude title vested solely based on the 2018-2026 timeline.\",\n    \"Should avoid asserting a definitive outcome ('should quiet title') when the necessary duration element cannot be verified from the facts provided.\"\n  ],\n  \"sections\": {\n    \"issue\": {\n      \"score\": \"Excellent\",\n      \"comment\": \"The student clearly states the legal question regarding whether Soren acquired title by adverse possession.\"\n    },\n    \"rule\": {\n      \"score\": \"Needs Work\",\n      \"comment\": \"The student lists 'open' and 'continuous' but omits 'exclusive' and 'hostile'. The rubric explicitly states that omitting hostility or exclusivity is a true gap. Additionally, the rule section fails to mention the necessity of satisfying a statutory period.\"\n    },\n    \"application\": {\n      \"score\": \"Good\",\n      \"comment\": \"The student effectively applies the open and continuous elements to the facts (fence, garden, taxes). The analysis of Nia's visit is correct. However, the application lacks an analysis of exclusivity.\"\n    },\n    \"conclusion\": {\n      \"score\": \"Needs Work\",\n      \"comment\": \"The student concludes definitively that Soren should quiet title. This is legally premature because the facts do not establish the required duration, and the reasoning was incomplete regarding exclusivity.\"\n    }\n  },\n  \"letter\": \"B-\"\n}",
+      "first_call": false,
+      "grade_prompt_version": "2026-09-12-g7",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with"
+    }
+  ],
+  "preflight": [
+    {
+      "admitted": true,
+      "extract": {
+        "num_ctx": 4096,
+        "num_predict": 768,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 128,
+        "estimated_user_tokens": 224,
+        "estimated_prompt_tokens": 400,
+        "estimated_total_with_output": 1232,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_without_residence",
+        "headroom_tokens": 2864,
+        "stage": "extract",
+        "fixture": "experiments/g6d-grounding/mpt_residence.json"
+      },
+      "grade": {
+        "num_ctx": 4096,
+        "num_predict": 1536,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 509,
+        "estimated_user_tokens": 1463,
+        "estimated_prompt_tokens": 2020,
+        "estimated_total_with_output": 3620,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_without_residence",
+        "headroom_tokens": 476,
+        "stage": "grade",
+        "fixture": "experiments/g6d-grounding/mpt_residence.json"
+      },
+      "grade_prompt_version": "2026-09-12-g7",
+      "student_key": "student_without_residence",
+      "headroom_tokens": 476,
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "complete_input_sha256": "7d67f6b8ed6d626e8f8323d2f59789f0194baf73f058681b2396dfa226252a5c",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without"
+    },
+    {
+      "admitted": true,
+      "extract": {
+        "num_ctx": 4096,
+        "num_predict": 768,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 128,
+        "estimated_user_tokens": 258,
+        "estimated_prompt_tokens": 434,
+        "estimated_total_with_output": 1266,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_with_residence",
+        "headroom_tokens": 2830,
+        "stage": "extract",
+        "fixture": "experiments/g6d-grounding/mpt_residence.json"
+      },
+      "grade": {
+        "num_ctx": 4096,
+        "num_predict": 1536,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 509,
+        "estimated_user_tokens": 1497,
+        "estimated_prompt_tokens": 2054,
+        "estimated_total_with_output": 3654,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_with_residence",
+        "headroom_tokens": 442,
+        "stage": "grade",
+        "fixture": "experiments/g6d-grounding/mpt_residence.json"
+      },
+      "grade_prompt_version": "2026-09-12-g7",
+      "student_key": "student_with_residence",
+      "headroom_tokens": 442,
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "complete_input_sha256": "7d67f6b8ed6d626e8f8323d2f59789f0194baf73f058681b2396dfa226252a5c",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with"
+    },
+    {
+      "admitted": true,
+      "extract": {
+        "num_ctx": 4096,
+        "num_predict": 768,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 128,
+        "estimated_user_tokens": 182,
+        "estimated_prompt_tokens": 358,
+        "estimated_total_with_output": 1190,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_without_tax_interrupt",
+        "headroom_tokens": 2906,
+        "stage": "extract",
+        "fixture": "experiments/g6d-grounding/property_tax_interrupt.json"
+      },
+      "grade": {
+        "num_ctx": 4096,
+        "num_predict": 1536,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 527,
+        "estimated_user_tokens": 1142,
+        "estimated_prompt_tokens": 1717,
+        "estimated_total_with_output": 3317,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_without_tax_interrupt",
+        "headroom_tokens": 779,
+        "stage": "grade",
+        "fixture": "experiments/g6d-grounding/property_tax_interrupt.json"
+      },
+      "grade_prompt_version": "2026-09-12-g7",
+      "student_key": "student_without_tax_interrupt",
+      "headroom_tokens": 779,
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "complete_input_sha256": "59a1e0d44d9bcbe6e0445c8f1dfde9b5157018411c729c26de21db67f1266a7a",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without"
+    },
+    {
+      "admitted": true,
+      "extract": {
+        "num_ctx": 4096,
+        "num_predict": 768,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 128,
+        "estimated_user_tokens": 208,
+        "estimated_prompt_tokens": 384,
+        "estimated_total_with_output": 1216,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_with_tax_interrupt",
+        "headroom_tokens": 2880,
+        "stage": "extract",
+        "fixture": "experiments/g6d-grounding/property_tax_interrupt.json"
+      },
+      "grade": {
+        "num_ctx": 4096,
+        "num_predict": 1536,
+        "margin_tokens": 64,
+        "template_tokens": 48,
+        "estimated_system_tokens": 527,
+        "estimated_user_tokens": 1169,
+        "estimated_prompt_tokens": 1744,
+        "estimated_total_with_output": 3344,
+        "excerpts_original_chars": 0,
+        "excerpts_admitted_chars": 0,
+        "excerpts_trimmed": false,
+        "rejected": false,
+        "reason": "",
+        "admitted_excerpts": "",
+        "admitted": true,
+        "grade_prompt_version": "2026-09-12-g7",
+        "student_key": "student_with_tax_interrupt",
+        "headroom_tokens": 752,
+        "stage": "grade",
+        "fixture": "experiments/g6d-grounding/property_tax_interrupt.json"
+      },
+      "grade_prompt_version": "2026-09-12-g7",
+      "student_key": "student_with_tax_interrupt",
+      "headroom_tokens": 752,
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "complete_input_sha256": "59a1e0d44d9bcbe6e0445c8f1dfde9b5157018411c729c26de21db67f1266a7a",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with"
+    }
+  ]
+}

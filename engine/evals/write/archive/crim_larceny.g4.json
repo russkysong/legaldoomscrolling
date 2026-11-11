@@ -1,0 +1,21 @@
+{
+  "id": "crim-q-larceny-backpack",
+  "fixture_version": "2026-09-10-g4",
+  "archived_reason": "G4 larceny input. Live file was unversioned. Student answers were not rewritten.",
+  "source": "synthetic-development",
+  "split": "development",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Criminal Law",
+  "prompt": "Is Kai guilty of larceny for taking Rina’s backpack?",
+  "facts": "Rina left her backpack on a cafe chair and walked to the counter. Kai picked it up, walked outside, and opened it looking for cash. There was no cash. Kai tossed the bag into a dumpster. Rina returned two minutes later. No statute is supplied.",
+  "reference": "Issue: whether Kai committed larceny by taking Rina’s backpack.\nRule: Larceny is the trespassory taking and carrying away of personal property of another with intent to permanently deprive. Opening a container to look for cash can show that intent. Abandoning the property does not undo the taking.\nApplication: Kai took Rina’s backpack from the chair without consent and carried it outside. Searching for cash and dumping the bag supports intent to permanently deprive, not a joke or borrow. The two-minute gap does not restore possession.\nConclusion: Kai is guilty of larceny on these facts.",
+  "library": "",
+  "rubric": "A paraphrase of taking, asportation, and intent to permanently deprive without a statute or treatise name is acceptable. Do not require a citation. A student who never discusses taking or intent has a true gap.",
+  "student_weak": "Kai is a thief because Rina is upset.",
+  "student_strong": "Issue: whether Kai committed larceny when he took Rina’s backpack from the cafe chair.\nRule: Larceny needs a trespassory taking and carrying away of someone else’s property, plus intent to permanently deprive the owner. Borrowing without that intent is not enough.\nApplication: Kai picked up Rina’s bag without asking and walked it outside. That is taking and carrying away. Opening it for cash and throwing it in a dumpster shows he did not mean to return it. Rina still owned it; two minutes is not consent.\nConclusion: Kai is guilty of larceny.",
+  "student_alternative": "Issue: larceny.\nRule: If Kai meant only to look and then put the bag back, intent to permanently deprive would fail. Dumping it after finding no cash can still show he decided to strip Rina of the bag.\nApplication: The walk to the dumpster is carrying away. Searching the bag is some evidence of theft intent, but a factfinder could theoretically see panic. These facts point to deprivation, not a borrow.\nConclusion: Guilty unless a factfinder believed he still meant to return it, which dumping does not support.",
+  "acceptable_alternatives": [
+    "Stating taking, carrying away, and intent to permanently deprive without naming a treatise is a valid paraphrase."
+  ]
+}

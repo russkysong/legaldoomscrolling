@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "topic": "Civil Procedure — public sample",
+    "subject": "Civil Procedure",
+    "version": "public-sample-v1"
+  },
+  "personas": [
+    {
+      "id": "issue-spotted",
+      "handle": "IssueSpotted",
+      "name": "@IssueSpotted",
+      "role": "blackletter",
+      "bio": "Public sample persona @IssueSpotted.",
+      "avatar": {
+        "initials": "IS",
+        "color": "#4A69BD",
+        "src": "avatars/fam-malik.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @IssueSpotted"
+    },
+    {
+      "id": "cp-trap",
+      "handle": "HearsayHazard",
+      "name": "@HearsayHazard",
+      "role": "trap",
+      "bio": "Public sample persona @HearsayHazard.",
+      "avatar": {
+        "initials": "HE",
+        "color": "#C0392B",
+        "src": "avatars/cast-victor.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @HearsayHazard"
+    },
+    {
+      "id": "cp-gunner",
+      "handle": "SampleCivGunner",
+      "name": "@SampleCivGunner",
+      "role": "etip",
+      "bio": "Public sample persona @SampleCivGunner.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#C77C0E",
+        "src": "avatars/cp-outline.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCivGunner"
+    },
+    {
+      "id": "cp-hypo",
+      "handle": "SampleCivHypo",
+      "name": "@SampleCivHypo",
+      "role": "hypo",
+      "bio": "Public sample persona @SampleCivHypo.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#138D75",
+        "src": "avatars/cp-forum-shopper.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCivHypo"
+    },
+    {
+      "id": "cp-1l",
+      "handle": "SampleCiv1L",
+      "name": "@SampleCiv1L",
+      "role": "plain",
+      "bio": "Public sample persona @SampleCiv1L.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#7F8C8D",
+        "src": "avatars/cp-meme.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCiv1L"
+    },
+    {
+      "id": "cp-clerk",
+      "handle": "SampleCivClerk",
+      "name": "@SampleCivClerk",
+      "role": "case",
+      "bio": "Public sample persona @SampleCivClerk.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#2C3E50",
+        "src": "avatars/cp-clerk.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCivClerk"
+    },
+    {
+      "id": "cp-panic",
+      "handle": "SampleCivPanic",
+      "name": "@SampleCivPanic",
+      "role": "banter",
+      "bio": "Public sample persona @SampleCivPanic.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#8E44AD",
+        "src": "avatars/cp-bar-panic.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCivPanic"
+    },
+    {
+      "id": "cp-removal",
+      "handle": "SampleCivRemoval",
+      "name": "@SampleCivRemoval",
+      "role": "etip",
+      "bio": "Public sample persona @SampleCivRemoval.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#16A085",
+        "src": "avatars/cp-removal-bro.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleCivRemoval"
+    }
+  ],
+  "rules": [
+    {
+      "id": "sample-diversity",
+      "cite": "Sample § 1332",
+      "short": "Sample diversity needs complete diversity plus the amount in controversy",
+      "topic": "diversity",
+      "tags": [
+        "sample",
+        "core"
+      ],
+      "unit": 1,
+      "weight": 2
+    }
+  ],
+  "posts": [
+    {
+      "id": "p-sample-diversity-thread",
+      "ruleId": "sample-diversity",
+      "authorId": "cp-trap",
+      "type": "thread",
+      "topic": "diversity",
+      "createdOrder": 2,
+      "body": "Sample diversity needs complete diversity plus the amount in controversy (sample thread lead).",
+      "cards": [
+        {
+          "heading": "Blackletter",
+          "body": "Sample diversity needs complete diversity plus the amount in controversy"
+        },
+        {
+          "heading": "How it works",
+          "body": "Name the element, then apply it to the sample parties."
+        },
+        {
+          "heading": "Exam trap",
+          "body": "Do not swap in a neighboring doctrine."
+        },
+        {
+          "heading": "Sample close",
+          "body": "One clean rule statement beats a long outline dump."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "cp-gunner",
+          "kind": "trap",
+          "body": "Sample comment 1 from cp-gunner: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "cp-hypo",
+          "kind": "etip",
+          "body": "Sample comment 2 from cp-hypo: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "cp-1l",
+          "kind": "plain",
+          "body": "Sample comment 3 from cp-1l: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "cp-clerk",
+          "kind": "hypo",
+          "body": "Sample comment 4 from cp-clerk: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "cp-panic",
+          "kind": "banter",
+          "body": "Sample comment 5 from cp-panic: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "cp-removal",
+          "kind": "case",
+          "body": "Sample comment 6 from cp-removal: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    },
+    {
+      "id": "p-sample-diversity",
+      "ruleId": "sample-diversity",
+      "authorId": "issue-spotted",
+      "type": "single",
+      "topic": "diversity",
+      "createdOrder": 1,
+      "body": "Sample diversity needs complete diversity plus the amount in controversy. This is a public sample card for Civil Procedure; the hosted bank overlays denser material at build time. Sample padding keeps the body long enough for see-more collapse in the feed smoke test: River City facts, Westport parties, and a closed record so the interface can exercise expand without shipping densified doctrine. Repeat the sample sentence so length exceeds the BODY_LIMIT used by run-feed-launch: the public tree is a stub, the private overlay restores the densified bank at deploy.",
+      "cards": null,
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "cp-trap",
+          "kind": "trap",
+          "body": "Sample comment 1 from cp-trap: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "cp-gunner",
+          "kind": "etip",
+          "body": "Sample comment 2 from cp-gunner: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "cp-hypo",
+          "kind": "plain",
+          "body": "Sample comment 3 from cp-hypo: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "cp-1l",
+          "kind": "hypo",
+          "body": "Sample comment 4 from cp-1l: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "cp-clerk",
+          "kind": "banter",
+          "body": "Sample comment 5 from cp-clerk: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "cp-panic",
+          "kind": "case",
+          "body": "Sample comment 6 from cp-panic: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    },
+    {
+      "id": "img-diversity-steps",
+      "ruleId": "sample-diversity",
+      "authorId": "cp-gunner",
+      "type": "single",
+      "topic": "diversity",
+      "createdOrder": 3,
+      "feedKind": "steps",
+      "hook": "Sample steps",
+      "body": "Sample steps card for the public tree.",
+      "media": {
+        "format": "steps",
+        "steps": [
+          {
+            "heading": "1 · Spot the issue",
+            "body": "Read the call and name the sample doctrine."
+          },
+          {
+            "heading": "2 · Apply elements",
+            "body": "Walk each element against the named facts."
+          },
+          {
+            "heading": "3 · Close cleanly",
+            "body": "State the ruling in one sentence."
+          }
+        ]
+      },
+      "cards": null,
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "cp-hypo",
+          "kind": "trap",
+          "body": "Sample comment 1 from cp-hypo: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "cp-1l",
+          "kind": "etip",
+          "body": "Sample comment 2 from cp-1l: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "cp-clerk",
+          "kind": "plain",
+          "body": "Sample comment 3 from cp-clerk: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "issue-spotted",
+          "kind": "hypo",
+          "body": "Sample comment 4 from issue-spotted: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "cp-trap",
+          "kind": "banter",
+          "body": "Sample comment 5 from cp-trap: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "cp-panic",
+          "kind": "case",
+          "body": "Sample comment 6 from cp-panic: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-sample-diversity-1",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "variant",
+      "stem": "Sample hypo 1 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-2",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "variant",
+      "stem": "Sample hypo 2 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-3",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "variant",
+      "stem": "Sample hypo 3 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-4",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "transfer",
+      "stem": "Sample hypo 4 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-5",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "transfer",
+      "stem": "Sample hypo 5 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-6",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "transfer",
+      "stem": "Sample hypo 6 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-7",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "transfer",
+      "stem": "Sample hypo 7 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-8",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "transfer",
+      "stem": "Sample hypo 8 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-9",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "synthesis",
+      "stem": "Sample hypo 9 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-diversity-10",
+      "ruleId": "sample-diversity",
+      "linkedPostId": "p-sample-diversity",
+      "topic": "diversity",
+      "mode": "synthesis",
+      "stem": "Sample hypo 10 for diversity: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    }
+  ]
+}

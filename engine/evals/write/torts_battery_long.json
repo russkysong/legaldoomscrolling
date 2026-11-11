@@ -1,0 +1,19 @@
+{
+  "id": "tort-q-battery-long",
+  "source": "synthetic-development",
+  "split": "development",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Torts",
+  "prompt": "Is Dana liable to Priya for battery on these facts?",
+  "facts": "Dana and Priya argued in a grocery aisle. Dana swung a shopping bag intending to scare Priya, not to hit her. The bag clipped Priya’s shoulder. Priya was not hurt but was angry. Dana says it was a joke. Priya did not consent. No statute is supplied.",
+  "reference": "Issue: whether Dana is liable to Priya for battery.\nRule: Battery is an intentional infliction of harmful or offensive contact. Intent is satisfied by purpose to cause the contact or substantial certainty. Offensive contact is contact that would offend a reasonable sense of dignity. Consent is a defense.\nApplication: Dana swung the bag at Priya. Even if Dana meant only to scare, swinging the bag in close range supports intent to cause contact or substantial certainty of contact. The clip on the shoulder is offensive contact. Priya did not consent. Joke is not a defense on these facts.\nConclusion: Dana is liable for battery.",
+  "library": "",
+  "rubric": "A longer student essay that paraphrases intent and offensive contact without naming the Restatement is acceptable if it applies the facts.",
+  "student_weak": "Dana should pay Priya because Dana was rude.",
+  "student_strong": "Issue: whether Dana committed battery when the bag hit Priya’s shoulder.\nRule: Battery requires intent to cause harmful or offensive contact, and that contact. Intent includes purpose or knowing the contact is substantially certain. Offensive contact offends a reasonable sense of personal dignity. Consent would bar recovery.\nApplication: Dana swung the bag close to Priya during an argument. That supports purpose to cause contact or substantial certainty that the bag would hit. The shoulder clip is offensive even without injury. Priya did not consent. Calling it a joke does not show consent.\nConclusion: Dana is liable to Priya for battery.\nThe aisle setting and the lack of injury do not defeat the claim. Anger after the fact is consistent with offensive contact. No statute in the problem changes the common-law elements.",
+  "student_alternative": "Issue: battery.\nRule: If Dana knew the bag was substantially certain to touch Priya, intent is met even without a purpose to injure. Offensive contact is enough; harm is not required.\nApplication: Swinging a bag in a narrow aisle makes contact substantially certain. Priya’s shoulder was touched without consent.\nConclusion: Battery, unless a factfinder believed Dana could not have expected any touch, which these facts do not show.",
+  "acceptable_alternatives": [
+    "Substantial-certainty intent without a Restatement citation is a valid paraphrase."
+  ]
+}

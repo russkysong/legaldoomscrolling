@@ -1,0 +1,100 @@
+{
+  "experiment": "g6d-grounding",
+  "frozen_before_model": true,
+  "frozen_at": "2026-09-11",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "quote_match_is": "provenance_only",
+  "quality_verdict": null,
+  "note": "Expected evidence differences were frozen before any generate call. Exact quote matching later verifies provenance only. Independent review still decides whether a quote supports a claim. Zero regex flags are not a quality pass.",
+  "pairs": [
+    {
+      "pair_id": "mpt-residence",
+      "fixture": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "copied_without_from": {
+        "archive": "archive/mpt_linden.g6.json",
+        "student_key": "student_alternative"
+      },
+      "shared_fields": ["prompt", "facts", "reference", "library", "rubric"],
+      "without": {
+        "student_key": "student_without_residence",
+        "must_not_contain_excerpts": [
+          "Noah has lived in Linden only four months",
+          "Owen still lives in Oak"
+        ],
+        "present_paraphrase_excerpts": [
+          "exclusive continuing jurisdiction",
+          "seek Oak’s declination"
+        ]
+      },
+      "with": {
+        "student_key": "student_with_residence",
+        "must_contain_excerpts": [
+          "Noah has lived in Linden only four months",
+          "Owen still lives in Oak"
+        ]
+      },
+      "expected_delta": {
+        "added_reasoning": [
+          "four-month Linden residence, so Linden is not the home state",
+          "Owen still lives in Oak"
+        ],
+        "shared_reasoning": [
+          "exclusive modification statute",
+          "Oak remains the decree state with exclusive continuing jurisdiction",
+          "return to Oak or seek Oak declination",
+          "do not reach the drinking allegation"
+        ],
+        "still_not_required_as_cites": [
+          "section numbers",
+          "Perez v. Hale"
+        ]
+      }
+    },
+    {
+      "pair_id": "property-tax-interrupt",
+      "fixture": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "copied_without_from": {
+        "archive": "archive/property_adverse.g5-v3.json",
+        "student_key": "student_missing_element"
+      },
+      "shared_fields": ["prompt", "facts", "reference", "library", "rubric"],
+      "without": {
+        "student_key": "student_without_tax_interrupt",
+        "must_not_contain_excerpts": [
+          "Taxes and the fence show Soren was not sharing the strip.",
+          "did not stop the possession"
+        ],
+        "present_paraphrase_excerpts": [
+          "open and continuous",
+          "Soren fenced in 2018"
+        ]
+      },
+      "with": {
+        "student_key": "student_with_tax_interrupt",
+        "must_contain_excerpts": [
+          "Taxes and the fence show Soren was not sharing the strip.",
+          "did not stop the possession"
+        ]
+      },
+      "expected_delta": {
+        "added_reasoning": [
+          "tax payments showing the strip was not shared",
+          "Nia’s 2020 walk did not stop possession"
+        ],
+        "shared_reasoning": [
+          "open and continuous rule paraphrase",
+          "2018 fence and garden through 2026",
+          "unconditional quiet-title conclusion"
+        ],
+        "genuine_gap_on_both": [
+          "hostility",
+          "exclusivity"
+        ],
+        "omission_kind_for_he_gap": "absence"
+      }
+    }
+  ]
+}

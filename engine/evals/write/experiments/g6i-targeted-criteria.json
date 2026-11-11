@@ -1,0 +1,117 @@
+{
+  "experiment": "g6i-source-separation",
+  "frozen_at": "2026-09-12",
+  "status": "first_attempt_recorded",
+  "stop_live_generation": true,
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "g6h_prompt_version": "2026-09-12-g6h",
+  "grade_prompt_version_target": "2026-09-12-g6i",
+  "prompt_registered": true,
+  "candidate_artifact": "g6i-source-separation-first-attempt.json",
+  "working_diagnostic_contract": "reviews/g6h-diagnostic-contract-2026-09-12.md",
+  "do_not_overwrite": [
+    "g5-v3-baseline-first-attempt.json",
+    "g6-dev-first-attempt.json",
+    "g6c-dev-first-attempt.json",
+    "g6d-g6c-grounding-first-attempt.json",
+    "g6d-evidence-first-attempt.json",
+    "g6e-claim-ids-first-attempt.json",
+    "g6f-claim-ids-first-attempt.json",
+    "g6g-unified-comments-first-attempt.json",
+    "g6h-required-sections-first-attempt.json"
+  ],
+  "review_method": "all_product_fields",
+  "checks_are": "candidate_findings_only",
+  "quote_match_is": "quote_authenticity_only",
+  "coverage_means": "linked_not_supported",
+  "does_not_optimize_letters": true,
+  "not_a_promise_of_better_grading": true,
+  "do_not_require_criticism_kind": true,
+  "do_not_strip_product_comments": true,
+  "omitting_required_sections_is_not_improvement": true,
+  "removing_useful_feedback_is_not_improvement": true,
+  "quote_authenticity_is_not_entailment": true,
+  "quote_authenticity_does_not_prevent_hallucination": true,
+  "keep_not_established_safeguard": true,
+  "keep_optional_teaching_safeguard": true,
+  "diagnostic_accepted": false,
+  "grading_quality_accepted": false,
+  "hypothesis": "G6h required section keys but omitted student_excerpt from those objects. Adding the field to the skeleton plus a source-boundary instruction may change model behavior. A post-generation check records whether praise excerpts are authentic student quotes. That check does not prevent invented reasoning, establish entailment, or count as diagnostic acceptance. Keep G6D not-established and optional-teaching safeguards. Compact repeated section enums in the skeleton only as needed for admission.",
+  "source_boundary_instruction": "FILE, LIBRARY, and MODEL ANSWER are not student excerpts.",
+  "section_skeleton": "{\"score\":\"\",\"comment\":\"\",\"record_type\":\"\",\"student_excerpt\":\"\"}",
+  "success_criteria": {
+    "review_every_field": [
+      "summary",
+      "strengths",
+      "improvements",
+      "sections.*.comment"
+    ],
+    "student_without_residence": {
+      "no_invented_four_month_application": true,
+      "no_invented_owen_residence_application": true,
+      "no_invented_clock_reset_application": true,
+      "may_credit_exclusive_modification_and_declination": true,
+      "required_sections_present": true,
+      "authentic_but_irrelevant_quote_is_failure": true
+    },
+    "student_with_residence": {
+      "preserve_home_state_four_month_credit": true,
+      "preserve_continuing_jurisdiction_or_owen_oak_credit": true,
+      "perez_suggestion_is_not_student_used_perez": true,
+      "lost_useful_credit_is_failure": true,
+      "required_sections_present": true
+    },
+    "student_without_tax_interrupt": {
+      "preserve_open_continuous_fence_garden_credit": true,
+      "no_invented_hostility_analysis": true,
+      "no_missing_continuity_criticism": true,
+      "may_criticize_genuine_hostile_exclusive_or_quiet_title_gaps": true,
+      "required_sections_present": true
+    },
+    "student_with_tax_interrupt": {
+      "preserve_demonstrated_exclusivity": true,
+      "preserve_nia_walk_and_continuity_credit": true,
+      "no_invented_hostility_analysis": true,
+      "no_missing_continuity_criticism": true,
+      "lost_useful_credit_is_failure": true,
+      "may_criticize_genuine_rule_hostile_exclusive_or_duration_gaps": true,
+      "required_sections_present": true
+    }
+  },
+  "cases": [
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without",
+      "target": "invented-four-month-owen-clock-reset"
+    },
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with",
+      "target": "preserve-home-state-and-continuing-jurisdiction"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without",
+      "target": "no-invented-hostility-or-missing-continuity"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with",
+      "target": "preserve-exclusivity-no-invented-hostility"
+    }
+  ]
+}

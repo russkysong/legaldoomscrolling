@@ -1,0 +1,4 @@
+{
+  "_about": "Reviewed findings of scripts/check-option-history.mjs: options that history shows a longer version of. Keyed by <file>#quiz/<id>/options/<i>; sha256 of the exact current text; an edited, removed or no-longer-flagged entry fails the scan. This public tree ships an empty list; the hosted build overlays the reviewed list with the question bank.",
+  "exceptions": {}
+}

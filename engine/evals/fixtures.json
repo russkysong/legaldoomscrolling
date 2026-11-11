@@ -1,0 +1,4170 @@
+{
+  "note": "Synthetic fact patterns for offline and live evaluation. All facts are invented for legal-writing practice; no commercial bar-prep material is used.",
+  "fixtures": [
+    {
+      "id": "contracts_01_offer_acceptance",
+      "area": "Contracts",
+      "topic": "Offer & Acceptance",
+      "facts": "On Monday, Alice emailed Bob: 'I will sell you my 2020 bicycle for $200, cash only, if you accept by Friday.' Bob replied Tuesday: 'I accept. I will pay by check.' Alice did not respond. On Wednesday, Bob sent another email: 'Actually, I will pay cash as you requested.' Alice then sold the bicycle to Carol on Thursday for $250. Bob sued Alice for breach of contract.",
+      "expected_issues": [
+        "Was Alice's email a valid offer?",
+        "Was Bob's Tuesday reply an effective acceptance?",
+        "Did Bob's Wednesday email operate as a new acceptance or a rejection and counter-offer?",
+        "Did Alice's sale to Carol terminate the offer before effective acceptance?"
+      ],
+      "expected_rules": [
+        "Offer requires objective intent, definite terms, communication",
+        "Acceptance must be unequivocal and in manner invited",
+        "Mirror-image rule at common law; different terms in acceptance may be counter-offer",
+        "Mailbox rule for acceptance effective on dispatch"
+      ],
+      "common_wrong_answers": [
+        "Calling the price quote an offer",
+        "Applying mailbox rule to revocation",
+        "Ignoring that Bob's Tuesday reply varied the payment method",
+        "Assuming silence is acceptance"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 24",
+        "UCC § 2-206 acceptance by any reasonable medium",
+        "Mirror-image rule",
+        "Mailbox rule § 63"
+      ]
+    },
+    {
+      "id": "contracts_02_statute_of_frauds",
+      "area": "Contracts",
+      "topic": "Statute of Frauds",
+      "facts": "Dan orally agreed to sell Erin a small commercial warehouse for $95,000. They shook hands and Dan promised to deliver a deed within 30 days. Two weeks later, Dan refused to perform, saying he had a better offer. Erin had already paid $2,000 for a title search and inspection. Erin sues for specific performance.",
+      "expected_issues": [
+        "Is the oral land sale contract enforceable under the Statute of Frauds?",
+        "Did part performance remove the contract from the Statute of Frauds?",
+        "Is specific performance available for land?"
+      ],
+      "expected_rules": [
+        "Statute of Frauds requires land contracts in writing signed by party to be charged",
+        "Part performance may remove land contract from SoF if possession, improvements, and payment",
+        "Specific performance is standard remedy for unique land"
+      ],
+      "common_wrong_answers": [
+        "Assuming all oral contracts are unenforceable",
+        "Ignoring the part-performance exception",
+        "Applying UCC SoF to land"
+      ],
+      "ideal_outline_points": [
+        "Statute of Frauds land provision",
+        "Part performance elements",
+        "Specific performance for unique goods/land"
+      ]
+    },
+    {
+      "id": "contracts_03_consideation_modification",
+      "area": "Contracts",
+      "topic": "Consideration & Promissory Estoppel",
+      "facts": "Frank contracted to paint Greta's house for $4,000. After beginning work, Frank demanded an extra $1,000 because the house was larger than he initially thought. Greta orally agreed to pay the extra amount because she needed the job finished before a family visit. Frank completed the painting. Greta refused to pay the extra $1,000.",
+      "expected_issues": [
+        "Was the oral modification supported by consideration?",
+        "Does the pre-existing duty rule bar enforcement of the extra payment?",
+        "Could promissory estoppel apply?",
+        "Does UCC Article 2 apply?"
+      ],
+      "expected_rules": [
+        "Pre-existing duty is not consideration at common law",
+        "UCC § 2-209 modifications do not require consideration but must be made in good faith",
+        "Promissory estoppel requires clear promise, foreseeable reliance, actual reliance, injustice"
+      ],
+      "common_wrong_answers": [
+        "Assuming all contract modifications require consideration",
+        "Applying common-law rule if UCC goods sale",
+        "Missing the good-faith requirement under UCC"
+      ],
+      "ideal_outline_points": [
+        "Pre-existing duty rule",
+        "UCC § 2-209",
+        "Promissory estoppel § 90"
+      ]
+    },
+    {
+      "id": "torts_01_negligence",
+      "area": "Torts",
+      "topic": "Negligence",
+      "facts": "Henry was texting while driving through a residential neighborhood. He ran a stop sign and struck Irene, a pedestrian who was crossing at a marked crosswalk. Irene suffered a broken leg and lost three weeks of wages. Henry claims he did not see the stop sign because it was obscured by tree branches. The city had received complaints about the obscured sign two months earlier but had not trimmed the trees.",
+      "expected_issues": [
+        "Did Henry breach the duty of reasonable care?",
+        "Was the city negligent in maintaining the stop sign?",
+        "Is Irene a foreseeable plaintiff?",
+        "Did Henry's texting break the chain of causation if the sign was obscured?"
+      ],
+      "expected_rules": [
+        "Negligence requires duty, breach, causation, damages",
+        "Reasonable-person standard; emergencies do not excuse unless created by defendant",
+        "Multiple sufficient causes and joint tortfeasors",
+        "Comparative negligence may reduce recovery"
+      ],
+      "common_wrong_answers": [
+        "Assuming the city's negligence absolves Henry",
+        "Applying contributory negligence automatically",
+        "Ignoring foreseeability of pedestrians"
+      ],
+      "ideal_outline_points": [
+        "Duty and breach",
+        "Actual and proximate cause",
+        "Comparative negligence",
+        "Joint tortfeasor contribution"
+      ]
+    },
+    {
+      "id": "torts_02_strict_liability",
+      "area": "Torts",
+      "topic": "Strict Liability / Products Liability",
+      "facts": "Jake purchased a power drill manufactured by KoolTools. While using the drill according to the instructions, the drill's chuck suddenly detached and struck Jake in the eye, causing permanent vision loss. An expert later determined that a batch of drills had a metallurgical defect in the chuck that made failure foreseeable. The defect was not detectable by ordinary inspection.",
+      "expected_issues": [
+        "Is KoolTools strictly liable for a manufacturing defect?",
+        "Could the failure to warn theory apply?",
+        "Are Jake's damages recoverable under strict liability?"
+      ],
+      "expected_rules": [
+        "Strict products liability for manufacturing defects: product left manufacturer in defective condition unreasonably dangerous",
+        "Design defect requires reasonable alternative design",
+        "Failure to warn applies to non-obvious dangers"
+      ],
+      "common_wrong_answers": [
+        "Requiring proof of negligence for manufacturing defect",
+        "Confusing design defect with manufacturing defect",
+        "Assuming product misuse is a complete defense"
+      ],
+      "ideal_outline_points": [
+        "Manufacturing defect strict liability",
+        "Design defect risk-utility",
+        "Failure to warn"
+      ]
+    },
+    {
+      "id": "torts_03_defamation",
+      "area": "Torts",
+      "topic": "Defamation",
+      "facts": "Laura, a local blogger, published an article accusing Mike, a small-business owner, of embezzling funds from a charity event. The article was shared widely on social media. Mike lost several contracts. The accusation was false; Laura had not verified the claim with any source before publishing.",
+      "expected_issues": [
+        "Did Laura commit defamation?",
+        "Is Mike a public or private figure?",
+        "Does Laura have any privilege?",
+        "What damages are available?"
+      ],
+      "expected_rules": [
+        "Defamation requires false statement of fact, publication, fault, damages",
+        "Private figure requires at least negligence; public figure requires actual malice",
+        "Libel vs. slander; slander per se for business crimes"
+      ],
+      "common_wrong_answers": [
+        "Treating opinion as defamation",
+        "Requiring actual malice for private figure",
+        "Missing publication to third party"
+      ],
+      "ideal_outline_points": [
+        "Elements of defamation",
+        "Actual malice standard",
+        "Privileges absolute and qualified"
+      ]
+    },
+    {
+      "id": "property_01_adverse_possession",
+      "area": "Property",
+      "topic": "Adverse Possession",
+      "facts": "Ned fenced off a quarter-acre portion of Olivia's undeveloped woodland in 2008 and used it as a garden and storage area. Olivia visited the property twice a year but never objected. In 2022, Olivia decided to sell the land and discovered Ned's use. The statutory period for adverse possession in the jurisdiction is 15 years. Ned claims title by adverse possession.",
+      "expected_issues": [
+        "Was Ned's possession actual, open, and notorious?",
+        "Was the possession hostile/adverse and exclusive?",
+        "Was the possession continuous for the statutory period?",
+        "Does Olivia's knowledge defeat the claim?"
+      ],
+      "expected_rules": [
+        "Adverse possession requires COAH + statutory period",
+        "Open and notorious use puts true owner on notice",
+        "Permission defeats hostility",
+        "Tacking available through privity"
+      ],
+      "common_wrong_answers": [
+        "Assuming payment of taxes is required",
+        "Treating permissive use as adverse",
+        "Ignoring the statutory period"
+      ],
+      "ideal_outline_points": [
+        "Elements of adverse possession",
+        "Open and notorious",
+        "Hostile/adverse claim",
+        "Tacking and disabilities"
+      ]
+    },
+    {
+      "id": "property_02_easement",
+      "area": "Property",
+      "topic": "Easements",
+      "facts": "Paul's land is landlocked except for a dirt road that crosses Quincy's property. Paul's grandfather used the road to reach the main highway from 1980 until his death in 2005. Paul inherited the land in 2006 and continued using the road without asking Quincy. In 2023, Quincy posted a gate and demanded Paul stop using the road. The statutory period for prescriptive easements is 20 years.",
+      "expected_issues": [
+        "Is there an easement by necessity?",
+        "Is there a prescriptive easement?",
+        "Did Paul tack his grandfather's use?",
+        "Can Quincy block the road?"
+      ],
+      "expected_rules": [
+        "Easement by necessity requires strict necessity at severance and common ownership",
+        "Prescriptive easement requires open, notorious, continuous, adverse use for statutory period",
+        "Tacking requires privity"
+      ],
+      "common_wrong_answers": [
+        "Assuming long use creates easement without adversity",
+        "Confusing easement by necessity with license",
+        "Missing tacking requirement"
+      ],
+      "ideal_outline_points": [
+        "Easement by necessity",
+        "Prescriptive easement elements",
+        "Tacking and privity"
+      ]
+    },
+    {
+      "id": "property_03_recording",
+      "area": "Property",
+      "topic": "Recording",
+      "facts": "Rachel executed and delivered a deed conveying her farm to Sam. Sam did not record. Two months later, Rachel executed a deed to Tom, who paid value, had no actual knowledge of the Sam deed, and promptly recorded. The jurisdiction follows a notice recording statute.",
+      "expected_issues": [
+        "Who owns the farm under the notice statute?",
+        "Does Sam's prior unrecorded deed defeat Tom?",
+        "What is the effect of Tom's recording?"
+      ],
+      "expected_rules": [
+        "Notice statute: subsequent BFP without notice wins even if prior deed unrecorded",
+        "Recording provides constructive notice",
+        "BFP must pay value in good faith without actual, inquiry, or record notice"
+      ],
+      "common_wrong_answers": [
+        "Applying race-notice statute when notice statute given",
+        "Assuming first deed always wins",
+        "Ignoring constructive notice from recording"
+      ],
+      "ideal_outline_points": [
+        "Race, notice, race-notice statutes",
+        "BFP requirements",
+        "Constructive and inquiry notice"
+      ]
+    },
+    {
+      "id": "civpro_01_smj_pj",
+      "area": "Civil Procedure",
+      "topic": "Subject Matter and Personal Jurisdiction",
+      "facts": "Tina, a citizen of State A, was injured in a car accident in State B caused by Uri, a citizen of State C who was driving through State B on vacation. Tina sued Uri in federal district court in State B for $90,000 in damages, alleging negligence. Uri moved to dismiss for lack of personal jurisdiction and improper venue.",
+      "expected_issues": [
+        "Does the federal court have subject matter jurisdiction?",
+        "Does State B have personal jurisdiction over Uri?",
+        "Is venue proper in State B?",
+        "Should the case be transferred?"
+      ],
+      "expected_rules": [
+        "Diversity jurisdiction requires complete diversity and amount in controversy > $75,000",
+        "Personal jurisdiction requires minimum contacts and reasonableness",
+        "Specific jurisdiction when claim arises from forum contacts",
+        "Venue proper where defendant resides or substantial events occurred"
+      ],
+      "common_wrong_answers": [
+        "Assuming citizenship by residence rather than domicile",
+        "Ignoring the tort-accident contact with forum",
+        "Applying federal-question jurisdiction"
+      ],
+      "ideal_outline_points": [
+        "28 U.S.C. § 1332",
+        "International Shoe minimum contacts",
+        "Specific vs. general jurisdiction",
+        "28 U.S.C. § 1391 venue"
+      ]
+    },
+    {
+      "id": "civpro_02_erie",
+      "area": "Civil Procedure",
+      "topic": "Erie Doctrine",
+      "facts": "In a diversity action in federal court in State D, the plaintiff alleged breach of an oral contract. State D has a Statute of Frauds requiring contracts for the sale of goods over $500 to be in writing. The federal court is considering whether to apply the federal pleading standard under FRCP 8 or the state Statute of Frauds as an affirmative defense.",
+      "expected_issues": [
+        "Does the federal court apply state Statute of Frauds or federal pleading rules?",
+        "Is the state rule substantive or procedural under Erie?",
+        "Does Hanna apply because a Federal Rule addresses the issue?"
+      ],
+      "expected_rules": [
+        "Federal courts apply state substantive law and federal procedural law in diversity",
+        "Hanna: valid Federal Rule controls over conflicting state rule",
+        "Erie twin aims: prevent forum shopping and inequitable administration"
+      ],
+      "common_wrong_answers": [
+        "Applying all federal law in diversity",
+        "Ignoring Hanna when FRCP conflicts with state law",
+        "Treating FRCP 8 as addressing Statute of Frauds"
+      ],
+      "ideal_outline_points": [
+        "Erie R. Co. v. Tompkins",
+        "Hanna v. Plumer",
+        "Substantive vs. procedural"
+      ]
+    },
+    {
+      "id": "civpro_03_summary_judgment",
+      "area": "Civil Procedure",
+      "topic": "Summary Judgment",
+      "facts": "Vera sued Walt for negligence after a slip-and-fall in Walt's grocery store. Walt moved for summary judgment, attaching a sworn affidavit from a store employee stating the floor was dry and a surveillance video showing Vera walking while looking at her phone. Vera opposed with her own affidavit saying she saw a puddle. No expert testimony was offered.",
+      "expected_issues": [
+        "Is summary judgment appropriate?",
+        "Are there genuine disputes of material fact?",
+        "What inferences can the court draw?"
+      ],
+      "expected_rules": [
+        "Summary judgment granted if no genuine dispute of material fact and movant entitled to judgment as law",
+        "Court views evidence in light most favorable to non-movant",
+        "Movant with burden of proof must show absence of evidence on essential element"
+      ],
+      "common_wrong_answers": [
+        "Granting summary judgment because plaintiff's evidence is weak",
+        "Ignoring credibility determinations",
+        "Applying 12(b)(6) standard"
+      ],
+      "ideal_outline_points": [
+        "FRCP 56",
+        "Genuine dispute of material fact",
+        "Burden-shifting under Celotex"
+      ]
+    },
+    {
+      "id": "conlaw_01_equal_protection",
+      "area": "Constitutional Law",
+      "topic": "Equal Protection",
+      "facts": "State X enacted a law requiring all residents over age 70 to pass an annual driving test to keep their licenses, while residents aged 16 to 69 must pass a test only every eight years. A group of older drivers challenged the law as discriminatory.",
+      "expected_issues": [
+        "What level of scrutiny applies to age-based classifications?",
+        "Does the law survive rational basis review?",
+        "Is there a fundamental right implicated?"
+      ],
+      "expected_rules": [
+        "Age classifications receive rational basis review (not suspect or quasi-suspect)",
+        "Rational basis: law rationally related to legitimate government interest",
+        "No fundamental right to drive, but states cannot deny arbitrarily"
+      ],
+      "common_wrong_answers": [
+        "Applying strict scrutiny to age",
+        "Applying intermediate scrutiny to age",
+        "Assuming driving is a fundamental right"
+      ],
+      "ideal_outline_points": [
+        "Tiers of scrutiny",
+        "Suspect vs. quasi-suspect classifications",
+        "Rational basis review"
+      ]
+    },
+    {
+      "id": "conlaw_02_first_amendment",
+      "area": "Constitutional Law",
+      "topic": "First Amendment Speech",
+      "facts": "A city ordinance banned all signs larger than one square foot in public parks, citing aesthetic and safety concerns. A political group wanted to display four-foot banners protesting a proposed tax increase at a rally in the park. The city denied the permit. The group sued.",
+      "expected_issues": [
+        "Is the park a public forum?",
+        "Is the ordinance content-based or content-neutral?",
+        "What level of scrutiny applies?",
+        "Are the city's interests sufficient?"
+      ],
+      "expected_rules": [
+        "Traditional public forum: strict scrutiny for content-based restrictions",
+        "Content-neutral TPM regulations: intermediate scrutiny, narrowly tailored, ample alternatives",
+        "Vague or overbroad regulations may be invalid"
+      ],
+      "common_wrong_answers": [
+        "Treating public park as non-public forum",
+        "Applying rational basis to content-based regulation",
+        "Ignoring ample-alternative-channels requirement"
+      ],
+      "ideal_outline_points": [
+        "Forum analysis",
+        "Content-based vs. content-neutral",
+        "Strict vs. intermediate scrutiny",
+        "Overbreadth and vagueness"
+      ]
+    },
+    {
+      "id": "conlaw_03_due_process",
+      "area": "Constitutional Law",
+      "topic": "Procedural Due Process",
+      "facts": "Yvonne, a tenured public high school teacher, received a letter from the school board stating she was being terminated immediately due to 'repeated inappropriate conduct.' The letter did not specify the alleged conduct or provide a hearing. Yvonne requested a hearing and was told she could submit a written statement within five days, after which the board would make a final decision.",
+      "expected_issues": [
+        "Does Yvonne have a property interest in continued employment?",
+        "What process is due before termination?",
+        "Is a post-deprivation hearing sufficient?"
+      ],
+      "expected_rules": [
+        "Tenured public employees have property interest requiring pre-termination hearing",
+        "Mathews balancing: private interest, risk of error, government interest",
+        "Pre-termination hearing need not be full trial-type hearing but must include notice and opportunity to respond"
+      ],
+      "common_wrong_answers": [
+        "Assuming at-will employment",
+        "Requiring full adversarial trial",
+        "Ignoring tenure creates property interest"
+      ],
+      "ideal_outline_points": [
+        "Property interest",
+        "Mathews v. Eldridge balancing",
+        "Pre-termination vs. post-deprivation"
+      ]
+    },
+    {
+      "id": "evidence_01_hearsay",
+      "area": "Evidence",
+      "topic": "Hearsay",
+      "facts": "In a prosecution for bank robbery, the government seeks to introduce a 911 call in which a bystander, who has since died, excitedly told the dispatcher, 'A man in a red mask just robbed the First State Bank and ran toward the train station.' The defendant objects on hearsay grounds.",
+      "expected_issues": [
+        "Is the 911 call hearsay?",
+        "Does an exception apply?",
+        "Is the statement testimonial under Crawford?"
+      ],
+      "expected_rules": [
+        "Hearsay is out-of-court statement offered for truth",
+        "Excited utterance exception requires startling event and statement under stress",
+        "Present sense impression requires statement while perceiving",
+        "Crawford bars testimonial hearsay unless declarant unavailable and prior cross-examination"
+      ],
+      "common_wrong_answers": [
+        "Calling all 911 calls testimonial",
+        "Ignoring excited utterance exception",
+        "Applying Miranda instead of Confrontation Clause"
+      ],
+      "ideal_outline_points": [
+        "FRE 801 hearsay definition",
+        "FRE 803 excited utterance",
+        "FRE 803 present sense impression",
+        "Crawford v. Washington"
+      ]
+    },
+    {
+      "id": "evidence_02_character",
+      "area": "Evidence",
+      "topic": "Character Evidence",
+      "facts": "In a civil negligence case arising from a bar fight, the plaintiff wants to introduce evidence that the defendant had been convicted of assault three years earlier. The defendant objects.",
+      "expected_issues": [
+        "Is the prior assault conviction admissible as character evidence?",
+        "Is it admissible to impeach the defendant as a witness?",
+        "Does FRE 404(b) provide a non-propensity purpose?"
+      ],
+      "expected_rules": [
+        "FRE 404: character evidence not admissible to prove conduct on occasion",
+        "FRE 609: prior convictions admissible to impeach if probative of truthfulness",
+        "FRE 404(b): other acts may be admissible for motive, intent, plan, identity"
+      ],
+      "common_wrong_answers": [
+        "Admitting conviction to prove defendant started fight",
+        "Applying criminal accused exception in civil case",
+        "Confusing 404 and 609"
+      ],
+      "ideal_outline_points": [
+        "FRE 404 character evidence",
+        "FRE 609 impeachment by conviction",
+        "FRE 404(b) other purposes"
+      ]
+    },
+    {
+      "id": "evidence_03_privilege",
+      "area": "Evidence",
+      "topic": "Privileges",
+      "facts": "In a criminal fraud investigation, the government subpoenaed emails between Zoe and her attorney discussing the tax consequences of a business transaction. The government also subpoenaed memoranda prepared by the attorney's paralezal summarizing interviews with witnesses before any litigation was contemplated.",
+      "expected_issues": [
+        "Are the attorney-client emails privileged?",
+        "Are the paralegal memoranda work product?",
+        "Does the crime-fraud exception apply?"
+      ],
+      "expected_rules": [
+        "Attorney-client privilege protects confidential communications for legal advice",
+        "Work product protects materials prepared in anticipation of litigation",
+        "Crime-fraud exception applies if communication in furtherance of future crime/fraud"
+      ],
+      "common_wrong_answers": [
+        "Extending privilege to non-confidential communications",
+        "Calling all attorney-created documents work product regardless of litigation anticipation",
+        "Applying crime-fraud exception to past crimes"
+      ],
+      "ideal_outline_points": [
+        "Attorney-client privilege elements",
+        "Work product doctrine",
+        "Crime-fraud exception"
+      ]
+    },
+    {
+      "id": "crim_01_fourth_amendment",
+      "area": "Criminal Procedure",
+      "topic": "Search and Seizure",
+      "facts": "Police received an anonymous tip that Andy was selling drugs from his apartment. Officers went to the building, knocked on Andy's door, and when he opened it, one officer smelled marijuana. The officers entered without consent or a warrant, searched the apartment, and found a small amount of drugs and a handgun. Andy moved to suppress the evidence.",
+      "expected_issues": [
+        "Was the entry a search or seizure?",
+        "Did the police have a valid warrant or exception?",
+        "Does the anonymous tip create probable cause?",
+        "Can the evidence be suppressed?"
+      ],
+      "expected_rules": [
+        "Warrantless searches presumptively unreasonable",
+        "Exigent circumstances include destruction of evidence, hot pursuit, emergency aid",
+        "Anonymous tip alone rarely establishes probable cause without corroboration",
+        "Search incident to arrest limited to person and grabbing area"
+      ],
+      "common_wrong_answers": [
+        "Assuming smell alone creates probable cause for home search",
+        "Applying automobile exception to home",
+        "Ignoring exclusionary rule"
+      ],
+      "ideal_outline_points": [
+        "Fourth Amendment warrant requirement",
+        "Exigent circumstances",
+        "Probable cause based on informants",
+        "Exclusionary rule"
+      ]
+    },
+    {
+      "id": "crim_02_miranda",
+      "area": "Criminal Procedure",
+      "topic": "Miranda",
+      "facts": "After arresting Ben for robbery, officers placed him in an interrogation room and asked, 'Where did you hide the money?' Ben replied, 'I don't know what you're talking about.' An officer then said, 'If you tell us, things will go easier for you.' Ben then admitted he had buried the money in a park. No Miranda warnings had been given.",
+      "expected_issues": [
+        "Was Ben in custody?",
+        "Was the officer's statement interrogation?",
+        "Were Miranda warnings required?",
+        "Is Ben's statement admissible?"
+      ],
+      "expected_rules": [
+        "Miranda warnings required for custodial interrogation",
+        "Interrogation includes express questioning or functional equivalent",
+        "Custody is objective reasonable-person test",
+        "Statements obtained in violation of Miranda suppressed in case-in-chief"
+      ],
+      "common_wrong_answers": [
+        "Assuming all police questioning requires Miranda",
+        "Treating pre-arrest questioning as always non-custodial",
+        "Allowing statement because Ben initiated"
+      ],
+      "ideal_outline_points": [
+        "Custodial interrogation test",
+        "Miranda warnings",
+        "Invocation of rights",
+        "Admissibility for impeachment"
+      ]
+    },
+    {
+      "id": "crim_03_sixth_counsel",
+      "area": "Criminal Procedure",
+      "topic": "Right to Counsel",
+      "facts": "Cara was indicted for embezzlement. At arraignment, the court appointed a public defender. Two days later, before the first scheduled meeting, an undercover officer posing as a cellmate engaged Cara in conversation about the case. Cara made incriminating statements. The public defender later moved to suppress.",
+      "expected_issues": [
+        "Had Cara's Sixth Amendment right to counsel attached?",
+        "Did the undercover officer violate Massiah?",
+        "Is the statement admissible?"
+      ],
+      "expected_rules": [
+        "Sixth Amendment right to counsel attaches after formal adversarial judicial proceedings begin",
+        "Massiah: police cannot deliberately elicit incriminating statements about charged offense outside counsel's presence",
+        "Undercover agent does not trigger Miranda but may trigger Sixth Amendment"
+      ],
+      "common_wrong_answers": [
+        "Applying Miranda instead of Sixth Amendment",
+        "Assuming right to counsel attaches at arrest",
+        "Missing deliberate elicitation requirement"
+      ],
+      "ideal_outline_points": [
+        "Attachment of Sixth Amendment right",
+        "Massiah deliberate elicitation",
+        "Offense-specific nature of right",
+        "Miranda vs. Sixth Amendment"
+      ]
+    },
+    {
+      "id": "crimlaw_01_homicide",
+      "area": "Criminal Law",
+      "topic": "Homicide",
+      "facts": "After a bar argument, Dan pushed Vic, who fell and hit his head on the curb. Vic died three days later. Dan had been drinking heavily and later told police he did not care whether Vic lived or died. Prosecutors charge Dan with murder.",
+      "expected_issues": [
+        "Whether Dan acted with malice aforethought",
+        "Whether the killing may be reduced to voluntary manslaughter",
+        "Whether intoxication negates intent",
+        "Whether Dan caused Vic's death"
+      ],
+      "expected_rules": [
+        "Murder requires malice (intent to kill, intent to cause serious bodily injury, depraved heart, or felony murder)",
+        "Voluntary manslaughter requires adequate provocation and heat of passion",
+        "Voluntary intoxication may negate specific intent but not general intent or recklessness",
+        "Causation requires actual and proximate cause"
+      ],
+      "common_wrong_answers": [
+        "Treating any death after a bar fight as murder",
+        "Ignoring the heat-of-passion reduction",
+        "Assuming intoxication is always a defense",
+        "Finding murder without any mens rea analysis"
+      ],
+      "ideal_outline_points": [
+        "Malice aforethought",
+        "Voluntary manslaughter",
+        "Intoxication defense",
+        "Causation"
+      ]
+    },
+    {
+      "id": "crimlaw_02_attempt",
+      "area": "Criminal Law",
+      "topic": "Inchoate Crimes",
+      "facts": "Paul decided to rob a bank. He bought a ski mask, drove to the bank parking lot, and watched customers enter for 20 minutes. He then walked toward the door but was arrested before entering. Police found a note in his pocket demanding money and threatening a gun.",
+      "expected_issues": [
+        "Whether Paul committed attempted robbery",
+        "Whether Paul conspired with anyone",
+        "Whether preparation alone is sufficient for attempt"
+      ],
+      "expected_rules": [
+        "Attempt requires specific intent plus a substantial step beyond mere preparation",
+        "Conspiracy requires an agreement and intent",
+        "Substantial step must be strongly corroborative of criminal purpose"
+      ],
+      "common_wrong_answers": [
+        "Treating purchase of a ski mask alone as attempt",
+        "Finding conspiracy without evidence of agreement",
+        "Ignoring the specific-intent requirement"
+      ],
+      "ideal_outline_points": [
+        "Attempt",
+        "Substantial step",
+        "Conspiracy"
+      ]
+    },
+    {
+      "id": "crimlaw_03_defenses",
+      "area": "Criminal Law",
+      "topic": "Defenses",
+      "facts": "Al walked in on his spouse in bed with another person, grabbed a lamp, and struck the other person, causing serious injury. Al immediately called 911 and waited for police.",
+      "expected_issues": [
+        "Whether Al can claim self-defense or defense of others",
+        "Whether the heat of passion reduces the offense",
+        "Whether Al's post-act conduct affects liability"
+      ],
+      "expected_rules": [
+        "Self-defense requires imminent unlawful force; deadly force only to prevent death/SBI/rape/kidnapping",
+        "Heat of passion requires adequate provocation, actual passion, and no cooling off",
+        "Post-act remorse does not negate earlier mens rea"
+      ],
+      "common_wrong_answers": [
+        "Allowing deadly force for adultery",
+        "Treating post-911 call as negating intent",
+        "Missing that provocation must be adequate under objective standard"
+      ],
+      "ideal_outline_points": [
+        "Self-defense",
+        "Heat of passion",
+        "Adequate provocation"
+      ]
+    },
+    {
+      "id": "admin_01_rulemaking",
+      "area": "Administrative Law",
+      "topic": "Rulemaking Procedures",
+      "facts": "The Environmental Protection Agency (EPA) published a final rule limiting factory emissions without first publishing a proposed rule or accepting public comments. An industry group challenged the rule, arguing the agency violated the APA.",
+      "expected_issues": [
+        "Whether the rule is legislative or interpretive",
+        "Whether notice-and-comment procedures were required",
+        "Whether the APA exemptions apply"
+      ],
+      "expected_rules": [
+        "Legislative rules require notice-and-comment under 5 U.S.C. § 553 unless exempt",
+        "Interpretive rules and policy statements are generally exempt",
+        "Courts review final rules under arbitrary-and-capricious standard"
+      ],
+      "common_wrong_answers": [
+        "Assuming every rule requires notice-and-comment",
+        "Treating the rule as valid without considering exemptions",
+        "Ignoring judicial review"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 553",
+        "Notice-and-comment",
+        "Interpretive rules exemption",
+        "Arbitrary and capricious review"
+      ]
+    },
+    {
+      "id": "admin_02_judicial_review",
+      "area": "Administrative Law",
+      "topic": "Judicial Review",
+      "facts": "A small software company sued the Federal Trade Commission after the FTC issued a consent order banning a data practice. The company had participated in the administrative proceeding but appealed to federal district court one week after the final order.",
+      "expected_issues": [
+        "Whether the suit is timely",
+        "Whether the APA exhaustion doctrine applies",
+        "What standard of review governs"
+      ],
+      "expected_rules": [
+        "Parties must exhaust administrative remedies before judicial review",
+        "Final agency action is reviewable under 5 U.S.C. § 704",
+        "Substantial-evidence standard applies to formal adjudication"
+      ],
+      "common_wrong_answers": [
+        "Reviewing before final agency action",
+        "Applying de novo review",
+        "Ignoring exhaustion"
+      ],
+      "ideal_outline_points": [
+        "Final agency action",
+        "Exhaustion",
+        "Substantial evidence",
+        "5 U.S.C. § 706"
+      ]
+    },
+    {
+      "id": "admin_03_deference",
+      "area": "Administrative Law",
+      "topic": "Chevron / Skidmore Deference",
+      "facts": "Congress authorized the Department of Labor to set 'reasonable' overtime exemptions. The Department interpreted 'reasonable' to exclude certain remote workers. A union challenged the interpretation as too narrow.",
+      "expected_issues": [
+        "Whether the statute is ambiguous",
+        "Whether the agency interpretation is reasonable",
+        "Whether Chevron or Skidmore deference applies"
+      ],
+      "expected_rules": [
+        "Chevron deference applies to agency interpretations of ambiguous statutes issued under delegated authority",
+        "Step 1: is the statute silent or ambiguous?",
+        "Step 2: is the agency's interpretation reasonable?",
+        "Skidmore deference gives persuasive weight to informal interpretations"
+      ],
+      "common_wrong_answers": [
+        "Applying Chevron to informal guidance without delegated authority",
+        "Ignoring the ambiguity requirement",
+        "Assuming any agency interpretation wins"
+      ],
+      "ideal_outline_points": [
+        "Chevron two-step",
+        "Statutory ambiguity",
+        "Reasonableness",
+        "Skidmore deference"
+      ]
+    },
+    {
+      "id": "business_01_piercing",
+      "area": "Business Associations",
+      "topic": "Piercing the Corporate Veil",
+      "facts": "Sole shareholder Sara formed CleanCo, Inc., never held board meetings, commingled personal and corporate funds, and undercapitalized the company. CleanCo breached a service contract and has no assets to pay the judgment creditor.",
+      "expected_issues": [
+        "Whether the creditor can pierce the corporate veil",
+        "Whether Sara observed corporate formalities",
+        "Whether undercapitalization supports piercing"
+      ],
+      "expected_rules": [
+        "Piercing is an equitable remedy for fraud, injustice, or failure to observe corporate formalities",
+        "Courts consider undercapitalization, commingling, failure to observe formalities, and fraud",
+        "Corporate limited liability is the default"
+      ],
+      "common_wrong_answers": [
+        "Piercing simply because corporation has no money",
+        "Ignoring the need for fraud or injustice in most jurisdictions",
+        "Treating undercapitalization alone as sufficient"
+      ],
+      "ideal_outline_points": [
+        "Piercing the corporate veil",
+        "Corporate formalities",
+        "Undercapitalization",
+        "Limited liability"
+      ]
+    },
+    {
+      "id": "business_02_duty",
+      "area": "Business Associations",
+      "topic": "Director & Officer Duties",
+      "facts": "Director Drew learned that his corporation was about to be acquired at a premium. Before the news became public, Drew bought shares for himself and tipped a friend. The corporation later sued Drew for breach of fiduciary duty.",
+      "expected_issues": [
+        "Whether Drew breached the duty of loyalty",
+        "Whether Drew usurped a corporate opportunity",
+        "Whether the business judgment rule applies"
+      ],
+      "expected_rules": [
+        "Directors owe duties of care and loyalty",
+        "Duty of loyalty prohibits self-dealing and usurping corporate opportunities",
+        "Business judgment rule protects uninformed, good-faith, disinterested decisions; it does not cover self-dealing",
+        "Insider trading is a breach of loyalty"
+      ],
+      "common_wrong_answers": [
+        "Applying business judgment rule to a self-dealing transaction",
+        "Ignoring the corporate-opportunity doctrine",
+        "Treating the director's personal stock purchase as harmless"
+      ],
+      "ideal_outline_points": [
+        "Duty of loyalty",
+        "Corporate opportunity",
+        "Business judgment rule",
+        "Self-dealing"
+      ]
+    },
+    {
+      "id": "business_03_partnership",
+      "area": "Business Associations",
+      "topic": "General Partnership",
+      "facts": "Alice and Bob orally agreed to open a food truck, split profits equally, and share management. Alice signed a $10,000 equipment lease on behalf of the venture. Bob later disclaimed liability, saying there was no written partnership agreement.",
+      "expected_issues": [
+        "Whether Alice and Bob formed a general partnership",
+        "Whether Bob is liable on the lease",
+        "Whether the partnership can be formed without writing"
+      ],
+      "expected_rules": [
+        "Partnership is an association of persons to carry on as co-owners a business for profit; no writing required",
+        "Partners are jointly and severally liable for partnership obligations",
+        "Each partner is an agent of the partnership for ordinary business"
+      ],
+      "common_wrong_answers": [
+        "Requiring a written partnership agreement",
+        "Excluding Bob from liability because he did not sign",
+        "Treating profit sharing as irrelevant to partnership formation"
+      ],
+      "ideal_outline_points": [
+        "Partnership formation",
+        "Partner liability",
+        "Agency authority"
+      ]
+    },
+    {
+      "id": "family_01_divorce",
+      "area": "Family Law",
+      "topic": "Property Distribution",
+      "facts": "Husband and Wife married for 12 years. During the marriage, Wife inherited $100,000 and used it to buy a vacation home titled in both names. Husband seeks a 50% share of the home and alimony because he stayed home with the children for five years.",
+      "expected_issues": [
+        "Whether the inherited funds remained separate property",
+        "Whether transmutation occurred by titling in joint names",
+        "Whether Wife owes alimony",
+        "How to classify the home"
+      ],
+      "expected_rules": [
+        "Inherited property is generally separate property unless commingled, gifted, or transmuted",
+        "Titling property in joint names may create a presumption of marital/community property",
+        "Alimony depends on need, ability to pay, duration, and contributions",
+        "Equitable distribution considers fairness; community-property states divide community property equally"
+      ],
+      "common_wrong_answers": [
+        "Treating inherited property as automatically marital because acquired during marriage",
+        "Assuming joint title is irrelevant",
+        "Awarding permanent alimony in every long marriage"
+      ],
+      "ideal_outline_points": [
+        "Separate vs marital property",
+        "Transmutation",
+        "Alimony factors",
+        "Equitable distribution"
+      ]
+    },
+    {
+      "id": "family_02_custody",
+      "area": "Family Law",
+      "topic": "Child Custody",
+      "facts": "After separation, Mother and Father both seek primary custody. Mother has been the primary caregiver; Father has a stable income and a new home near the children's school. Father alleges Mother has a new partner with a domestic-violence record.",
+      "expected_issues": [
+        "What custody standard applies",
+        "How domestic-violence history affects custody",
+        "Whether the children's preference matters",
+        "Whether relocation affects the analysis"
+      ],
+      "expected_rules": [
+        "Custody is determined by the best interests of the child",
+        "Courts consider safety, stability, parental fitness, and continuity",
+        "Domestic violence is a significant factor; a court may restrict custody or require supervised visitation",
+        "Older children's preferences may be considered but are not controlling"
+      ],
+      "common_wrong_answers": [
+        "Presuming mother always wins custody",
+        "Ignoring the new partner's history",
+        "Treating the child's preference as dispositive",
+        "Applying a rigid gender preference"
+      ],
+      "ideal_outline_points": [
+        "Best interests of the child",
+        "Domestic violence",
+        "Stability and continuity",
+        "Child's preference"
+      ]
+    },
+    {
+      "id": "family_03_support",
+      "area": "Family Law",
+      "topic": "Child Support",
+      "facts": "Father is a software engineer who voluntarily left a $200,000 job to take a $40,000 teaching position. His child-support obligation is calculated based on actual income. The custodial parent argues support should be based on his prior earning capacity.",
+      "expected_issues": [
+        "Whether the court can impute income",
+        "Whether voluntary underemployment justifies imputation",
+        "What standard governs modification"
+      ],
+      "expected_rules": [
+        "Courts may impute income to a parent who is voluntarily underemployed or unemployed",
+        "Child support is calculated under state guidelines based on income and needs",
+        "Modification requires a substantial and continuing change in circumstances"
+      ],
+      "common_wrong_answers": [
+        "Refusing to impute income because Father actually earns $40,000",
+        "Treating any income reduction as grounds to lower support",
+        "Ignoring state guidelines"
+      ],
+      "ideal_outline_points": [
+        "Child support guidelines",
+        "Imputed income",
+        "Voluntary underemployment",
+        "Modification standard"
+      ]
+    },
+    {
+      "id": "profresp_01_confidentiality",
+      "area": "Professional Responsibility",
+      "topic": "Confidentiality",
+      "facts": "Client told Lawyer that Client planned to embezzle from a charity the next day. Lawyer also learned Client had previously embezzled a small sum from the same charity. Lawyer wants to know whether she may disclose either fact.",
+      "expected_issues": [
+        "Whether future crime is an exception to confidentiality",
+        "Whether past crime must be kept confidential",
+        "Whether the lawyer has a permissive or mandatory disclosure duty"
+      ],
+      "expected_rules": [
+        "Model Rule 1.6 permits disclosure to prevent reasonably certain death or bodily harm or to prevent client from committing a crime or fraud likely to injure financial interests and using the lawyer's services",
+        "Past crimes are generally protected unless disclosure is required by other law or necessary for lawyer's defense",
+        "Disclosure is permissive, not mandatory, under Model Rule 1.6"
+      ],
+      "common_wrong_answers": [
+        "Disclosing the past embezzlement to prevent future crime",
+        "Mandating disclosure for any future wrongdoing",
+        "Confusing confidentiality with attorney-client privilege"
+      ],
+      "ideal_outline_points": [
+        "Model Rule 1.6",
+        "Future-crime/fraud exception",
+        "Permissive vs mandatory disclosure",
+        "Attorney-client privilege"
+      ]
+    },
+    {
+      "id": "profresp_02_conflict",
+      "area": "Professional Responsibility",
+      "topic": "Conflicts of Interest",
+      "facts": "Lawyer previously represented Company X in a contract dispute with Supplier Y. Now Supplier Y asks Lawyer to sue Company X for unpaid invoices on a different contract. Company X objects.",
+      "expected_issues": [
+        "Whether a conflict exists with the former client",
+        "Whether the new matter is substantially related",
+        "Whether informed consent can cure the conflict"
+      ],
+      "expected_rules": [
+        "Model Rule 1.9 prohibits representing a new client in the same or a substantially related matter where interests are materially adverse to a former client unless the former client gives informed consent",
+        "Substantial relationship is measured by similarity of facts and legal issues",
+        "Conflicts are imputed within a firm"
+      ],
+      "common_wrong_answers": [
+        "Assuming informed consent is always sufficient",
+        "Ignoring the substantially-related-matter test",
+        "Treating different contracts as automatically unrelated"
+      ],
+      "ideal_outline_points": [
+        "Model Rule 1.9",
+        "Former-client conflicts",
+        "Substantially related matter",
+        "Informed consent"
+      ]
+    },
+    {
+      "id": "profresp_03_tribunal",
+      "area": "Professional Responsibility",
+      "topic": "Candor Toward the Tribunal",
+      "facts": "Criminal defense Lawyer knows Client will testify falsely at trial that he was out of state at the time of the crime. Lawyer has not put on any evidence yet.",
+      "expected_issues": [
+        "Whether the lawyer must disclose the perjury",
+        "Whether the lawyer can put the client on the stand",
+        "What remedies are available"
+      ],
+      "expected_rules": [
+        "Model Rule 3.3 requires candor toward the tribunal; lawyer may not knowingly offer false evidence",
+        "If client insists on testifying falsely, lawyer may seek to withdraw if permitted by tribunal",
+        "In some jurisdictions lawyer must disclose perjury if necessary to correct false impression"
+      ],
+      "common_wrong_answers": [
+        "Allowing the false testimony because of zealous advocacy",
+        "Disclosing confidential information unnecessarily",
+        "Ignoring the duty to correct false evidence"
+      ],
+      "ideal_outline_points": [
+        "Model Rule 3.3",
+        "False evidence",
+        "Candor",
+        "Withdrawal"
+      ]
+    },
+    {
+      "id": "contracts_04_battle_of_forms",
+      "area": "Contracts",
+      "topic": "Battle of the Forms (UCC § 2-207)",
+      "facts": "Beta Corp sent a purchase order for 100 widgets at $10 each with a standard arbitration clause. Seller Alpha replied with its own acknowledgment form that added a 30-day payment term and omitted arbitration. The forms did not expressly agree. Beta accepted delivery and paid, then refused arbitration when a defect dispute arose.",
+      "expected_issues": [
+        "UCC § 2-207",
+        "battle of the forms",
+        "additional terms",
+        "knockout rule",
+        "expressly limited"
+      ],
+      "expected_rules": [
+        "UCC § 2-207 additional terms become part of the contract between merchants unless material or objectionable",
+        "knockout rule drops conflicting terms"
+      ],
+      "common_wrong_answers": [
+        "Mirror image rule applies to UCC sale of goods",
+        "Seller's form entirely controls because it was the last sent"
+      ],
+      "ideal_outline_points": [
+        "UCC § 2-207",
+        "knockout rule",
+        "merchant confirmatory memo",
+        "material alteration",
+        "objection"
+      ]
+    },
+    {
+      "id": "contracts_05_remedies",
+      "area": "Contracts",
+      "topic": "Remedies & Damages",
+      "facts": "Gamma promised to sell a rare vintage tractor to Delta for $50,000. Gamma later sold it to a third party for $65,000 when market value was $60,000. Delta wants specific performance and lost profits from her planned resale to a museum.",
+      "expected_issues": [
+        "specific performance",
+        "expectation damages",
+        "cover",
+        "unique goods",
+        "lost profits"
+      ],
+      "expected_rules": [
+        "Specific performance for unique goods",
+        "Expectation damages put non-breaching party in position performance would have",
+        "Consequential damages must be foreseeable"
+      ],
+      "common_wrong_answers": [
+        "Specific performance is always available for any breach",
+        "Punitive damages are standard for contract breach"
+      ],
+      "ideal_outline_points": [
+        "specific performance",
+        "unique goods",
+        "expectation damages",
+        "consequential damages",
+        "cover"
+      ]
+    },
+    {
+      "id": "torts_04_intentional_torts",
+      "area": "Torts",
+      "topic": "Intentional Torts",
+      "facts": "At a crowded protest, Pat loudly accused Quinn of embezzling and pointed a finger at Quinn's chest, nearly touching. Security then locked Quinn in a holding room for two hours, claiming shoplifting suspicion, though no evidence existed.",
+      "expected_issues": [
+        "battery",
+        "assault",
+        "false imprisonment",
+        "defamation",
+        "consent",
+        "privilege"
+      ],
+      "expected_rules": [
+        "Battery requires harmful or offensive contact",
+        "Assault requires reasonable apprehension of imminent contact",
+        "False imprisonment requires intentional confinement without consent or privilege"
+      ],
+      "common_wrong_answers": [
+        "Pointing without touching is battery",
+        "Any detention by security is privileged regardless of reasonableness"
+      ],
+      "ideal_outline_points": [
+        "battery elements",
+        "assault elements",
+        "false imprisonment elements",
+        "shopkeeper's privilege"
+      ]
+    },
+    {
+      "id": "torts_05_products_liability",
+      "area": "Torts",
+      "topic": "Products Liability",
+      "facts": "Omega Motors sold a car with a defective brake line. The brakes failed on a rainy day, causing a crash. Omega knew of three prior failures but had not recalled the model. The driver was also speeding 15 mph over the limit.",
+      "expected_issues": [
+        "strict products liability",
+        "design defect",
+        "failure to warn",
+        "comparative fault",
+        "crashworthiness"
+      ],
+      "expected_rules": [
+        "Product defective when it leaves control",
+        "Consumer expectation and risk-utility tests",
+        "Comparative fault reduces but does not bar recovery"
+      ],
+      "common_wrong_answers": [
+        "Any driver fault defeats the products claim entirely",
+        "Failure to warn only applies if consumer reads the manual"
+      ],
+      "ideal_outline_points": [
+        "manufacturing defect",
+        "design defect",
+        "failure to warn",
+        "consumer expectation test",
+        "risk-utility test"
+      ]
+    },
+    {
+      "id": "property_04_concurrent_estates",
+      "area": "Property",
+      "topic": "Concurrent Ownership",
+      "facts": "Three siblings owned a beach house as joint tenants. One sibling conveyed his interest to a creditor without telling the others. The creditor then demanded possession and a share of rental income.",
+      "expected_issues": [
+        "joint tenancy",
+        "unity of title",
+        "severance",
+        "right of survivorship",
+        "tenancy in common"
+      ],
+      "expected_rules": [
+        "Joint tenancy requires four unities and right of survivorship",
+        "Conveyance severs joint tenancy as to the grantor's share",
+        "Surviving joint tenants take decedent's share by right of survivorship if no severance"
+      ],
+      "common_wrong_answers": [
+        "Creditor becomes a joint tenant with right of survivorship",
+        "Severance requires all owners' consent"
+      ],
+      "ideal_outline_points": [
+        "joint tenancy",
+        "four unities",
+        "severance",
+        "right of survivorship",
+        "tenancy in common"
+      ]
+    },
+    {
+      "id": "property_05_landlord_tenant",
+      "area": "Property",
+      "topic": "Landlord-Tenant",
+      "facts": "Tenant Rhea leased an apartment for one year. After three months, the heating system failed repeatedly in winter, and the landlord ignored repair requests. Rhea withheld rent and the landlord began eviction proceedings.",
+      "expected_issues": [
+        "implied warranty of habitability",
+        "constructive eviction",
+        "repair and deduct",
+        "retaliatory eviction",
+        "lease termination"
+      ],
+      "expected_rules": [
+        "Landlord must maintain habitable premises",
+        "Tenant may withhold rent or repair and deduct for serious breaches",
+        "Constructive eviction requires uninhabitable conditions and notice"
+      ],
+      "common_wrong_answers": [
+        "Tenant can never withhold rent",
+        "Any repair problem allows immediate lease termination"
+      ],
+      "ideal_outline_points": [
+        "implied warranty of habitability",
+        "constructive eviction",
+        "repair and deduct",
+        "retaliatory eviction"
+      ]
+    },
+    {
+      "id": "civpro_04_pleadings",
+      "area": "Civil Procedure",
+      "topic": "Pleadings & Motions",
+      "facts": "Plaintiff sued Defendant for fraud, alleging only that Defendant 'acted deceitfully and caused damages.' Defendant moved to dismiss under Rule 12(b)(6) and, in the alternative, for a more definite statement under Rule 12(e).",
+      "expected_issues": [
+        "Rule 12(b)(6)",
+        "plausibility pleading",
+        "Twombly/Iqbal",
+        "Rule 12(e) more definite statement",
+        "notice pleading"
+      ],
+      "expected_rules": [
+        "Complaint must state a plausible claim",
+        "Conclusory allegations of fraud must allege time, place, and contents"
+      ],
+      "common_wrong_answers": [
+        "Notice pleading allows any conclusory claim",
+        "Rule 12(e) is only for complaints that are too long"
+      ],
+      "ideal_outline_points": [
+        "Twombly/Iqbal plausibility",
+        "fraud pleading with particularity",
+        "Rule 12(b)(6)",
+        "Rule 12(e)"
+      ]
+    },
+    {
+      "id": "civpro_05_joinder",
+      "area": "Civil Procedure",
+      "topic": "Joinder & Class Actions",
+      "facts": "A hundred residents claim a chemical plant contaminated their wells. They want to sue together. Some residents have only property damage; others also have medical claims. The plant argues none can sue on behalf of others.",
+      "expected_issues": [
+        "class action",
+        "numerosity",
+        "commonality",
+        "typicality",
+        "adequacy",
+        "joinder"
+      ],
+      "expected_rules": [
+        "Rule 23 requires numerosity, commonality, typicality, adequacy",
+        "Damages class actions require predominance and superiority"
+      ],
+      "common_wrong_answers": [
+        "Any group of plaintiffs can form a class action",
+        "Different damages defeat class certification automatically"
+      ],
+      "ideal_outline_points": [
+        "Rule 23(a)",
+        "numerosity",
+        "commonality",
+        "typicality",
+        "adequacy",
+        "Rule 23(b)(3) predominance"
+      ]
+    },
+    {
+      "id": "conlaw_04_commerce_clause",
+      "area": "Constitutional Law",
+      "topic": "Commerce Clause",
+      "facts": "Congress passed a federal statute criminalizing the possession of any firearm within 1,000 feet of a previously declared national emergency shelter. The statute was justified as protecting interstate emergency relief operations.",
+      "expected_issues": [
+        "Commerce Clause",
+        "channels",
+        "instrumentalities",
+        "substantial effects",
+        "noneconomic intrastate activity"
+      ],
+      "expected_rules": [
+        "Congress may regulate channels and instrumentalities of interstate commerce",
+        "Non-economic intrastate activity requires a substantial effect"
+      ],
+      "common_wrong_answers": [
+        "Any activity that affects commerce is within Congress's power",
+        "The emergency justification alone satisfies Commerce Clause"
+      ],
+      "ideal_outline_points": [
+        "channels of commerce",
+        "instrumentalities",
+        "substantial effects",
+        "Lopez/Raich",
+        "anti-commandeering"
+      ]
+    },
+    {
+      "id": "conlaw_05_takings",
+      "area": "Constitutional Law",
+      "topic": "Takings",
+      "facts": "A city rezoned a waterfront lot from residential to open-space preserve, rendering any development impossible. The owner had paid $400,000 and now claims the land is worth $20,000 as a public park easement.",
+      "expected_issues": [
+        "regulatory taking",
+        "Lucas total wipeout",
+        "Penn Central balancing",
+        "public use",
+        "just compensation"
+      ],
+      "expected_rules": [
+        "A regulation that denies all economically beneficial use is a taking",
+        "Penn Central balances economic impact, investment-backed expectations, and character"
+      ],
+      "common_wrong_answers": [
+        "Any reduction in value is a taking",
+        "The city can rezone without compensation if it calls it environmental"
+      ],
+      "ideal_outline_points": [
+        "regulatory taking",
+        "Lucas",
+        "Penn Central",
+        "public use",
+        "just compensation"
+      ]
+    },
+    {
+      "id": "evidence_04_impeachment",
+      "area": "Evidence",
+      "topic": "Impeachment",
+      "facts": "At trial, Witness Alice testifies she saw the defendant at the scene. The defense wants to introduce Alice's prior sworn statement from a deposition that contradicts her trial testimony. The prosecution objects, arguing it is hearsay.",
+      "expected_issues": [
+        "impeachment",
+        "prior inconsistent statement",
+        "FRE 613",
+        "FRE 801(d)(1)(A)",
+        "hearsay exemption"
+      ],
+      "expected_rules": [
+        "Prior inconsistent statement under oath is non-hearsay if offered against declarant",
+        "Extrinsic evidence of prior inconsistent statement generally allowed after foundation"
+      ],
+      "common_wrong_answers": [
+        "Prior statement is always hearsay",
+        "Impeachment requires the witness to be lying"
+      ],
+      "ideal_outline_points": [
+        "FRE 613",
+        "prior inconsistent statement",
+        "FRE 801(d)(1)(A)",
+        "impeachment by contradiction"
+      ]
+    },
+    {
+      "id": "evidence_05_expert",
+      "area": "Evidence",
+      "topic": "Expert & Scientific Evidence",
+      "facts": "Prosecutor calls a fingerprint analyst who trained himself online and used a novel matching algorithm with no peer review. Defense moves to exclude the testimony under Daubert.",
+      "expected_issues": [
+        "Daubert",
+        "expert reliability",
+        "FRE 702",
+        "peer review",
+        "general acceptance"
+      ],
+      "expected_rules": [
+        "Expert testimony must be based on sufficient facts and reliable methodology",
+        "Daubert factors include testing, peer review, error rates, standards, and general acceptance"
+      ],
+      "common_wrong_answers": [
+        "Any self-proclaimed expert can testify",
+        "Daubert only applies to scientific testimony"
+      ],
+      "ideal_outline_points": [
+        "FRE 702",
+        "Daubert factors",
+        "Kumho Tire",
+        "reliable methodology",
+        "fit to facts"
+      ]
+    },
+    {
+      "id": "crim_04_exclusionary_rule",
+      "area": "Criminal Procedure",
+      "topic": "Exclusionary Rule",
+      "facts": "Police executed a search warrant at Don's home. The warrant affidavit contained a deliberate false statement by the officer. Don moved to suppress all seized evidence.",
+      "expected_issues": [
+        "exclusionary rule",
+        "Franks hearing",
+        "good-faith exception",
+        "material false statement",
+        "probable cause"
+      ],
+      "expected_rules": [
+        "Evidence obtained in violation of the Fourth Amendment is generally inadmissible",
+        "Good-faith exception protects officers who reasonably rely on a defective warrant",
+        "Deliberate falsity may void the warrant"
+      ],
+      "common_wrong_answers": [
+        "Any defect in a warrant suppresses all evidence",
+        "Good-faith exception applies even when police lie"
+      ],
+      "ideal_outline_points": [
+        "exclusionary rule",
+        "good-faith exception",
+        "Franks",
+        "material misrepresentation",
+        "Leon"
+      ]
+    },
+    {
+      "id": "crim_05_identification",
+      "area": "Criminal Procedure",
+      "topic": "Identification Procedures",
+      "facts": "After a robbery, police showed the victim a single photo of the suspect and said, 'We think this is the guy.' The victim identified him. At trial, the defense argues the identification was unreliable.",
+      "expected_issues": [
+        "due process identification",
+        "unnecessarily suggestive",
+        "reliability test",
+        "Manson factors",
+        "show-up"
+      ],
+      "expected_rules": [
+        "Identification violates due process if unnecessarily suggestive and conducive to irreparable mistaken identification",
+        "Reliability factors: opportunity to view, attention, accuracy, certainty, time"
+      ],
+      "common_wrong_answers": [
+        "Show-ups are always inadmissible",
+        "Any identification by a victim is reliable"
+      ],
+      "ideal_outline_points": [
+        "Manson v. Brathwaite",
+        "suggestive identification",
+        "reliability factors",
+        "show-up"
+      ]
+    },
+    {
+      "id": "crimlaw_04_property_crimes",
+      "area": "Criminal Law",
+      "topic": "Property Crimes",
+      "facts": "Eve entered a museum after hours by using a stolen employee badge. She removed a small sculpture, worth $2,000, from a display case and left. She was caught before leaving the building.",
+      "expected_issues": [
+        "burglary",
+        "larceny",
+        "robbery",
+        "trespass",
+        "intent to permanently deprive"
+      ],
+      "expected_rules": [
+        "Burglary requires unlawful entry and intent to commit a felony or theft",
+        "Larceny requires trespassory taking and carrying away with intent to permanently deprive"
+      ],
+      "common_wrong_answers": [
+        "Burglary requires breaking at night",
+        "Attempted larceny is impossible because she was caught inside"
+      ],
+      "ideal_outline_points": [
+        "burglary elements",
+        "larceny elements",
+        "intent to permanently deprive",
+        "trespass"
+      ]
+    },
+    {
+      "id": "crimlaw_05_conspiracy",
+      "area": "Criminal Law",
+      "topic": "Conspiracy & Accomplice Liability",
+      "facts": "Frank and Gina agreed to rob a bank. Frank bought masks and Gina scouted the layout. On the planned day, Gina backed out and called the police. Frank robbed the bank alone.",
+      "expected_issues": [
+        "conspiracy",
+        "withdrawal",
+        "accomplice liability",
+        "Pinkerton rule",
+        "attempt"
+      ],
+      "expected_rules": [
+        "Conspiracy requires agreement and intent to agree and commit the target crime",
+        "Withdrawal generally not a defense to conspiracy but may limit liability for subsequent crimes",
+        "Accomplice liability requires intent to assist and intent crime be committed"
+      ],
+      "common_wrong_answers": [
+        "Gina is not liable because she withdrew before the robbery",
+        "Conspiracy requires successful completion of the crime"
+      ],
+      "ideal_outline_points": [
+        "conspiracy elements",
+        "bilateral agreement",
+        "Pinkerton liability",
+        "withdrawal",
+        "accomplice liability"
+      ]
+    },
+    {
+      "id": "admin_04_adjudication",
+      "area": "Administrative Law",
+      "topic": "Adjudication & Due Process",
+      "facts": "A state licensing board revoked Dr. Hill's medical license without a hearing after an anonymous complaint. Dr. Hill demanded notice and a chance to respond before the revocation took effect.",
+      "expected_issues": [
+        "adjudication",
+        "due process",
+        "notice",
+        "hearing",
+        "Mathews balancing",
+        "property interest"
+      ],
+      "expected_rules": [
+        "Due process requires notice and meaningful opportunity to be heard before deprivation of property",
+        "Mathews balances private interest, risk of error, and government interest"
+      ],
+      "common_wrong_answers": [
+        "Any administrative action requires a full evidentiary hearing",
+        "Doctors have no property interest in a license"
+      ],
+      "ideal_outline_points": [
+        "adjudication",
+        "APA § 554",
+        "due process hearing",
+        "Mathews balancing",
+        "property interest"
+      ]
+    },
+    {
+      "id": "admin_05_delegation",
+      "area": "Administrative Law",
+      "topic": "Delegation & Legislative Power",
+      "facts": "Congress passed a statute directing the Environmental Agency to 'regulate greenhouse gases in the public interest' without further standards. The Agency immediately banned all coal-fired power plants.",
+      "expected_issues": [
+        "non-delegation doctrine",
+        "intelligible principle",
+        "major questions doctrine",
+        "delegation"
+      ],
+      "expected_rules": [
+        "Congress may delegate power if it supplies an intelligible principle",
+        "Major questions doctrine requires clear authorization for agency decisions of vast economic significance"
+      ],
+      "common_wrong_answers": [
+        "Any broad delegation is unconstitutional",
+        "Major questions doctrine applies to all environmental rules"
+      ],
+      "ideal_outline_points": [
+        "intelligible principle",
+        "non-delegation doctrine",
+        "major questions doctrine",
+        "Gundy",
+        "West Virginia v. EPA"
+      ]
+    },
+    {
+      "id": "business_04_derivative_suit",
+      "area": "Business Associations",
+      "topic": "Shareholder Litigation",
+      "facts": "Minority shareholder Ken suspects the board sold company assets to a related party at below-market prices. Ken sued directly for his own lost dividends. The board moved to dismiss for failure to make demand.",
+      "expected_issues": [
+        "direct vs derivative action",
+        "demand requirement",
+        "demand futility",
+        "self-dealing",
+        "business judgment rule"
+      ],
+      "expected_rules": [
+        "Derivative suit vindicates injury to the corporation; direct suit vindicates injury to shareholder",
+        "Demand required unless futile because interested directors control the board"
+      ],
+      "common_wrong_answers": [
+        "Lost dividends are a direct injury automatically",
+        "Demand is always required regardless of board conflict"
+      ],
+      "ideal_outline_points": [
+        "direct action",
+        "derivative action",
+        "demand futility",
+        "Aronson test",
+        "business judgment rule"
+      ]
+    },
+    {
+      "id": "business_05_llc",
+      "area": "Business Associations",
+      "topic": "Limited Liability Companies",
+      "facts": "Liam and Mia formed an LLC with an operating agreement silent on management. Liam signed a large supply contract without Mia's knowledge. The supplier now seeks payment from both members personally.",
+      "expected_issues": [
+        "LLC management",
+        "member-managed vs manager-managed",
+        "actual authority",
+        "apparent authority",
+        "limited liability"
+      ],
+      "expected_rules": [
+        "Default member-management in most states unless operating agreement specifies otherwise",
+        "Members generally not personally liable for LLC debts"
+      ],
+      "common_wrong_answers": [
+        "All members have unlimited personal liability in an LLC",
+        "Operating agreement silence means manager-managed"
+      ],
+      "ideal_outline_points": [
+        "LLC formation",
+        "member-managed default",
+        "manager-managed",
+        "authority of members",
+        "limited liability"
+      ]
+    },
+    {
+      "id": "family_04_adoption_icwa",
+      "area": "Family Law",
+      "topic": "Adoption & ICWA",
+      "facts": "A foster agency placed a two-year-old child for adoption with a non-Indian couple. The agency failed to notify the child's federally recognized tribe. The tribe learned of the proceeding after the adoption was finalized.",
+      "expected_issues": [
+        "ICWA",
+        "tribal notice",
+        "tribal jurisdiction",
+        "active efforts",
+        "placement preferences"
+      ],
+      "expected_rules": [
+        "ICWA requires notice to tribe and parents in involuntary proceedings",
+        "Tribal courts have exclusive jurisdiction over Indian child custody proceedings involving Indian children domiciled on reservation"
+      ],
+      "common_wrong_answers": [
+        "ICWA only applies if the child lives on a reservation",
+        "A finalized adoption cannot be challenged for notice defects"
+      ],
+      "ideal_outline_points": [
+        "ICWA notice",
+        "active efforts",
+        "placement preferences",
+        "tribal jurisdiction",
+        "termination of parental rights"
+      ]
+    },
+    {
+      "id": "family_05_marriage",
+      "area": "Family Law",
+      "topic": "Marriage & Premarital Agreements",
+      "facts": "Nora and Oscar married after Oscar presented a premarital agreement the day before the wedding. Oscar had substantial assets but did not disclose them. The agreement waived alimony and any property claims.",
+      "expected_issues": [
+        "premarital agreement",
+        "voluntary execution",
+        "unconscionability",
+        "disclosure",
+        "spousal support waiver"
+      ],
+      "expected_rules": [
+        "Premarital agreements enforceable if voluntary, not unconscionable, and supported by fair disclosure",
+        "Waiver of spousal support may be unenforceable if it causes severe hardship"
+      ],
+      "common_wrong_answers": [
+        "Premarital agreements are always unenforceable",
+        "Same-day signing is automatically voluntary"
+      ],
+      "ideal_outline_points": [
+        "premarital agreement requirements",
+        "voluntary",
+        "unconscionable",
+        "fair disclosure",
+        "UPAA"
+      ]
+    },
+    {
+      "id": "profresp_04_fees",
+      "area": "Professional Responsibility",
+      "topic": "Fees & Client Funds",
+      "facts": "Attorney Pam took a $50,000 retainer from a client and deposited it into her general operating account. She billed hourly against it but never provided an itemized statement. The client later disputed the charges.",
+      "expected_issues": [
+        "trust account",
+        "commingling",
+        "unreasonable fee",
+        "client property",
+        "itemized billing"
+      ],
+      "expected_rules": [
+        "Client funds must be held in a separate trust account",
+        "Commingling is prohibited",
+        "Fees must be reasonable"
+      ],
+      "common_wrong_answers": [
+        "Retainers can go into the attorney's operating account",
+        "A fee is reasonable if the client agreed to it"
+      ],
+      "ideal_outline_points": [
+        "Rule 1.15 trust account",
+        "commingling",
+        "reasonable fee Rule 1.5",
+        "client property"
+      ]
+    },
+    {
+      "id": "profresp_05_advertising",
+      "area": "Professional Responsibility",
+      "topic": "Advertising & Solicitation",
+      "facts": "Attorney Quinn ran online ads claiming 'We win 99% of cases' and 'No fee unless you collect millions.' The ads targeted recent accident victims through social media direct messages.",
+      "expected_issues": [
+        "advertising",
+        "solicitation",
+        "misleading",
+        "in-person solicitation",
+        "Model Rule 7.1"
+      ],
+      "expected_rules": [
+        "Advertising must be truthful and not misleading",
+        "In-person solicitation for profit is generally prohibited",
+        "Substantive claims require basis in fact"
+      ],
+      "common_wrong_answers": [
+        "Any advertising claim is protected speech",
+        "Direct messages are not solicitation"
+      ],
+      "ideal_outline_points": [
+        "Rule 7.1 truthful advertising",
+        "Rule 7.3 solicitation",
+        "misleading claims",
+        "in-person solicitation"
+      ]
+    },
+    {
+      "id": "contracts_06_parol_evidence",
+      "area": "Contracts",
+      "topic": "Parol Evidence Rule",
+      "facts": "Acme Corp and Beta LLC signed a written contract for the sale of 500 circuit boards at $30 each. During negotiations, Acme's sales manager orally promised Beta that any defective units would be replaced free of charge for two years. After delivery, twenty boards failed. Beta sued for breach of the oral warranty. Acme moved to exclude the oral promise under the parol evidence rule.",
+      "expected_issues": [
+        "parol evidence rule",
+        "complete vs partial integration",
+        "collateral agreement exception",
+        "UCC § 2-202",
+        "course of dealing"
+      ],
+      "expected_rules": [
+        "Parol evidence may not contradict a fully integrated written agreement",
+        "Evidence of a consistent collateral agreement may be admissible if it would naturally be made separately",
+        "UCC allows course of performance, course of dealing, and usage of trade to explain or supplement terms"
+      ],
+      "common_wrong_answers": [
+        "All oral promises are barred by the parol evidence rule",
+        "The written contract is never fully integrated",
+        "Contract formation always requires a written document"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 213",
+        "UCC § 2-202",
+        "collateral agreement exception",
+        "course of dealing",
+        "usage of trade"
+      ]
+    },
+    {
+      "id": "contracts_07_third_party_rights",
+      "area": "Contracts",
+      "topic": "Third-Party Rights & Assignment",
+      "facts": "Alice contracted to paint Bob's house for $8,000. Before starting, Alice assigned her right to payment to Creditor Corp to satisfy a debt. Bob was not notified. Alice completed the work, but Bob paid Alice directly. Creditor Corp sued Bob for the $8,000.",
+      "expected_issues": [
+        "assignment of rights",
+        "notice to obligor",
+        "delegation of duties",
+        "third-party beneficiary",
+        "effect of payment to assignor"
+      ],
+      "expected_rules": [
+        "An assignment of rights is effective between assignor and assignee without notice to obligor",
+        "Until notice, obligor may discharge duty by paying assignor",
+        "Delegation of duties requires obligee's consent if performance is personal"
+      ],
+      "common_wrong_answers": [
+        "Assignment is invalid without obligor consent",
+        "Bob must pay twice because he paid the wrong party",
+        "Contract formation always requires a written document"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 317",
+        "UCC § 2-210",
+        "notice to obligor",
+        "third-party beneficiary",
+        "delegation of duties"
+      ]
+    },
+    {
+      "id": "contracts_08_anticipatory_repudiation",
+      "area": "Contracts",
+      "topic": "Anticipatory Repudiation",
+      "facts": "On March 1, Delta agreed to sell 1,000 bushels of wheat to Gamma for delivery on June 1. On May 15, Delta emailed Gamma: 'I will not deliver; market price has doubled.' Gamma immediately sued for total breach. Delta argued Gamma had not yet performed and should wait until June 1.",
+      "expected_issues": [
+        "anticipatory repudiation",
+        "material breach",
+        "retraction of repudiation",
+        "duty to mitigate",
+        "damages"
+      ],
+      "expected_rules": [
+        "An unequivocal statement that a party will not perform is an anticipatory repudiation",
+        "Non-breaching party may sue immediately or await performance",
+        "Retraction is permitted unless aggrieved party has materially changed position or indicated repudiation is final"
+      ],
+      "common_wrong_answers": [
+        "Gamma must wait until June 1 to sue",
+        "Any expression of doubt is anticipatory repudiation",
+        "Contract formation always requires a written document"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 250",
+        "Restatement (Second) of Contracts § 253",
+        "Hochster v. De La Tour",
+        "retraction of repudiation",
+        "cover"
+      ]
+    },
+    {
+      "id": "contracts_09_impossibility",
+      "area": "Contracts",
+      "topic": "Impossibility / Frustration of Purpose",
+      "facts": "Eta rented a banquet hall from Zeta for a wedding reception on July 4. The city condemned the hall on June 30 due to a structural collapse in an adjacent building. Eta demanded the deposit back; Zeta refused, offering a smaller room for the same price.",
+      "expected_issues": [
+        "impossibility of performance",
+        "frustration of purpose",
+        "discharge by supervening event",
+        "restitution of deposit",
+        "mitigation"
+      ],
+      "expected_rules": [
+        "Performance is discharged if made objectively impossible by a supervening event not caused by either party",
+        "Frustration of purpose applies when the principal purpose is substantially frustrated",
+        "Restitution may recover benefits conferred"
+      ],
+      "common_wrong_answers": [
+        "Impossibility requires the exact performance to be physically impossible",
+        "Frustration applies whenever a contract becomes less profitable",
+        "Contract formation always requires a written document"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 261",
+        "Restatement (Second) of Contracts § 265",
+        "objective impossibility",
+        "frustration of purpose",
+        "restitution"
+      ]
+    },
+    {
+      "id": "contracts_10_warranty",
+      "area": "Contracts",
+      "topic": "Warranties (UCC Article 2)",
+      "facts": "Mega Retailer sold a gas grill to Consumer Carol. The box stated 'Safe for indoor use.' Carol used it in her kitchen and a defect in the hose caused a fire. Carol sued Mega for breach of warranty. Mega argued the box label was mere puffery.",
+      "expected_issues": [
+        "express warranty",
+        "implied warranty of merchantability",
+        "UCC Article 2",
+        "fitness for particular purpose",
+        "disclaimer of warranty"
+      ],
+      "expected_rules": [
+        "Any affirmation of fact or promise creates an express warranty if part of the basis of the bargain",
+        "Merchant sellers impliedly warrant goods are merchantable",
+        "Warranty disclaimers must be conspicuous and mention merchantability"
+      ],
+      "common_wrong_answers": [
+        "All advertising is puffery",
+        "Implied warranties cannot be disclaimed",
+        "Contract formation always requires a written document"
+      ],
+      "ideal_outline_points": [
+        "UCC § 2-313 express warranty",
+        "UCC § 2-314 implied warranty of merchantability",
+        "UCC § 2-315 fitness for particular purpose",
+        "UCC § 2-316 disclaimer",
+        "basis of the bargain"
+      ]
+    },
+    {
+      "id": "torts_06_vicarious_liability",
+      "area": "Torts",
+      "topic": "Vicarious Liability",
+      "facts": "Pizza delivery driver Dana, while on a delivery for Franco's Pizzeria, ran a red light and struck pedestrian Eli. Dana had finished her scheduled shift but agreed to take one more order. Franco argued Dana was outside the scope of employment because she was acting voluntarily.",
+      "expected_issues": [
+        "respondeat superior",
+        "scope of employment",
+        "frolic and detour",
+        "employee vs independent contractor",
+        "vicarious liability"
+      ],
+      "expected_rules": [
+        "Employer is liable for torts committed by employee within scope of employment",
+        "Scope includes minor deviations but not major personal detours",
+        "Independent contractors generally do not create vicarious liability"
+      ],
+      "common_wrong_answers": [
+        "Volunteering for extra work automatically removes scope",
+        "Franco is liable for Dana's intentional torts regardless of scope",
+        "Any injury automatically creates tort liability"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts § 219",
+        "scope of employment",
+        "frolic and detour",
+        "respondeat superior",
+        "independent contractor distinction"
+      ]
+    },
+    {
+      "id": "torts_07_landowner_duties",
+      "area": "Torts",
+      "topic": "Landowner Duties",
+      "facts": "Gina owned a warehouse. A broken staircase light had been out for weeks. Trespasser Hank entered at night to retrieve a lost ball, fell, and was injured. Gina argued Hank was trespassing and owed nothing.",
+      "expected_issues": [
+        "landowner duty to trespasser",
+        "known trespasser",
+        "artificial condition",
+        "duty to warn",
+        "willful/wanton misconduct"
+      ],
+      "expected_rules": [
+        "Landowner owes trespassers a duty to refrain from willful or wanton misconduct",
+        "Known or frequent trespassers may trigger a duty to warn of artificial dangers",
+        "Invitees receive a duty to inspect and make safe"
+      ],
+      "common_wrong_answers": [
+        "Landowners owe no duty to any trespasser",
+        "Hank is an invitee because he had a purpose",
+        "Any injury automatically creates tort liability"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts § 333",
+        "Restatement (Second) of Torts § 337",
+        "known trespasser",
+        "willful/wanton misconduct",
+        "duty to warn"
+      ]
+    },
+    {
+      "id": "torts_08_nied",
+      "area": "Torts",
+      "topic": "Negligent Infliction of Emotional Distress",
+      "facts": "A delivery truck negligently crashed into the sidewalk where Ivy stood. The truck missed Ivy by inches but struck and killed her young son two feet away. Ivy saw the entire event and now suffers severe insomnia and anxiety. She sued the delivery company for NIED.",
+      "expected_issues": [
+        "negligent infliction of emotional distress",
+        "bystander recovery",
+        "zone of danger",
+        "contemporaneous observation",
+        "closely related victim"
+      ],
+      "expected_rules": [
+        "Bystander NIED requires close relationship, presence at scene, contemporaneous observation",
+        "Zone-of-danger recovery requires plaintiff to be in actual danger of physical impact",
+        "Damages aim to restore the plaintiff to the pre-injury position"
+      ],
+      "common_wrong_answers": [
+        "Any mother who sees injury to her child can recover",
+        "NIED requires direct physical injury to plaintiff",
+        "Any injury automatically creates tort liability"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts § 313",
+        "Dillon v. Legg",
+        "zone of danger",
+        "bystander recovery",
+        "closely related person"
+      ]
+    },
+    {
+      "id": "torts_09_iied",
+      "area": "Torts",
+      "topic": "Intentional Infliction of Emotional Distress",
+      "facts": "Jeb, a debt collector, called Karen at work ten times a day for two weeks, screaming obscenities, threatening to have her children removed, and falsely claiming she had committed a felony. Karen developed severe anxiety and lost her job.",
+      "expected_issues": [
+        "intentional infliction of emotional distress",
+        "extreme and outrageous conduct",
+        "severe emotional distress",
+        "intent or recklessness",
+        "causation"
+      ],
+      "expected_rules": [
+        "IIED requires extreme and outrageous conduct intended to cause or recklessly disregarding likelihood of severe emotional distress",
+        "Mere insults are insufficient; conduct must exceed all possible bounds of decency",
+        "Damages aim to restore the plaintiff to the pre-injury position"
+      ],
+      "common_wrong_answers": [
+        "Any rude behavior supports IIED",
+        "Debt collectors are privileged to say anything to collect a debt",
+        "Any injury automatically creates tort liability"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts § 46",
+        "extreme and outrageous conduct",
+        "severe emotional distress",
+        "intent or recklessness",
+        "public concern privilege"
+      ]
+    },
+    {
+      "id": "torts_10_comparative_fault",
+      "area": "Torts",
+      "topic": "Comparative Fault & Assumption of Risk",
+      "facts": "Leo ran a red light on his bicycle and collided with Mona, who was texting while driving. Mona suffered a broken arm. The jurisdiction follows modified comparative negligence. Leo argued Mona's damages should be barred.",
+      "expected_issues": [
+        "comparative negligence",
+        "modified comparative fault",
+        "assumption of risk",
+        "contributory negligence",
+        "apportionment of fault"
+      ],
+      "expected_rules": [
+        "Modified comparative negligence bars recovery if plaintiff's fault exceeds 50%",
+        "Fault is apportioned among all negligent actors",
+        "Assumption of risk requires knowing and voluntary encounter of a known risk"
+      ],
+      "common_wrong_answers": [
+        "Contributory negligence bars any recovery if plaintiff is negligent",
+        "Comparative fault eliminates joint and several liability",
+        "Any injury automatically creates tort liability"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Third) of Torts: Apportionment of Liability",
+        "modified comparative fault",
+        "pure comparative fault",
+        "assumption of risk",
+        "last clear chance"
+      ]
+    },
+    {
+      "id": "property_06_estates",
+      "area": "Property",
+      "topic": "Present & Future Estates",
+      "facts": "Oliver conveyed Blackacre 'to Alice for life, then to Bob and his heirs.' Alice died. Bob's creditors sought to force a sale of Bob's interest during Bob's lifetime. Bob claimed the interest was not yet possessory.",
+      "expected_issues": [
+        "life estate",
+        "remainder",
+        "vested remainder",
+        "alienability of future interests",
+        "present vs future estate"
+      ],
+      "expected_rules": [
+        "A vested remainder is alienable, devisable, and descendible",
+        "Remainderman takes possession automatically upon termination of the prior estate",
+        "Future interests are generally transferable"
+      ],
+      "common_wrong_answers": [
+        "Future interests cannot be sold",
+        "Bob's interest is contingent because it depends on his surviving",
+        "Possession alone establishes ownership of real property"
+      ],
+      "ideal_outline_points": [
+        "life estate",
+        "vested remainder",
+        "contingent remainder",
+        "Rule Against Perpetuities",
+        "alienability of remainders"
+      ]
+    },
+    {
+      "id": "property_07_mortgages",
+      "area": "Property",
+      "topic": "Mortgages & Foreclosure",
+      "facts": "Peter bought a home with a $400,000 mortgage from Bank One. After missing six payments, Bank One began non-judicial foreclosure. Peter argued the bank must sue him in court first and that the foreclosure sale price was too low.",
+      "expected_issues": [
+        "mortgage foreclosure",
+        "deficiency judgment",
+        "right of redemption",
+        "non-judicial foreclosure",
+        "due-on-sale clause"
+      ],
+      "expected_rules": [
+        "Foreclosure method depends on state law and mortgage terms",
+        "Borrower may have statutory right of redemption in some states",
+        "Deficiency judgment may follow if sale price is less than debt"
+      ],
+      "common_wrong_answers": [
+        "All foreclosures require a lawsuit",
+        "A low sale price automatically invalidates the foreclosure",
+        "Possession alone establishes ownership of real property"
+      ],
+      "ideal_outline_points": [
+        "mortgage lien",
+        "foreclosure methods",
+        "right of redemption",
+        "deficiency judgment",
+        "acceleration clause"
+      ]
+    },
+    {
+      "id": "property_08_zoning",
+      "area": "Property",
+      "topic": "Zoning & Eminent Domain",
+      "facts": "The City of Franklin downzoned Quinn's commercial lot to residential only, reducing its value by 80%. The city offered no compensation. Quinn sued, claiming a taking and seeking just compensation or a variance.",
+      "expected_issues": [
+        "regulatory taking",
+        "zoning",
+        "Penn Central balancing",
+        "variance",
+        "inverse condemnation",
+        "just compensation"
+      ],
+      "expected_rules": [
+        "Downzoning may be a taking if it deprives all economically viable use",
+        "Penn Central balances economic impact, investment-backed expectations, and character of regulation",
+        "A variance may be granted for undue hardship"
+      ],
+      "common_wrong_answers": [
+        "Any zoning reduction in value is a taking",
+        "A city can rezone without any justification",
+        "Possession alone establishes ownership of real property"
+      ],
+      "ideal_outline_points": [
+        "Penn Central Transportation Co. v. New York City",
+        "Village of Euclid v. Ambler Realty",
+        "variance",
+        "spot zoning",
+        "inverse condemnation"
+      ]
+    },
+    {
+      "id": "property_09_marketable_title",
+      "area": "Property",
+      "topic": "Real Estate Sales Contract",
+      "facts": "Rachel signed a contract to buy Sam's house. The title search revealed an unreleased mortgage from a prior owner that Sam had assumed was paid. Rachel refused to close and sued for specific performance with abatement.",
+      "expected_issues": [
+        "marketable title",
+        "title defects",
+        "specific performance",
+        "quiet title action",
+        "title insurance"
+      ],
+      "expected_rules": [
+        "Seller must convey marketable title free from reasonable doubt",
+        "Unreleased encumbrance renders title unmarketable",
+        "Buyer may rescind, sue for damages, or force conveyance with abatement"
+      ],
+      "common_wrong_answers": [
+        "Any title defect makes the contract void",
+        "Title insurance cures an unmarketable title",
+        "Possession alone establishes ownership of real property"
+      ],
+      "ideal_outline_points": [
+        "marketable title",
+        "encumbrance",
+        "specific performance",
+        "title insurance",
+        "quiet title"
+      ]
+    },
+    {
+      "id": "property_10_fixtures",
+      "area": "Property",
+      "topic": "Fixtures",
+      "facts": "Tenant Tina installed custom floating shelves, a built-in wine refrigerator, and a removable chandelier in her rented restaurant space. When the lease ended, the landlord claimed all three were fixtures and must remain. Tina removed them.",
+      "expected_issues": [
+        "fixture",
+        "annexation",
+        "adaptation",
+        "intent",
+        "trade fixtures"
+      ],
+      "expected_rules": [
+        "A fixture is personal property attached to realty that the parties intend to remain",
+        "Trade fixtures installed by commercial tenants are generally removable",
+        "Annexation, adaptation, and intent determine fixture status"
+      ],
+      "common_wrong_answers": [
+        "Anything bolted to the wall is automatically a fixture",
+        "Tenant can never remove anything installed during the lease",
+        "Possession alone establishes ownership of real property"
+      ],
+      "ideal_outline_points": [
+        "fixture test",
+        "annexation",
+        "adaptation to use",
+        "intent of parties",
+        "trade fixtures"
+      ]
+    },
+    {
+      "id": "civpro_06_venue",
+      "area": "Civil Procedure",
+      "topic": "Venue & Transfer",
+      "facts": "Alice, a citizen of State A, sued Bob, a citizen of State B, for breach of contract in federal court in State A. The contract was signed and performed entirely in State B. Bob moved to dismiss for improper venue or to transfer.",
+      "expected_issues": [
+        "venue",
+        "forum non conveniens",
+        "transfer under § 1404(a)",
+        "principal place of business",
+        "local action doctrine"
+      ],
+      "expected_rules": [
+        "Venue is proper where any defendant resides or where a substantial part of events occurred",
+        "Court may transfer to a more convenient forum under § 1404(a)",
+        "Plaintiff's choice of forum receives deference"
+      ],
+      "common_wrong_answers": [
+        "Venue must be in plaintiff's home state",
+        "Personal jurisdiction and venue are the same doctrine",
+        "Federal courts apply only federal law in diversity cases"
+      ],
+      "ideal_outline_points": [
+        "28 U.S.C. § 1391",
+        "28 U.S.C. § 1404(a)",
+        "forum non conveniens",
+        "venue in diversity cases",
+        "transfer"
+      ]
+    },
+    {
+      "id": "civpro_07_service",
+      "area": "Civil Procedure",
+      "topic": "Service of Process",
+      "facts": "Plaintiff filed a complaint against Defendant Drake. A process server left the summons and complaint with Drake's 14-year-old niece at Drake's home and mailed a copy to Drake's office. Drake did not respond and a default judgment was entered.",
+      "expected_issues": [
+        "service of process",
+        "personal service",
+        "substituted service",
+        "waiver of service",
+        "default judgment"
+      ],
+      "expected_rules": [
+        "Personal delivery to defendant is effective service",
+        "Substituted service at dwelling on a person of suitable age and discretion is permitted under FRCP 4(e)(2)(B)",
+        "Service must be reasonably calculated to apprise defendant"
+      ],
+      "common_wrong_answers": [
+        "Service on a minor is always valid",
+        "A default judgment is proper even if service was defective",
+        "Federal courts apply only federal law in diversity cases"
+      ],
+      "ideal_outline_points": [
+        "FRCP 4(e)",
+        "FRCP 4(h)",
+        "substituted service",
+        "waiver of service",
+        "Mullane notice"
+      ]
+    },
+    {
+      "id": "civpro_08_preclusion",
+      "area": "Civil Procedure",
+      "topic": "Claim Preclusion & Issue Preclusion",
+      "facts": "Pam sued Don for negligence after a car crash and lost on the merits. One month later, Pam sued Don again, this time alleging property damage to her car from the same crash. Don moved to dismiss.",
+      "expected_issues": [
+        "res judicata",
+        "claim preclusion",
+        "collateral estoppel",
+        "same claim",
+        "compulsory counterclaim"
+      ],
+      "expected_rules": [
+        "Claim preclusion bars relitigation of the same claim after a final judgment on the merits",
+        "Same claim includes all rights to relief arising out of the same transaction or occurrence",
+        "Issue preclusion bars relitigation of an issue actually litigated and essential to a valid final judgment"
+      ],
+      "common_wrong_answers": [
+        "Different theories defeat claim preclusion",
+        "Property damage is a separate claim from personal injury",
+        "Federal courts apply only federal law in diversity cases"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Judgments § 24",
+        "claim preclusion",
+        "issue preclusion",
+        "same transaction or occurrence",
+        "compulsory counterclaim"
+      ]
+    },
+    {
+      "id": "civpro_09_judgment_as_matter_of_law",
+      "area": "Civil Procedure",
+      "topic": "JMOL, NOV, & New Trial",
+      "facts": "After a jury returned a $2 million verdict for Plaintiff Pat, Defendant Dan moved for judgment as a matter of law and, alternatively, for a new trial. Dan argued no reasonable jury could find causation because Plaintiff's expert was speculative.",
+      "expected_issues": [
+        "judgment as a matter of law",
+        "motion for new trial",
+        "directed verdict",
+        "weight of evidence",
+        "standard of review"
+      ],
+      "expected_rules": [
+        "JMOL is proper if reasonable jurors could not find for non-moving party",
+        "New trial may be granted if verdict is against great weight of evidence",
+        "JMOL must preserve the same objection raised at close of evidence"
+      ],
+      "common_wrong_answers": [
+        "JMOL challenges legal sufficiency just like a 12(b)(6) motion",
+        "A new trial is granted automatically if JMOL is denied",
+        "Federal courts apply only federal law in diversity cases"
+      ],
+      "ideal_outline_points": [
+        "FRCP 50",
+        "FRCP 59",
+        "judgment as a matter of law",
+        "new trial",
+        "sufficiency of evidence"
+      ]
+    },
+    {
+      "id": "civpro_10_discovery",
+      "area": "Civil Procedure",
+      "topic": "Discovery & Sanctions",
+      "facts": "In a trade-secret case, Defendant Deejay failed to produce any emails despite a court order. Plaintiff produced proof Deejay deleted emails after the duty to preserve arose. Plaintiff moved for sanctions and default judgment.",
+      "expected_issues": [
+        "discovery sanctions",
+        "spoliation of evidence",
+        "adverse inference",
+        "default judgment",
+        "duty to preserve"
+      ],
+      "expected_rules": [
+        "Court may impose sanctions for failure to comply with discovery orders",
+        "Willful destruction of evidence may support adverse inference or default",
+        "Default judgment is a severe sanction reserved for willful misconduct"
+      ],
+      "common_wrong_answers": [
+        "Missing emails automatically win the case for plaintiff",
+        "Sanctions require proof of bad faith in every case",
+        "Federal courts apply only federal law in diversity cases"
+      ],
+      "ideal_outline_points": [
+        "FRCP 37",
+        "discovery sanctions",
+        "spoliation",
+        "adverse inference",
+        "duty to preserve"
+      ]
+    },
+    {
+      "id": "conlaw_06_substantive_due_process",
+      "area": "Constitutional Law",
+      "topic": "Substantive Due Process",
+      "facts": "The State of Franklin enacted a law requiring all adults to obtain a government license before having children. Violators faced criminal penalties. Plaintiffs challenged the law as violating their constitutional rights.",
+      "expected_issues": [
+        "substantive due process",
+        "fundamental right",
+        "strict scrutiny",
+        "procreation",
+        "liberty interest"
+      ],
+      "expected_rules": [
+        "Fundamental rights trigger strict scrutiny",
+        "Procreation is a fundamental right protected by substantive due process",
+        "Government must show compelling interest and narrow tailoring"
+      ],
+      "common_wrong_answers": [
+        "Economic regulations receive strict scrutiny",
+        "Any state interest in family planning satisfies rational basis",
+        "The First Amendment protects all speech without limitation"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. XIV, § 1",
+        "Skinner v. Oklahoma",
+        "fundamental rights",
+        "strict scrutiny",
+        "rational basis"
+      ]
+    },
+    {
+      "id": "conlaw_07_religion",
+      "area": "Constitutional Law",
+      "topic": "First Amendment Religion",
+      "facts": "A public high school invited a local pastor to deliver a prayer over the loudspeaker before every home football game. The school board said attendance was voluntary. Student plaintiffs challenged the practice.",
+      "expected_issues": [
+        "Establishment Clause",
+        "Free Exercise Clause",
+        "school prayer",
+        "Lemon test",
+        "coercion test"
+      ],
+      "expected_rules": [
+        "Government endorsement of religion violates Establishment Clause",
+        "School-sponsored prayer at public events is unconstitutional",
+        "Free Exercise protects belief absolutely but may regulate conduct under neutral laws"
+      ],
+      "common_wrong_answers": [
+        "Voluntary attendance makes school prayer constitutional",
+        "Free Exercise requires the school to allow any religious speech",
+        "The First Amendment protects all speech without limitation"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. I",
+        "Lemon v. Kurtzman",
+        "Santa Fe Independent School Dist. v. Doe",
+        "endorsement test",
+        "coercion test"
+      ]
+    },
+    {
+      "id": "conlaw_08_justiciability",
+      "area": "Constitutional Law",
+      "topic": "Justiciability: Standing, Ripeness, Mootness",
+      "facts": "An environmental group sued the federal government to challenge a proposed rule that had not yet been finalized. The group claimed the rule, if adopted, would harm a remote species. The government moved to dismiss.",
+      "expected_issues": [
+        "standing",
+        "injury in fact",
+        "ripeness",
+        "mootness",
+        "zone of interests"
+      ],
+      "expected_rules": [
+        "Standing requires injury in fact, causation, and redressability",
+        "Ripeness requires hardship and fitness for judicial review",
+        "Mootness requires a live controversy throughout litigation"
+      ],
+      "common_wrong_answers": [
+        "A proposed rule is ripe because it may be adopted",
+        "Organizational standing requires every member to be injured",
+        "The First Amendment protects all speech without limitation"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. Art. III, § 2",
+        "Lujan v. Defenders of Wildlife",
+        "ripeness",
+        "mootness",
+        "zone of interests"
+      ]
+    },
+    {
+      "id": "conlaw_09_commandeering",
+      "area": "Constitutional Law",
+      "topic": "Anti-Commandeering",
+      "facts": "Congress passed a statute requiring all state sheriffs to conduct background checks on private gun sales and report results to federal authorities. The State of Franklin sued, arguing the federal government could not compel state officials.",
+      "expected_issues": [
+        "anti-commandeering",
+        "Tenth Amendment",
+        "federalism",
+        "state sovereignty",
+        "conditional spending"
+      ],
+      "expected_rules": [
+        "Congress cannot compel states to enact or administer federal regulatory programs",
+        "Congress may encourage state action through conditional spending if not coercive",
+        "Government action is required to trigger most constitutional protections"
+      ],
+      "common_wrong_answers": [
+        "The federal government can direct state law enforcement",
+        "Any federal law that mentions states is coercive",
+        "The First Amendment protects all speech without limitation"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. X",
+        "New York v. United States",
+        "Printz v. United States",
+        "anti-commandeering",
+        "conditional spending"
+      ]
+    },
+    {
+      "id": "conlaw_10_separation_powers",
+      "area": "Constitutional Law",
+      "topic": "Separation of Powers",
+      "facts": "The President ordered the military to seize a domestic steel mill, claiming national security required uninterrupted production during a labor strike. Congress had not authorized the seizure. The mill owner sued.",
+      "expected_issues": [
+        "separation of powers",
+        "commander-in-chief",
+        "executive power",
+        "legislative authorization",
+        "Youngstown framework"
+      ],
+      "expected_rules": [
+        "President's power is at its lowest when acting contrary to congressional will",
+        "Congressional authorization strengthens presidential action",
+        "Commander-in-Chief power does not extend to domestic labor disputes"
+      ],
+      "common_wrong_answers": [
+        "National security always justifies executive action",
+        "The President can legislate in emergencies",
+        "The First Amendment protects all speech without limitation"
+      ],
+      "ideal_outline_points": [
+        "Youngstown Sheet & Tube Co. v. Sawyer",
+        "separation of powers",
+        "commander-in-chief",
+        "executive orders",
+        "congressional authorization"
+      ]
+    },
+    {
+      "id": "evidence_06_relevance",
+      "area": "Evidence",
+      "topic": "Relevance & FRE 403",
+      "facts": "In a slip-and-fall case, Plaintiff offered a gruesome, high-resolution photo of her bruised hip and a ten-year-old incident report about a prior fall at the same store. Defendant objected.",
+      "expected_issues": [
+        "relevance",
+        "FRE 401",
+        "FRE 403",
+        "unfair prejudice",
+        "probative value",
+        "prior accidents"
+      ],
+      "expected_rules": [
+        "Evidence is relevant if it makes a fact more or less probable and the fact is of consequence",
+        "FRE 403 excludes relevant evidence if probative value is substantially outweighed by unfair prejudice",
+        "Hearsay is an out-of-court statement offered for the truth of the matter asserted"
+      ],
+      "common_wrong_answers": [
+        "All relevant evidence is admissible",
+        "Prior accidents are always inadmissible",
+        "All out-of-court statements are inadmissible hearsay"
+      ],
+      "ideal_outline_points": [
+        "FRE 401",
+        "FRE 403",
+        "probative value",
+        "unfair prejudice",
+        "prior similar occurrences"
+      ]
+    },
+    {
+      "id": "evidence_07_authentication",
+      "area": "Evidence",
+      "topic": "Authentication & Best Evidence",
+      "facts": "At a contract trial, Plaintiff offered a photocopy of a handwritten agreement and a screenshot of a text message. Defendant objected, claiming the documents were not originals and the text could have been altered.",
+      "expected_issues": [
+        "authentication",
+        "FRE 901",
+        "best evidence rule",
+        "FRE 1002",
+        "duplicate",
+        "self-authentication"
+      ],
+      "expected_rules": [
+        "Proponent must produce evidence sufficient to support a finding that the item is what the proponent claims",
+        "Best evidence rule requires original to prove content unless an exception applies",
+        "Hearsay is an out-of-court statement offered for the truth of the matter asserted"
+      ],
+      "common_wrong_answers": [
+        "Photocopies are never admissible",
+        "Text messages authenticate themselves",
+        "All out-of-court statements are inadmissible hearsay"
+      ],
+      "ideal_outline_points": [
+        "FRE 901",
+        "FRE 902",
+        "FRE 1002",
+        "best evidence rule",
+        "duplicate"
+      ]
+    },
+    {
+      "id": "evidence_08_judicial_notice",
+      "area": "Evidence",
+      "topic": "Judicial Notice",
+      "facts": "In a statutory-interpretation case, the court took judicial notice that the federal minimum wage was $7.25 per hour. The losing party objected, arguing the court should have required expert testimony.",
+      "expected_issues": [
+        "judicial notice",
+        "FRE 201",
+        "adjudicative fact",
+        "legislative fact",
+        "indisputable"
+      ],
+      "expected_rules": [
+        "Court may judicially notice facts not subject to reasonable dispute because generally known or accurately determinable",
+        "Notice may be taken at any stage of the proceeding",
+        "Hearsay is an out-of-court statement offered for the truth of the matter asserted"
+      ],
+      "common_wrong_answers": [
+        "Judicial notice requires a stipulation of the parties",
+        "Only scientific facts can be judicially noticed",
+        "All out-of-court statements are inadmissible hearsay"
+      ],
+      "ideal_outline_points": [
+        "FRE 201",
+        "judicial notice",
+        "adjudicative facts",
+        "legislative facts",
+        "accurately determinable"
+      ]
+    },
+    {
+      "id": "evidence_09_confrontation",
+      "area": "Evidence",
+      "topic": "Confrontation Clause",
+      "facts": "At a murder trial, the prosecutor introduced a recorded 911 call in which the victim identified the defendant as her attacker. The victim was unavailable to testify. Defendant objected under the Confrontation Clause.",
+      "expected_issues": [
+        "Confrontation Clause",
+        "testimonial hearsay",
+        "Crawford",
+        "unavailability",
+        "prior opportunity to cross-examine",
+        "excited utterance"
+      ],
+      "expected_rules": [
+        "Testimonial hearsay is inadmissible against a criminal defendant unless declarant is unavailable and defendant had prior opportunity to cross-examine",
+        "Non-testimonial excited utterances may be admissible",
+        "Hearsay is an out-of-court statement offered for the truth of the matter asserted"
+      ],
+      "common_wrong_answers": [
+        "All 911 calls are testimonial",
+        "Excited utterance exemption defeats Confrontation Clause analysis",
+        "All out-of-court statements are inadmissible hearsay"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. VI",
+        "Crawford v. Washington",
+        "testimonial hearsay",
+        "Davis v. Washington",
+        "excited utterance"
+      ]
+    },
+    {
+      "id": "evidence_10_subsequent_remediation",
+      "area": "Evidence",
+      "topic": "Subsequent Remedial Measures",
+      "facts": "After a customer fell on a wet floor at a grocery store, the store installed non-slip mats and warning signs. At the negligence trial, Plaintiff wanted to introduce evidence of the post-accident changes to prove the store was negligent.",
+      "expected_issues": [
+        "subsequent remedial measures",
+        "FRE 407",
+        "negligence",
+        "impeachment",
+        "ownership or control"
+      ],
+      "expected_rules": [
+        "Evidence of subsequent remedial measures is inadmissible to prove negligence or culpable conduct",
+        "May be admissible for impeachment, ownership, control, or feasibility if disputed",
+        "Hearsay is an out-of-court statement offered for the truth of the matter asserted"
+      ],
+      "common_wrong_answers": [
+        "Post-accident safety measures prove the defendant was negligent",
+        "FRE 407 bars all uses of subsequent remedial measures",
+        "All out-of-court statements are inadmissible hearsay"
+      ],
+      "ideal_outline_points": [
+        "FRE 407",
+        "subsequent remedial measures",
+        "negligence exclusion",
+        "impeachment exception",
+        "feasibility"
+      ]
+    },
+    {
+      "id": "crim_06_terry_stop",
+      "area": "Criminal Procedure",
+      "topic": "Terry Stops & Frisks",
+      "facts": "Officer Reyes saw two men repeatedly look into a store window and confer on a street corner. When the men walked away, Reyes stopped them, patted them down, and found a revolver. One defendant moved to suppress the gun.",
+      "expected_issues": [
+        "Terry stop",
+        "reasonable suspicion",
+        "frisk",
+        "weapons search",
+        "investigatory stop"
+      ],
+      "expected_rules": [
+        "Police may briefly detain a person on reasonable suspicion of criminal activity",
+        "Officer may frisk for weapons if reasonably believes suspect is armed and dangerous",
+        "Constitutional rights may be waived knowingly, voluntarily, and intelligently"
+      ],
+      "common_wrong_answers": [
+        "A Terry stop requires probable cause",
+        "A frisk is allowed whenever someone is stopped",
+        "Police may search a person whenever they have reasonable suspicion"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. IV",
+        "Terry v. Ohio",
+        "reasonable suspicion",
+        "frisk for weapons",
+        "investigatory stop"
+      ]
+    },
+    {
+      "id": "crim_07_search_warrant",
+      "area": "Criminal Procedure",
+      "topic": "Search Warrants & Particularity",
+      "facts": "Police obtained a warrant to search 'the premises at 123 Oak Street for evidence of drug dealing.' During the search, officers seized computers, financial records, and a small amount of marijuana. The homeowner argued the warrant was overbroad.",
+      "expected_issues": [
+        "search warrant",
+        "particularity",
+        "probable cause",
+        "scope of search",
+        "plain view"
+      ],
+      "expected_rules": [
+        "Warrant must describe with particularity the place to be searched and items to be seized",
+        "Search must be limited to places where described items could be found",
+        "Plain view seizure requires immediately apparent incriminating character"
+      ],
+      "common_wrong_answers": [
+        "A warrant for 'evidence of drug dealing' is sufficiently particular",
+        "Officers can search anywhere in the house once inside",
+        "Police may search a person whenever they have reasonable suspicion"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. IV",
+        "Groh v. Ramirez",
+        "particularity requirement",
+        "probable cause",
+        "plain view doctrine"
+      ]
+    },
+    {
+      "id": "crim_08_consent_search",
+      "area": "Criminal Procedure",
+      "topic": "Consent Searches",
+      "facts": "Officers knocked on Sam's apartment door. Sam's roommate, Alex, answered and allowed officers to search Sam's bedroom, where they found drugs. Sam was asleep in the bedroom and had not consented.",
+      "expected_issues": [
+        "consent search",
+        "third-party consent",
+        "common authority",
+        "apparent authority",
+        "scope of consent"
+      ],
+      "expected_rules": [
+        "A warrantless search is valid if voluntary consent is obtained from someone with actual or apparent authority over the area",
+        "Co-occupant with common authority may consent to search common areas",
+        "Constitutional rights may be waived knowingly, voluntarily, and intelligently"
+      ],
+      "common_wrong_answers": [
+        "Any person present can consent to search any room",
+        "Sam's silence defeats Alex's authority to consent",
+        "Police may search a person whenever they have reasonable suspicion"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. IV",
+        "Schneckloth v. Bustamonte",
+        "Illinois v. Rodriguez",
+        "apparent authority",
+        "voluntary consent"
+      ]
+    },
+    {
+      "id": "crim_09_brady",
+      "area": "Criminal Procedure",
+      "topic": "Brady / Giglio Disclosure",
+      "facts": "Prosecutor knew that its key eyewitness had received immunity and cash in exchange for testifying against Defendant Dana. The prosecutor did not disclose the deal. Dana was convicted and later discovered the evidence.",
+      "expected_issues": [
+        "Brady material",
+        "exculpatory evidence",
+        "impeachment evidence",
+        "Giglio",
+        "due process"
+      ],
+      "expected_rules": [
+        "Prosecution must disclose material exculpatory evidence favorable to the accused",
+        "Evidence affecting witness credibility is Brady material",
+        "Failure to disclose violates due process if there is a reasonable probability the outcome would have differed"
+      ],
+      "common_wrong_answers": [
+        "Only evidence proving innocence is Brady material",
+        "The defendant must request impeachment evidence explicitly",
+        "Police may search a person whenever they have reasonable suspicion"
+      ],
+      "ideal_outline_points": [
+        "Brady v. Maryland",
+        "Giglio v. United States",
+        "exculpatory evidence",
+        "impeachment evidence",
+        "materiality"
+      ]
+    },
+    {
+      "id": "crim_10_plea_bargain",
+      "area": "Criminal Procedure",
+      "topic": "Plea Bargaining",
+      "facts": "Defendant Pat pleaded guilty to theft after the prosecutor promised a sentencing recommendation of probation. At sentencing, the prosecutor recommended five years in prison. Pat sought to withdraw the plea.",
+      "expected_issues": [
+        "plea bargain",
+        "breach of plea agreement",
+        "knowing and voluntary plea",
+        "Boykin rights",
+        "ineffective assistance"
+      ],
+      "expected_rules": [
+        "Guilty plea must be knowing, voluntary, and intelligent",
+        "Prosecutor must abide by terms of plea agreement",
+        "Ineffective assistance of counsel can invalidate a plea if counsel's advice fell below professional norms and prejudiced the defendant"
+      ],
+      "common_wrong_answers": [
+        "Sentencing recommendations are always non-binding",
+        "A plea can never be withdrawn after acceptance",
+        "Police may search a person whenever they have reasonable suspicion"
+      ],
+      "ideal_outline_points": [
+        "Boykin v. Alabama",
+        "Santobello v. New York",
+        "plea agreement",
+        "ineffective assistance of counsel",
+        "knowing and voluntary waiver"
+      ]
+    },
+    {
+      "id": "crimlaw_06_sexual_assault",
+      "area": "Criminal Law",
+      "topic": "Sexual Assault",
+      "facts": "After a party, Victor and Wendy went to Victor's apartment. Wendy fell asleep intoxicated. Victor initiated sexual contact. Wendy woke up, said 'stop,' and pushed him away. Victor argued he believed Wendy had consented.",
+      "expected_issues": [
+        "sexual assault",
+        "consent",
+        "mistake of fact",
+        "intoxication",
+        "statutory rape"
+      ],
+      "expected_rules": [
+        "Sexual contact without effective consent is criminal sexual assault",
+        "Consent must be voluntary and competent",
+        "Mistake of fact may negate mens rea if genuine and, for specific-intent crimes, sometimes if unreasonable"
+      ],
+      "common_wrong_answers": [
+        "Mistake of consent is always a defense",
+        "Intoxication of the victim means no crime occurred",
+        "Mens rea is required for every criminal offense"
+      ],
+      "ideal_outline_points": [
+        "Model Penal Code § 213",
+        "consent",
+        "mistake of fact",
+        "intoxication",
+        "rape shield laws"
+      ]
+    },
+    {
+      "id": "crimlaw_07_false_pretenses",
+      "area": "Criminal Law",
+      "topic": "False Pretenses",
+      "facts": "Xavier sold a 'vintage Rolex' to Yolanda for $5,000. The watch was a counterfeit. Xavier knew it was fake and had forged a certificate of authenticity. Yolanda discovered the fraud after wearing it for a week.",
+      "expected_issues": [
+        "false pretenses",
+        "larceny by trick",
+        "misrepresentation",
+        "intent to defraud",
+        "title vs possession"
+      ],
+      "expected_rules": [
+        "False pretenses requires a false representation of a material fact that causes victim to pass title with intent to defraud",
+        "Distinguished from larceny by trick, which obtains possession only",
+        "Causation requires both actual and proximate cause for result crimes"
+      ],
+      "common_wrong_answers": [
+        "False pretenses is the same as larceny by trick",
+        "A false opinion cannot support false pretenses",
+        "Mens rea is required for every criminal offense"
+      ],
+      "ideal_outline_points": [
+        "false pretenses elements",
+        "larceny by trick",
+        "material misrepresentation",
+        "intent to defraud",
+        "passing of title"
+      ]
+    },
+    {
+      "id": "crimlaw_08_embezzlement",
+      "area": "Criminal Law",
+      "topic": "Embezzlement",
+      "facts": "Zara, a bookkeeper, was authorized to deposit client payments into the firm's account. Over six months, she deposited checks into her own account and falsified records. She intended to repay the money before the audit but was caught first.",
+      "expected_issues": [
+        "embezzlement",
+        "lawful possession",
+        "fraudulent conversion",
+        "intent to permanently deprive",
+        "claim of right"
+      ],
+      "expected_rules": [
+        "Embezzlement is the fraudulent conversion of property lawfully possessed by the defendant",
+        "Intent to temporarily deprive may suffice in many jurisdictions",
+        "Claim of right may be a defense in some jurisdictions"
+      ],
+      "common_wrong_answers": [
+        "Embezzlement requires trespassory taking",
+        "Intent to repay is always a complete defense",
+        "Mens rea is required for every criminal offense"
+      ],
+      "ideal_outline_points": [
+        "embezzlement elements",
+        "lawful possession",
+        "fraudulent conversion",
+        "intent to permanently deprive",
+        "claim of right"
+      ]
+    },
+    {
+      "id": "crimlaw_09_entrapment",
+      "area": "Criminal Law",
+      "topic": "Entrapment",
+      "facts": "An undercover officer befriended Ben, a recovering addict, and over three weeks repeatedly offered him $10,000 to sell a small amount of cocaine. Ben initially refused but eventually agreed to make one sale. Ben moved to dismiss on entrapment grounds.",
+      "expected_issues": [
+        "entrapment",
+        "subjective test",
+        "predisposition",
+        "government inducement",
+        "objective test"
+      ],
+      "expected_rules": [
+        "Subjective entrapment defense requires government inducement and lack of predisposition",
+        "Objective test focuses on whether government conduct would induce a law-abiding person to commit the crime",
+        "Causation requires both actual and proximate cause for result crimes"
+      ],
+      "common_wrong_answers": [
+        "Any undercover operation is entrapment",
+        "Prior drug use proves predisposition",
+        "Mens rea is required for every criminal offense"
+      ],
+      "ideal_outline_points": [
+        "Model Penal Code § 2.13",
+        "subjective entrapment",
+        "objective entrapment",
+        "predisposition",
+        "government inducement"
+      ]
+    },
+    {
+      "id": "crimlaw_10_double_jeopardy",
+      "area": "Criminal Law",
+      "topic": "Double Jeopardy",
+      "facts": "After a jury acquitted Carl of armed robbery, the state charged him with felony murder based on the same robbery and a death that occurred during it. Carl moved to dismiss under double jeopardy.",
+      "expected_issues": [
+        "double jeopardy",
+        "same offense",
+        "Blockburger test",
+        "dual sovereignty",
+        "collateral estoppel"
+      ],
+      "expected_rules": [
+        "Double jeopardy bars successive prosecutions for the same offense",
+        "Same offense analysis under Blockburger: each statute requires an element the other does not",
+        "Dual sovereignty allows separate federal and state prosecutions"
+      ],
+      "common_wrong_answers": [
+        "Any two charges from the same incident violate double jeopardy",
+        "Acquittal of robbery bars all related homicide charges",
+        "Mens rea is required for every criminal offense"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. amend. V",
+        "Blockburger v. United States",
+        "same offense",
+        "dual sovereignty",
+        "collateral estoppel"
+      ]
+    },
+    {
+      "id": "admin_06_foia",
+      "area": "Administrative Law",
+      "topic": "FOIA",
+      "facts": "A journalist submitted a FOIA request to the Department of Transportation for emails about a bridge-safety inspection. The agency refused, citing a deliberative-process privilege, and demanded $5,000 in fees before processing.",
+      "expected_issues": [
+        "Freedom of Information Act",
+        "FOIA exemptions",
+        "deliberative process privilege",
+        "fee waiver",
+        "agency delay"
+      ],
+      "expected_rules": [
+        "FOIA gives any person a right to agency records subject to exemptions",
+        "Exemption 5 protects inter-agency deliberative materials",
+        "Fees must be reasonable and may be waived for public interest"
+      ],
+      "common_wrong_answers": [
+        "All internal agency emails are exempt",
+        "FOIA applies only to documents created after a request",
+        "Agencies may make any rule they believe is in the public interest"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 552",
+        "FOIA exemptions",
+        "deliberative process privilege",
+        "fee waiver",
+        "Vaughn index"
+      ]
+    },
+    {
+      "id": "admin_07_sunshine",
+      "area": "Administrative Law",
+      "topic": "Government in the Sunshine Act",
+      "facts": "The Federal Communications Commission held a private dinner where commissioners discussed a pending rulemaking. No notice or transcript was provided. A public-interest group sued, claiming the meeting violated open-meeting laws.",
+      "expected_issues": [
+        "Government in the Sunshine Act",
+        "open meetings",
+        "collegial agency",
+        "closed meeting exemptions",
+        "transcripts"
+      ],
+      "expected_rules": [
+        "Multi-member agencies must open meetings to public unless a specific exemption applies",
+        "Closed sessions require a recorded vote and public announcement",
+        "Agency action is reviewable only by parties within the statutory zone of interests"
+      ],
+      "common_wrong_answers": [
+        "All agency meetings must be public",
+        "Social gatherings are never subject to Sunshine Act",
+        "Agencies may make any rule they believe is in the public interest"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 552b",
+        "Sunshine Act exemptions",
+        "collegial agency",
+        "closed meeting vote",
+        "public notice"
+      ]
+    },
+    {
+      "id": "admin_08_ex_parte",
+      "area": "Administrative Law",
+      "topic": "Ex Parte Contacts",
+      "facts": "During a license-revocation hearing, the agency head received a private email from the investigating officer recommending revocation. The license holder learned of the email after the revocation order issued and challenged it.",
+      "expected_issues": [
+        "ex parte contact",
+        "adjudication",
+        "separation of functions",
+        "due process",
+        "APA § 554"
+      ],
+      "expected_rules": [
+        "Ex parte contacts in adjudications are generally prohibited",
+        "Decision-maker who receives ex parte communication must place it in the record and allow rebuttal",
+        "Separation of functions prohibits investigator from advising decision-maker"
+      ],
+      "common_wrong_answers": [
+        "Ex parte contacts are allowed in any informal proceeding",
+        "The agency head's receipt of a tip is harmless error",
+        "Agencies may make any rule they believe is in the public interest"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 554(d)",
+        "5 U.S.C. § 557(d)",
+        "ex parte contacts",
+        "separation of functions",
+        "adjudication fairness"
+      ]
+    },
+    {
+      "id": "admin_09_ripeness_exhaustion",
+      "area": "Administrative Law",
+      "topic": "Ripeness, Exhaustion, and Finality",
+      "facts": "A company received a draft guidance letter from the EPA suggesting future enforcement if it did not change its emissions process. The company sued immediately, arguing the guidance was a final rule.",
+      "expected_issues": [
+        "ripeness",
+        "final agency action",
+        "exhaustion of administrative remedies",
+        "zone of interests",
+        "judicial review"
+      ],
+      "expected_rules": [
+        "Judicial review under APA requires final agency action",
+        "Ripeness requires fitness for judicial review and hardship to parties",
+        "Parties generally must exhaust administrative remedies before court review"
+      ],
+      "common_wrong_answers": [
+        "A guidance letter is always final agency action",
+        "No pre-enforcement challenge is ever ripe",
+        "Agencies may make any rule they believe is in the public interest"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 704",
+        "5 U.S.C. § 706",
+        "final agency action",
+        "ripeness",
+        "exhaustion doctrine"
+      ]
+    },
+    {
+      "id": "admin_10_ethics",
+      "area": "Administrative Law",
+      "topic": "Agency Ethics / Revolving Door",
+      "facts": "A former EPA enforcement chief left the agency and immediately represented the same polluting company she had previously regulated in a challenge to a rule she had helped draft. An ethics group challenged the representation.",
+      "expected_issues": [
+        "revolving door",
+        "conflict of interest",
+        "post-employment restrictions",
+        "ethics in government",
+        "recusal"
+      ],
+      "expected_rules": [
+        "Federal ethics laws restrict former officials from representing private parties before their former agencies",
+        "Recusal is required when a decision-maker has a personal or financial conflict",
+        "Agency action is reviewable only by parties within the statutory zone of interests"
+      ],
+      "common_wrong_answers": [
+        "Former officials may always represent anyone after leaving",
+        "Only current employees have conflicts of interest",
+        "Agencies may make any rule they believe is in the public interest"
+      ],
+      "ideal_outline_points": [
+        "18 U.S.C. § 207",
+        "conflict of interest",
+        "revolving door",
+        "recusal",
+        "ethics restrictions"
+      ]
+    },
+    {
+      "id": "business_06_agency_authority",
+      "area": "Business Associations",
+      "topic": "Agency Authority",
+      "facts": "Amy, a sales associate at Acme Corp, signed a $2 million supply contract with Beta LLC. Acme's board had authorized Amy to negotiate but capped her authority at $500,000. Beta did not know of the cap.",
+      "expected_issues": [
+        "actual authority",
+        "apparent authority",
+        "ultra vires agent",
+        "principal liability",
+        "agent liability"
+      ],
+      "expected_rules": [
+        "Actual authority is conferred by principal manifestations to agent",
+        "Apparent authority arises from principal manifestations to third parties",
+        "Principal is bound by agent's apparent authority"
+      ],
+      "common_wrong_answers": [
+        "Amy's internal cap defeats Beta's rights",
+        "Agents are never personally liable on contracts",
+        "Shareholders are personally liable for corporate debts"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Third) of Agency § 2.01",
+        "Restatement (Third) of Agency § 2.03",
+        "actual authority",
+        "apparent authority",
+        "ratification"
+      ]
+    },
+    {
+      "id": "business_07_close_corporation",
+      "area": "Business Associations",
+      "topic": "Close Corporations / Oppression",
+      "facts": "Brothers Dan and Ed owned a close corporation equally. Dan fired Ed, stopped dividends, and diverted a corporate contract to a new company Dan secretly formed. Ed sued for oppression.",
+      "expected_issues": [
+        "close corporation",
+        "oppression",
+        "freeze-out",
+        "reasonable expectations",
+        "fiduciary duty",
+        "buy-out remedy"
+      ],
+      "expected_rules": [
+        "Majority shareholders in close corporations owe heightened fiduciary duties",
+        "Oppression may justify judicial dissolution or buy-out at fair value",
+        "Courts examine reasonable expectations formed at investment"
+      ],
+      "common_wrong_answers": [
+        "Majority shareholders may always control dividends",
+        "A buy-out is never available without a deadlock",
+        "Shareholders are personally liable for corporate debts"
+      ],
+      "ideal_outline_points": [
+        "Meinhard v. Salmon",
+        "Donahue v. Rodd Electrotype Co.",
+        "oppression",
+        "reasonable expectations",
+        "buy-out at fair value"
+      ]
+    },
+    {
+      "id": "business_08_merger_appraisal",
+      "area": "Business Associations",
+      "topic": "Mergers & Appraisal Rights",
+      "facts": "Gamma Corp merged into Delta Corp. Gamma minority shareholder Fay objected and demanded appraisal. Delta offered $50 per share. Fay argued the fair value was $80 based on a discounted cash-flow analysis.",
+      "expected_issues": [
+        "appraisal rights",
+        "fair value",
+        "long-form merger",
+        "short-form merger",
+        "perfecting dissent"
+      ],
+      "expected_rules": [
+        "Dissenting shareholders may demand fair value in a merger",
+        "Fair value excludes any merger premium or minority discount",
+        "Shareholder must perfect statutory dissent procedures"
+      ],
+      "common_wrong_answers": [
+        "Appraisal value includes a control premium",
+        "Any unhappy shareholder can get appraisal",
+        "Shareholders are personally liable for corporate debts"
+      ],
+      "ideal_outline_points": [
+        "RMBCA § 13.01",
+        "fair value",
+        "long-form merger",
+        "short-form merger",
+        "perfecting dissent"
+      ]
+    },
+    {
+      "id": "business_09_promoter",
+      "area": "Business Associations",
+      "topic": "Promoter Liability",
+      "facts": "Before his corporation was formed, Henry signed a five-year lease for office space as 'Henry, for NewCo, Inc.' NewCo was never formed. The landlord sued Henry personally for rent.",
+      "expected_issues": [
+        "promoter liability",
+        "pre-incorporation contract",
+        "de facto corporation",
+        "corporation by estoppel",
+        "adoption"
+      ],
+      "expected_rules": [
+        "Promoter is personally liable on pre-incorporation contracts unless the corporation adopts the contract",
+        "De facto corporation and corporation by estoppel may limit liability if good faith",
+        "Fiduciaries owe duties of loyalty and care to the entity"
+      ],
+      "common_wrong_answers": [
+        "The promoter is never liable if he intended to act for the corporation",
+        "A corporation automatically adopts all pre-incorporation contracts",
+        "Shareholders are personally liable for corporate debts"
+      ],
+      "ideal_outline_points": [
+        "promoter liability",
+        "pre-incorporation contract",
+        "adoption by corporation",
+        "de facto corporation",
+        "corporation by estoppel"
+      ]
+    },
+    {
+      "id": "business_10_securities_fraud",
+      "area": "Business Associations",
+      "topic": "Securities Fraud Basics",
+      "facts": "Iota Corp's CEO issued a press release falsely claiming the FDA had approved its new drug. The stock price soared, then crashed when the truth emerged. Investors who bought on the press release sued under Rule 10b-5.",
+      "expected_issues": [
+        "Rule 10b-5",
+        "securities fraud",
+        "material misrepresentation",
+        "scienter",
+        "reliance",
+        "standing"
+      ],
+      "expected_rules": [
+        "Rule 10b-5 prohibits material misstatements or omissions in connection with securities transactions made with scienter",
+        "Plaintiff must show causation and reliance",
+        "Private plaintiffs must be purchasers or sellers"
+      ],
+      "common_wrong_answers": [
+        "Any stock loss supports a 10b-5 claim",
+        "Negligent statements violate Rule 10b-5",
+        "Shareholders are personally liable for corporate debts"
+      ],
+      "ideal_outline_points": [
+        "SEC Rule 10b-5",
+        "material misrepresentation",
+        "scienter",
+        "reliance",
+        "purchase or seller standing"
+      ]
+    },
+    {
+      "id": "family_06_divorce_grounds",
+      "area": "Family Law",
+      "topic": "Divorce Grounds",
+      "facts": "Jen filed for divorce from Ken in a state that retained both fault and no-fault grounds. Ken argued Jen had abandoned the marriage by leaving six months ago and counterclaimed for fault-based divorce on grounds of adultery.",
+      "expected_issues": [
+        "no-fault divorce",
+        "fault grounds",
+        "adultery",
+        "abandonment",
+        "cooling-off period"
+      ],
+      "expected_rules": [
+        "All states allow no-fault divorce",
+        "Fault grounds may affect property distribution or alimony in some jurisdictions",
+        "Fault must be proven by credible evidence"
+      ],
+      "common_wrong_answers": [
+        "Fault-based divorce is no longer available anywhere",
+        "Proof of adultery guarantees a larger property award",
+        "Mothers always receive custody in disputed cases"
+      ],
+      "ideal_outline_points": [
+        "no-fault divorce",
+        "fault grounds",
+        "adultery defense",
+        "abandonment",
+        "irretrievable breakdown"
+      ]
+    },
+    {
+      "id": "family_07_dv_protective_order",
+      "area": "Family Law",
+      "topic": "Domestic Violence Protective Orders",
+      "facts": "Lena sought an ex parte protective order against her former partner Mark after he threatened her with a weapon. The court issued a temporary order and scheduled a full hearing for ten days later. Mark argued he was denied due process.",
+      "expected_issues": [
+        "protective order",
+        "ex parte order",
+        "domestic violence",
+        "due process hearing",
+        "full faith and credit"
+      ],
+      "expected_rules": [
+        "Emergency protective orders may issue ex parte with a prompt full hearing",
+        "Due process requires notice and opportunity to be heard before long-term orders",
+        "Federal law requires full faith and credit for valid protective orders"
+      ],
+      "common_wrong_answers": [
+        "Ex parte orders are unconstitutional per se",
+        "A protective order cannot restrict firearm possession",
+        "Mothers always receive custody in disputed cases"
+      ],
+      "ideal_outline_points": [
+        "domestic violence protective order",
+        "ex parte emergency order",
+        "due process hearing",
+        "full faith and credit",
+        "firearm restrictions"
+      ]
+    },
+    {
+      "id": "family_08_termination_rights",
+      "area": "Family Law",
+      "topic": "Termination of Parental Rights",
+      "facts": "The state petitioned to terminate Nora's parental rights after repeated findings of severe neglect and abandonment over two years. Nora argued she had recently completed a parenting class and should keep her rights.",
+      "expected_issues": [
+        "termination of parental rights",
+        "clear and convincing evidence",
+        "best interests of the child",
+        "abandonment",
+        "reunification efforts"
+      ],
+      "expected_rules": [
+        "Termination of parental rights requires clear and convincing evidence",
+        "Court must find termination is in the child's best interests",
+        "States must make reasonable efforts toward reunification in most cases"
+      ],
+      "common_wrong_answers": [
+        "Termination requires proof beyond a reasonable doubt",
+        "A single parenting class defeats a termination petition",
+        "Mothers always receive custody in disputed cases"
+      ],
+      "ideal_outline_points": [
+        "Santosky v. Kramer",
+        "clear and convincing standard",
+        "best interests of the child",
+        "reasonable efforts",
+        "termination grounds"
+      ]
+    },
+    {
+      "id": "family_09_surrogacy",
+      "area": "Family Law",
+      "topic": "Surrogacy / Assisted Reproduction",
+      "facts": "Olive agreed to be a gestational surrogate for Paul and his husband. The embryo was created from Paul's sperm and a donor egg. After birth, Olive refused to surrender the child, claiming a biological connection.",
+      "expected_issues": [
+        "surrogacy",
+        "gestational surrogacy",
+        "parentage",
+        "assisted reproduction",
+        "intended parents",
+        "best interests"
+      ],
+      "expected_rules": [
+        "Gestational surrogacy statutes may recognize intended parents as legal parents",
+        "Absent a statute, courts apply contract and intent principles with best-interests review",
+        "Genetic connection alone does not determine parentage"
+      ],
+      "common_wrong_answers": [
+        "The surrogate is always the legal mother",
+        "A surrogacy contract is unenforceable everywhere",
+        "Mothers always receive custody in disputed cases"
+      ],
+      "ideal_outline_points": [
+        "gestational surrogacy",
+        "Uniform Parentage Act",
+        "intended parent",
+        "assisted reproduction",
+        "best interests of the child"
+      ]
+    },
+    {
+      "id": "family_10_jurisdiction",
+      "area": "Family Law",
+      "topic": "Interstate Jurisdiction / UCCJEA",
+      "facts": "Quinn and Rachel divorced in State X, which awarded Quinn custody of their child. Six months later, Rachel moved to State Y and immediately filed to modify custody, claiming the child was now happier in State Y.",
+      "expected_issues": [
+        "UCCJEA",
+        "home state",
+        "continuing jurisdiction",
+        "modification",
+        "emergency jurisdiction"
+      ],
+      "expected_rules": [
+        "UCCJEA gives continuing jurisdiction to the state that issued the original custody order",
+        "Home state is where the child lived for at least six consecutive months before filing",
+        "Modification generally requires changed circumstances and best interests"
+      ],
+      "common_wrong_answers": [
+        "The new state automatically has jurisdiction after the child moves",
+        "UCCJEA only applies to initial custody orders",
+        "Mothers always receive custody in disputed cases"
+      ],
+      "ideal_outline_points": [
+        "UCCJEA § 202",
+        "UCCJEA § 203",
+        "home state",
+        "continuing jurisdiction",
+        "modification of custody"
+      ]
+    },
+    {
+      "id": "profresp_06_competence",
+      "area": "Professional Responsibility",
+      "topic": "Competence",
+      "facts": "Attorney Sam took a complex patent infringement case even though he had never handled intellectual property matters. He missed a filing deadline, failed to conduct prior-art research, and the client's patent was invalidated.",
+      "expected_issues": [
+        "competence",
+        "Rule 1.1",
+        "diligence",
+        "malpractice",
+        "withdrawal"
+      ],
+      "expected_rules": [
+        "Lawyer must provide competent representation requiring legal knowledge, skill, thoroughness, and preparation",
+        "Competence may require association with a lawyer of established competence in the field",
+        "Failure to meet deadlines may violate diligence and competence"
+      ],
+      "common_wrong_answers": [
+        "A lawyer may take any case as long as the client consents",
+        "Competence is satisfied by good intentions",
+        "A lawyer must do whatever the client requests"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 1.1",
+        "competence",
+        "diligence Rule 1.3",
+        "associating competent counsel",
+        "malpractice"
+      ]
+    },
+    {
+      "id": "profresp_07_scope_representation",
+      "area": "Professional Responsibility",
+      "topic": "Scope of Representation",
+      "facts": "Client Tina wanted to settle a personal injury case quickly. Her lawyer, Uri, believed a trial would yield more and refused to present the settlement offer, telling Tina the decision was his as the legal expert.",
+      "expected_issues": [
+        "scope of representation",
+        "client autonomy",
+        "Rule 1.2",
+        "settlement authority",
+        "communication"
+      ],
+      "expected_rules": [
+        "Lawyer must abide by client's decisions concerning objectives of representation",
+        "Lawyer shall consult with client about means and explain matters reasonably necessary to permit informed decisions",
+        "Settlement is a client objective decision"
+      ],
+      "common_wrong_answers": [
+        "Lawyers decide all strategic questions",
+        "A client cannot insist on a settlement",
+        "A lawyer must do whatever the client requests"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 1.2",
+        "ABA Model Rule 1.4",
+        "client objectives",
+        "settlement authority",
+        "informed consent"
+      ]
+    },
+    {
+      "id": "profresp_08_reporting_misconduct",
+      "area": "Professional Responsibility",
+      "topic": "Reporting Misconduct",
+      "facts": "Associate Violet discovered that the managing partner had been billing clients for hours never worked and had misappropriated client settlement funds. Violet reported the conduct to the bar after the firm refused to act. The partner retaliated by firing her.",
+      "expected_issues": [
+        "reporting misconduct",
+        "Rule 8.3",
+        "confidentiality exception",
+        "retaliation",
+        "client funds"
+      ],
+      "expected_rules": [
+        "Lawyer who knows of another lawyer's serious misconduct raising substantial questions as to fitness must report it",
+        "Reporting is limited by confidentiality unless disclosure is permitted by Rule 1.6",
+        "Retaliation for reporting misconduct is prohibited"
+      ],
+      "common_wrong_answers": [
+        "A lawyer must report every ethical violation",
+        "Confidentiality always bars reporting another lawyer",
+        "A lawyer must do whatever the client requests"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 8.3",
+        "ABA Model Rule 1.6 exceptions",
+        "reporting serious misconduct",
+        "client funds",
+        "retaliation"
+      ]
+    },
+    {
+      "id": "profresp_09_unauthorized_practice",
+      "area": "Professional Responsibility",
+      "topic": "Unauthorized Practice of Law",
+      "facts": "Legal-tech startup hired non-lawyer assistants to draft wills and represent clients in landlord-tenant mediations using software templates. The state bar investigated for unauthorized practice of law.",
+      "expected_issues": [
+        "unauthorized practice of law",
+        "Rule 5.5",
+        "lawyer supervision",
+        "document preparation",
+        "UPL by technology"
+      ],
+      "expected_rules": [
+        "Only licensed lawyers may practice law",
+        "Lawyers may not assist non-lawyers in unauthorized practice",
+        "Document preparation by non-lawyers may be permitted in limited, supervised contexts"
+      ],
+      "common_wrong_answers": [
+        "Software-generated legal documents are always UPL",
+        "Non-lawyers may represent clients in any mediation",
+        "A lawyer must do whatever the client requests"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 5.5",
+        "unauthorized practice of law",
+        "lawyer supervision",
+        "limited scope representation",
+        "document assembly"
+      ]
+    },
+    {
+      "id": "profresp_10_malpractice",
+      "area": "Professional Responsibility",
+      "topic": "Malpractice vs. Discipline",
+      "facts": "Attorney Will missed the statute of limitations on a meritorious employment discrimination claim. The client sued for malpractice. The bar also initiated a disciplinary complaint based on the same missed deadline.",
+      "expected_issues": [
+        "malpractice",
+        "professional discipline",
+        "negligence",
+        "statute of limitations",
+        "damages",
+        "fitness to practice"
+      ],
+      "expected_rules": [
+        "Malpractice is a civil claim requiring duty, breach, causation, and damages",
+        "Discipline is a public regulatory action concerning fitness to practice",
+        "Same conduct can give rise to both civil liability and discipline"
+      ],
+      "common_wrong_answers": [
+        "Malpractice and discipline are the same proceeding",
+        "A single missed deadline always results in disbarment",
+        "A lawyer must do whatever the client requests"
+      ],
+      "ideal_outline_points": [
+        "malpractice elements",
+        "professional discipline",
+        "ABA Model Rule 8.4",
+        "statute of limitations",
+        "fitness to practice"
+      ]
+    },
+    {
+      "id": "contracts_11_capacity",
+      "area": "Contracts",
+      "topic": "Contractual Capacity / Minors",
+      "facts": "Alice, age 17, signed a two-year lease on an apartment near State University. After living there for three months, she turned 18, then immediately emailed the landlord: 'I disaffirm the lease because I was a minor when I signed.' The landlord sued for the remaining rent.",
+      "expected_issues": [
+        "Was Alice's contract voidable due to minority?",
+        "Did Alice effectively disaffirm after reaching majority?",
+        "Can the landlord recover reasonable value of use?",
+        "Did Alice ratify by continuing to occupy after turning 18?"
+      ],
+      "expected_rules": [
+        "Minors can disaffirm most contracts",
+        "Disaffirmance must be timely and unequivocal",
+        "Ratification after majority terminates the power to disaffirm",
+        "A minor may be liable for the reasonable value of necessaries"
+      ],
+      "common_wrong_answers": [
+        "Contracts with minors are automatically void",
+        "A minor can disaffirm at any time regardless of age",
+        "The landlord can collect full rent as damages"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 14",
+        "Disaffirmance by minor",
+        "Ratification upon reaching majority",
+        "Necessaries doctrine"
+      ]
+    },
+    {
+      "id": "contracts_12_conditions",
+      "area": "Contracts",
+      "topic": "Conditions Precedent / Concurrent",
+      "facts": "Builder Bob agreed to construct a custom deck for homeowner Carol for $8,000, payment due 'upon completion to Carol's satisfaction.' Bob finished the deck. Carol inspected it and said the stain color was wrong, then refused to pay. Bob sued for the contract price.",
+      "expected_issues": [
+        "Was 'satisfaction' an express condition precedent?",
+        "Is the condition a personal satisfaction or reasonable person standard?",
+        "Did Carol honestly or reasonably withhold approval?",
+        "Is Bob entitled to the contract price or restitution?"
+      ],
+      "expected_rules": [
+        "Express condition precedent must occur before duty to perform arises",
+        "Personal satisfaction standard applies to matters of personal taste",
+        "Reasonable person standard applies to mechanical fitness, utility, or marketability",
+        "If condition is wrongfully prevented, it may be excused by constructive condition"
+      ],
+      "common_wrong_answers": [
+        "Any dissatisfaction excuses payment",
+        "The condition is automatically satisfied by substantial completion",
+        "Builder always gets full price if work is done"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Contracts § 225",
+        "Condition precedent vs. promise",
+        "Jacob & Youngs v. Kent aesthetic vs. mechanical satisfaction",
+        "Prevention doctrine"
+      ]
+    },
+    {
+      "id": "torts_11_misrepresentation",
+      "area": "Torts",
+      "topic": "Misrepresentation / Fraudulent Concealment",
+      "facts": "Dana sold her used car to Erik for $12,000. Dana knew the car had been submerged in a flood and had replaced the airbag module to hide warning lights. She said nothing about the flood. Two weeks later, the engine failed and the airbag did not deploy in a minor collision. Erik sued Dana.",
+      "expected_issues": [
+        "Did Dana make a material misrepresentation?",
+        "Was the silence about the flood a fraudulent concealment?",
+        "Did Dana have a duty to disclose known latent defects?",
+        "Can Erik recover damages for the engine and personal injury?"
+      ],
+      "expected_rules": [
+        "Fraudulent misrepresentation requires false representation, scienter, intent to induce reliance, justifiable reliance, and damages",
+        "Concealment of material facts can be misrepresentation where duty to speak exists",
+        "Seller of real or personal property has duty to disclose known latent material defects not discoverable by ordinary inspection",
+        "Proximate cause connects misrepresentation to damages"
+      ],
+      "common_wrong_answers": [
+        "Caveat emptor means no liability for silence",
+        "Any nondisclosure is fraud",
+        "Buyer must always discover defects through inspection"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts § 525",
+        "Fraudulent misrepresentation elements",
+        "Active concealment vs. nondisclosure",
+        "Duty to disclose latent defects"
+      ]
+    },
+    {
+      "id": "torts_12_abnormally_dangerous",
+      "area": "Torts",
+      "topic": "Abnormally Dangerous Activities / Rylands",
+      "facts": "Blasting Co. conducted a controlled dynamite explosion at a quarry on its own land. A rock fragment flew over a highway and shattered the windshield of a passing driver, injuring her. Blasting Co. followed every state safety regulation and used industry-standard precautions. The driver sued.",
+      "expected_issues": [
+        "Is blasting an abnormally dangerous activity?",
+        "Is strict liability appropriate even without negligence?",
+        "Does compliance with regulations negate strict liability?",
+        "Was the injury within the scope of the risk of blasting?"
+      ],
+      "expected_rules": [
+        "Abnormally dangerous activities impose strict liability regardless of fault",
+        "Factors include high degree of risk, likelihood of great harm, inability to eliminate risk by reasonable care, extent to which activity is not a matter of common usage, and value to the community",
+        "Compliance with statutes or regulations is not a complete defense to strict liability",
+        "Liability extends to harms that are the kind of consequence that makes the activity abnormally dangerous"
+      ],
+      "common_wrong_answers": [
+        "No negligence means no liability",
+        "Compliance with safety regs is a full defense",
+        "Only trespassers can recover"
+      ],
+      "ideal_outline_points": [
+        "Restatement (Second) of Torts §§ 519-520",
+        "Rylands v. Fletcher strict liability",
+        "Abnormally dangerous factors",
+        "Regulatory compliance not a defense"
+      ]
+    },
+    {
+      "id": "conlaw_11_dormant_commerce",
+      "area": "Constitutional Law",
+      "topic": "Dormant Commerce Clause",
+      "facts": "The State of Franklin passed a law requiring all milk sold in the state to be processed and bottled inside Franklin. Milk producers in neighboring states challenged the law, arguing it protected local dairies and raised their costs.",
+      "expected_issues": [
+        "Does the law discriminate against out-of-state commerce?",
+        "If discriminatory, can the state show it furthers a legitimate local purpose unavailable through less discriminatory means?",
+        "If nondiscriminatory, does it impose an undue burden on interstate commerce?",
+        "Does Pike balancing apply?"
+      ],
+      "expected_rules": [
+        "Dormant Commerce Clause limits state regulation of interstate commerce",
+        "Discriminatory laws are virtually per se invalid unless necessary to achieve legitimate local purpose with no nondiscriminatory alternative",
+        "Nondiscriminatory laws are upheld unless burden on interstate commerce clearly exceeds local benefits (Pike v. Bruce Church)",
+        "Market-participant doctrine is a limited exception"
+      ],
+      "common_wrong_answers": [
+        "States can regulate any commerce inside their borders",
+        "Any health justification automatically wins",
+        "Only Congress can challenge state laws"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. art. I, § 8, cl. 3 Commerce Clause",
+        "Dormant Commerce Clause",
+        "Pike v. Bruce Church balancing",
+        "Maine v. Taylor narrowly tailored exception"
+      ]
+    },
+    {
+      "id": "conlaw_12_enumerated_powers",
+      "area": "Constitutional Law",
+      "topic": "Taxing and Spending / Necessary and Proper",
+      "facts": "Congress passed a statute conditioning 5% of federal highway funds on a state's adoption of a uniform drunk-driving blood-alcohol limit. State of Grove refused to adopt the limit and sued the U.S. Department of Transportation, claiming Congress was coercing states.",
+      "expected_issues": [
+        "Does Congress have authority under the Spending Clause?",
+        "Is the condition unambiguous and related to the federal interest?",
+        "Does the condition coerce states in violation of federalism?",
+        "Does the Necessary and Proper Clause support the statute?"
+      ],
+      "expected_rules": [
+        "Congress may spend for the general welfare and attach conditions under South Dakota v. Dole",
+        "Conditions must be unambiguous, germane to the federal interest, not independently barred, and not coerce states",
+        "A condition is coercive if it is a 'gun to the head' (NFIB v. Sebelius)",
+        "Necessary and Proper Clause supports means rationally related to enumerated powers"
+      ],
+      "common_wrong_answers": [
+        "Any federal funding condition is coercion",
+        "Spending power is unlimited",
+        "States must accept any condition to receive funds"
+      ],
+      "ideal_outline_points": [
+        "U.S. Const. art. I, § 8 Spending Clause",
+        "South Dakota v. Dole five-part test",
+        "NFIB v. Sebelius anti-coercion principle",
+        "McCulloch v. Maryland Necessary and Proper Clause"
+      ]
+    },
+    {
+      "id": "crimlaw_11_burglary_larceny",
+      "area": "Criminal Law",
+      "topic": "Burglary / Larceny / Theft Merge",
+      "facts": "Paul broke into a closed hardware store after midnight by smashing a window. Once inside, he took $400 from the cash register and a set of power tools worth $300. He was apprehended before leaving the building. Paul is charged with burglary and larceny.",
+      "expected_issues": [
+        "Did Paul commit common-law burglary?",
+        "Was the breaking and entering at nighttime sufficient?",
+        "Did the taking and carrying away satisfy larceny?",
+        "Does merger or lesser-included offense doctrine apply?"
+      ],
+      "expected_rules": [
+        "Common-law burglary is breaking and entering the dwelling of another at nighttime with intent to commit a felony therein",
+        "Modern statutes broaden the place, time, and felony requirement",
+        "Larceny requires trespassory taking and carrying away of personal property of another with intent to permanently deprive",
+        "A defendant can be convicted of both burglary and theft if the elements do not fully merge"
+      ],
+      "common_wrong_answers": [
+        "Theft merges into burglary so only one crime",
+        "Breaking requires actual force",
+        "Larceny requires permanent deprivation only"
+      ],
+      "ideal_outline_points": [
+        "Common-law burglary elements",
+        "MPC theft consolidation",
+        "Larceny by trespassory taking",
+        "Merger doctrine"
+      ]
+    },
+    {
+      "id": "crimlaw_12_involuntary_manslaughter",
+      "area": "Criminal Law",
+      "topic": "Involuntary Manslaughter / Criminal Negligence",
+      "facts": "Dr. Hart performed a routine surgery while extremely intoxicated. She nicked an artery and failed to notice significant blood loss for several minutes. The patient died. The state charged Dr. Hart with involuntary manslaughter.",
+      "expected_issues": [
+        "Is involuntary manslaughter the appropriate charge?",
+        "Did Dr. Hart act with criminal negligence or recklessness?",
+        "Does extreme intoxication support a mens rea substitute?",
+        "Is this a lawful-act manslaughter or misdemeanor-manslaughter case?"
+      ],
+      "expected_rules": [
+        "Involuntary manslaughter is an unintentional killing caused by criminal negligence or during commission of a misdemeanor or non-felonious unlawful act",
+        "Criminal negligence requires a gross deviation from the standard of care a reasonable person would observe",
+        "Recklessness requires conscious disregard of a substantial and unjustifiable risk",
+        "Some jurisdictions treat voluntary intoxication as no defense to crimes requiring recklessness or negligence"
+      ],
+      "common_wrong_answers": [
+        "Any accidental death is involuntary manslaughter",
+        "Intoxication is always a defense",
+        "Malice is required for manslaughter"
+      ],
+      "ideal_outline_points": [
+        "Involuntary manslaughter elements",
+        "Criminal negligence standard",
+        "Unlawful-act/misdemeanor-manslaughter rule",
+        "Voluntary intoxication no defense to general intent crimes"
+      ]
+    },
+    {
+      "id": "crim_11_probable_cause",
+      "area": "Criminal Procedure",
+      "topic": "Probable Cause / Informants",
+      "facts": "Officer Lee applied for a warrant to search Dana's apartment for drugs. The affidavit relied entirely on a confidential informant who said Dana sold heroin there three days earlier. The informant had provided reliable tips in two prior cases but also had two recent convictions for drug possession. The magistrate issued the warrant, and officers found a small amount of heroin.",
+      "expected_issues": [
+        "Was the warrant supported by probable cause?",
+        "Is the informant's tip reliable under the totality of the circumstances?",
+        "Does the informant's criminal history undermine reliability?",
+        "If probable cause was lacking, does the good-faith exception apply?"
+      ],
+      "expected_rules": [
+        "Probable cause exists when there is a fair probability contraband or evidence will be found in the place to be searched",
+        "Informant tips are evaluated under totality: basis of knowledge and veracity/credibility/reliability (Illinois v. Gates)",
+        "Corroborated tips carry more weight",
+        "Good-faith exception may save evidence if officers reasonably relied on a facially valid warrant"
+      ],
+      "common_wrong_answers": [
+        "Informants can never establish probable cause",
+        "Any prior reliability makes the tip sufficient",
+        "Magistrate approval always validates the warrant"
+      ],
+      "ideal_outline_points": [
+        "Fourth Amendment probable cause",
+        "Illinois v. Gates totality-of-circumstances test",
+        "Aguilar-Spinelli factors (basis of knowledge and reliability)",
+        "United States v. Leon good-faith exception"
+      ]
+    },
+    {
+      "id": "crim_12_lineup_id",
+      "area": "Criminal Procedure",
+      "topic": "Lineups / Due Process ID",
+      "facts": "After a convenience-store robbery, police showed the clerk a six-person photo lineup. Only one photo matched the robber's description; the others were much older and of different races. The clerk pointed to the matching photo. Police arrested that suspect, who later moved to suppress the identification.",
+      "expected_issues": [
+        "Was the lineup unnecessarily suggestive?",
+        "Did the suggestive procedure create a substantial likelihood of misidentification?",
+        "Is a pretrial photo lineup subject to due process scrutiny?",
+        "Does the Fifth or Sixth Amendment apply before formal charges?"
+      ],
+      "expected_rules": [
+        "Pretrial identifications are evaluated under due process for suggestiveness and reliability (Manson v. Brathwaite)",
+        "Procedure must not be unnecessarily suggestive",
+        "Even if suggestive, identification is admissible if reliable under totality of circumstances",
+        "Fifth Amendment privilege against self-incrimination does not apply to lineup appearance; Sixth Amendment right to counsel attaches after formal charges"
+      ],
+      "common_wrong_answers": [
+        "Photo lineups always require counsel",
+        "Any lineup with one matching person is per se invalid",
+        "Suggestiveness alone suppresses the ID"
+      ],
+      "ideal_outline_points": [
+        "Manson v. Brathwaite two-step test",
+        "Biggers reliability factors",
+        "Kirby v. Illinois Sixth Amendment timing",
+        "United States v. Wade post-indictment lineup right to counsel"
+      ]
+    },
+    {
+      "id": "property_11_quiet_title",
+      "area": "Property",
+      "topic": "Quitclaim Deed / Title Defect",
+      "facts": "Sam signed a quitclaim deed conveying 'whatever interest I may have' in a lake cabin to Tina. Later, a title search revealed that Sam's father had reserved a life estate and Sam only owned a remainder. Tina sued Sam for breach of covenant of title.",
+      "expected_issues": [
+        "What interest did Sam transfer by quitclaim deed?",
+        "Is a quitclaim deed a warranty deed?",
+        "Did Sam breach a covenant of seisin or right to convey?",
+        "What remedy is available to Tina?"
+      ],
+      "expected_rules": [
+        "A quitclaim deed conveys whatever grantor owns, with no covenants of title or warranty",
+        "Quitclaim deeds do not include covenant of seisin, right to convey, against encumbrances, quiet enjoyment, or further assurances",
+        "Grantee takes subject to prior interests of which grantor had notice or which the deed describes",
+        "Remedy for breach of warranty deed is damages; quitclaim grantee generally has no contractual remedy"
+      ],
+      "common_wrong_answers": [
+        "Quitclaim deed guarantees clear title",
+        "Grantor is liable for any title defect",
+        "Life estate prevents any transfer"
+      ],
+      "ideal_outline_points": [
+        "Quitclaim deed vs. warranty deed",
+        "Present covenants: seisin, right to convey, against encumbrances",
+        "Future covenants: quiet enjoyment, warranty, further assurances",
+        "Merger doctrine upon closing"
+      ]
+    },
+    {
+      "id": "property_12_subdivision_covenant",
+      "area": "Property",
+      "topic": "Subdivision Covenants / Equitable Servitudes",
+      "facts": "Subdivision Oak Hills has a recorded declaration requiring all lots to be single-family residences. Buyer Bob purchased Lot 7 with actual knowledge of the declaration. Bob then began construction of a four-unit apartment building. The homeowners association sued to enjoin the construction.",
+      "expected_issues": [
+        "Is the single-family restriction a valid real covenant or equitable servitude?",
+        "Is the covenant enforceable against Bob as a subsequent purchaser?",
+        "Did the association have standing to enforce?",
+        "Is injunctive relief appropriate?"
+      ],
+      "expected_rules": [
+        "Real covenants require writing, intent, touch and concern, privity, and notice",
+        "Equitable servitudes require writing, intent, touch and concern, and notice; privity is not required for injunctive enforcement",
+        "Common plan or general scheme can bind all lots in a subdivision",
+        "Actual, record, or inquiry notice suffices against subsequent purchasers"
+      ],
+      "common_wrong_answers": [
+        "Only original parties can enforce covenants",
+        "Covenants are automatically terminated after a set time",
+        "Bob can build because he owns the lot"
+      ],
+      "ideal_outline_points": [
+        "Equitable servitude requirements",
+        "Sanborn v. McLean common-plan doctrine",
+        "Tulk v. Moxhay touch and concern",
+        "Inquiry notice from common scheme"
+      ]
+    },
+    {
+      "id": "civpro_11_sanctions",
+      "area": "Civil Procedure",
+      "topic": "Rule 11 Sanctions / Pleading Standards",
+      "facts": "Plaintiff Patty filed a complaint alleging Defendant Dan fraudulently sold her defective widgets. The complaint contained no specific facts about when, where, or how the fraud occurred and cited no documents. Dan moved to dismiss under Rule 12(b)(6) and for Rule 11 sanctions, stating Patty's lawyer had filed the complaint after only a five-minute phone call with Patty.",
+      "expected_issues": [
+        "Does the complaint meet Iqbal/Twombly plausibility?",
+        "Can Rule 11 sanctions be imposed for a legally or factually baseless claim?",
+        "What is the safe-harbor procedure under Rule 11(c)(2)?",
+        "Does fraud require particularized pleading under Rule 9(b)?"
+      ],
+      "expected_rules": [
+        "Rule 8(a) requires a short and plain statement showing pleader is entitled to relief",
+        "Twombly/Iqbal requires plausible, non-conclusory factual allegations",
+        "Rule 9(b) requires fraud to be pleaded with particularity as to time, place, and contents of misrepresentation",
+        "Rule 11 sanctions require objective unreasonableness; safe-harbor notice before filing motion"
+      ],
+      "common_wrong_answers": [
+        "Any unsupported claim is sanctionable immediately",
+        "Rule 11 applies only to bad-faith filings",
+        "No factual detail is needed for fraud"
+      ],
+      "ideal_outline_points": [
+        "FRCP 8(a)(2) notice pleading",
+        "Bell Atlantic v. Twombly plausibility",
+        "Ashcroft v. Iqbal two-pronged approach",
+        "FRCP 11(c)(2) safe harbor"
+      ]
+    },
+    {
+      "id": "civpro_12_removal",
+      "area": "Civil Procedure",
+      "topic": "Removal / Supplemental Jurisdiction",
+      "facts": "Alice, a citizen of State A, sued Bob, a citizen of State B, in State A court for breach of contract for $55,000. Bob timely removed the case to federal court under 28 U.S.C. § 1441. Alice then amended her complaint to add a state-law consumer-protection claim seeking $15,000 against Bob.",
+      "expected_issues": [
+        "Was Bob's removal proper based on diversity and amount in controversy?",
+        "Does the added state-law claim destroy removal jurisdiction?",
+        "Can the federal court exercise supplemental jurisdiction over the new claim?",
+        "Must the court remand if supplemental jurisdiction is declined?"
+      ],
+      "expected_rules": [
+        "Removal is available only if the federal district court could have exercised original jurisdiction over the action",
+        "28 U.S.C. § 1332 requires complete diversity and amount in controversy exceeding $75,000",
+        "Section 1367 supplemental jurisdiction generally extends to state claims that form part of the same case or controversy",
+        "Court may decline supplemental jurisdiction over state claims added after removal under § 1367(c)"
+      ],
+      "common_wrong_answers": [
+        "Any state claim can be added after removal",
+        "Removal is automatic upon defendant's request",
+        "Federal court must keep all added claims"
+      ],
+      "ideal_outline_points": [
+        "28 U.S.C. § 1441 removal",
+        "§ 1332 diversity jurisdiction",
+        "§ 1367 supplemental jurisdiction",
+        "Exxon Mobil v. Allapattah § 1367(b) limitations"
+      ]
+    },
+    {
+      "id": "evidence_11_present_sense",
+      "area": "Evidence",
+      "topic": "Present Sense Impression / Excited Utterance",
+      "facts": "During a warehouse accident, employee Ed saw a pallet fall near coworker Fay. Ed immediately yelled, 'The forklift operator wasn't watching!' Two minutes later, Fay, still shaking, told a supervisor, 'I think the brakes failed on the forklift.' The forklift operator's negligence is at issue.",
+      "expected_issues": [
+        "Is Ed's statement a present sense impression under FRE 803(1)?",
+        "Is Fay's statement an excited utterance under FRE 803(2)?",
+        "Are either statements opinions and therefore excluded?",
+        "Do confrontation-clause concerns apply in this civil case?"
+      ],
+      "expected_rules": [
+        "FRE 803(1) present sense impression: statement describing event made while perceiving it or immediately thereafter",
+        "FRE 803(2) excited utterance: statement relating to startling event made while under stress of excitement caused by event",
+        "Both exceptions allow opinion-like statements if rationally based on perception",
+        "Confrontation Clause applies to criminal hearsay; not directly applicable in civil cases"
+      ],
+      "common_wrong_answers": [
+        "All out-of-court statements are hearsay",
+        "Opinions can never be present sense impressions",
+        "Excited utterance requires the declarant to be injured"
+      ],
+      "ideal_outline_points": [
+        "FRE 801 hearsay definition",
+        "FRE 803(1) present sense impression",
+        "FRE 803(2) excited utterance",
+        "FRE 602 personal knowledge"
+      ]
+    },
+    {
+      "id": "evidence_12_business_records",
+      "area": "Evidence",
+      "topic": "Business Records Exception",
+      "facts": "A plaintiff sued a trucking company after a crash. The plaintiff offered a computer-generated log showing the driver's hours of service for the week of the crash. The log was created automatically from GPS and electronic logging device data. The company objected, arguing the log is hearsay.",
+      "expected_issues": [
+        "Is the log hearsay?",
+        "Does the business records exception apply under FRE 803(6)?",
+        "Is the log a regularly conducted activity?",
+        "Can a machine-generated record satisfy the foundation requirements?"
+      ],
+      "expected_rules": [
+        "FRE 803(6) business records exception covers records of regularly conducted activity made at or near time by someone with knowledge, kept in course of regularly conducted activity, and making was regular practice",
+        "Computer-generated records may qualify if produced by a reliable automated process used in regular business activity",
+        "Trustworthiness and foundation requirements must be shown",
+        "Opposing party may challenge reliability"
+      ],
+      "common_wrong_answers": [
+        "Machine records can never be business records",
+        "A custodian must testify for every record",
+        "Hearsay automatically excludes all logs"
+      ],
+      "ideal_outline_points": [
+        "FRE 803(6) business records exception",
+        "United States v. Catabran computer-generated records",
+        "Foundation testimony under FRE 902(11)",
+        "Trustworthiness requirement"
+      ]
+    },
+    {
+      "id": "admin_11_venue_review",
+      "area": "Administrative Law",
+      "topic": "Reviewability / Record on Review / Venue",
+      "facts": "The Federal Energy Agency denied a permit to SolarCo after a full evidentiary hearing. SolarCo wanted to challenge the denial in federal district court in its home state rather than filing in the D.C. Circuit. The Agency argued the Organic Act requires exclusive review in the D.C. Circuit.",
+      "expected_issues": [
+        "Is the agency action reviewable at all?",
+        "Is review precluded by statutory venue provision?",
+        "Does the record on review include only the administrative record?",
+        "Can SolarCo introduce new evidence in court?"
+      ],
+      "expected_rules": [
+        "Agency action is reviewable unless statutes preclude review or action is committed to agency discretion by law (5 U.S.C. § 701)",
+        "Statutes may channel review to a particular circuit or court",
+        "Review is usually on the whole administrative record under § 706",
+        "New evidence is generally not allowed unless good cause and interest of justice"
+      ],
+      "common_wrong_answers": [
+        "Agency decisions are always unreviewable",
+        "Parties can always introduce new evidence",
+        "Venue is always in the plaintiff's home district"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 701 reviewability",
+        "§ 706 scope of review",
+        "Overton Park record on review",
+        "Abbott Laboratories venue for pre-enforcement review"
+      ]
+    },
+    {
+      "id": "admin_12_remedies",
+      "area": "Administrative Law",
+      "topic": "Agency Remedies / Set Aside / Remand",
+      "facts": "The National Labor Board found that a employer had unlawfully terminated a union organizer. The Board ordered reinstatement with back pay and a cease-and-desist order. The employer challenged the remedy as beyond the Board's statutory authority because the Organic Act only authorizes back pay, not reinstatement.",
+      "expected_issues": [
+        "Is the remedy authorized by the agency's organic statute?",
+        "Does the APA allow courts to set aside agency action not in accordance with law?",
+        "If the remedy is unlawful, should the entire order be set aside or only the remedy?",
+        "What standard of review applies to the remedy?"
+      ],
+      "expected_rules": [
+        "Agencies have only those powers Congress confers in the organic statute",
+        "5 U.S.C. § 706(2)(A) authorizes courts to hold agency action unlawful and set it aside if arbitrary, capricious, or not in accordance with law",
+        "Invalid agency action may be severed if the lawful portion is independent and the statute's purposes are not defeated",
+        "Remedy review is typically arbitrary-and-capricious or abuse-of-discretion"
+      ],
+      "common_wrong_answers": [
+        "Courts can rewrite agency remedies",
+        "All agency orders are void if one part is unlawful",
+        "APA review always uses de novo standard"
+      ],
+      "ideal_outline_points": [
+        "5 U.S.C. § 706(2)(A) arbitrary and capricious / not in accordance with law",
+        "NLRB v. Bell Aerospace statutory authority",
+        "Severability of agency orders",
+        "Chevron step zero / agency power delegation"
+      ]
+    },
+    {
+      "id": "business_11_insider_trading",
+      "area": "Business Associations",
+      "topic": "Insider Trading / Rule 10b-5",
+      "facts": "Diana, a vice president at PharmaCo, learned in a board meeting that the FDA would reject the company's flagship drug. Before the news became public, she sold her entire PharmaCo stock at $80 per share. The next day, after the FDA announcement, the stock fell to $25. The SEC charged Diana with insider trading.",
+      "expected_issues": [
+        "Was Diana a corporate insider with a duty?",
+        "Did she trade on material nonpublic information?",
+        "Did she breach a duty of trust and confidence?",
+        "Is there a tippee liability issue?"
+      ],
+      "expected_rules": [
+        "Classical insider trading under Rule 10b-5 requires purchase or sale of security while in possession of material nonpublic information in breach of fiduciary duty",
+        "Materiality: information a reasonable investor would consider important to investment decision (Basic Inc. v. Levinson)",
+        "Duty can arise from classical insider relationship or misappropriation",
+        "Tippee liability requires tipper breach for personal benefit and tippee knowledge"
+      ],
+      "common_wrong_answers": [
+        "Any trading on nonpublic information is illegal",
+        "Insider trading requires proof of specific intent to deceive",
+        "Only officers can be insiders"
+      ],
+      "ideal_outline_points": [
+        "SEC Rule 10b-5",
+        "Chiarella v. United States duty to disclose",
+        "Dirks v. SEC tippee liability",
+        "Basic v. Levinson materiality"
+      ]
+    },
+    {
+      "id": "business_12_fiduciary_duty_ope",
+      "area": "Business Associations",
+      "topic": "Duty of Care / Business Judgment Rule",
+      "facts": "Directors of TechCo approved a $50 million acquisition of StartupX based on a one-page verbal summary from the CEO. They did not review financial statements or obtain an independent valuation. The acquisition failed within a year, and TechCo sued the directors for breach of fiduciary duty.",
+      "expected_issues": [
+        "Did the directors breach the duty of care?",
+        "Does the business judgment rule protect them?",
+        "Was there gross negligence or lack of informed decisionmaking?",
+        "Can shareholders recover damages?"
+      ],
+      "expected_rules": [
+        "Directors owe duties of care and loyalty to the corporation",
+        "Business judgment rule presumes directors act on informed basis, in good faith, and in honest belief action is in corporation's best interest",
+        "Gross negligence in failing to inform oneself rebutts the business judgment rule (Smith v. Van Gorkom)",
+        "Damages require causation between breach and loss"
+      ],
+      "common_wrong_answers": [
+        "Directors are personally liable for any bad business decision",
+        "Business judgment rule is absolute",
+        "One-page summary is always adequate"
+      ],
+      "ideal_outline_points": [
+        "Delaware duty of care",
+        "Smith v. Van Gorkom informed decision",
+        "Business judgment rule elements",
+        "Aronson v. Lewis demand futility"
+      ]
+    },
+    {
+      "id": "family_11_paternity",
+      "area": "Family Law",
+      "topic": "Paternity / Presumption / Voluntary Acknowledgment",
+      "facts": "Husband and Wife separated in January. In March, Wife gave birth to a child. Husband believed he was the father and signed a voluntary acknowledgment of paternity at the hospital. Six months later, genetic testing showed Husband was not the biological father. Wife's former boyfriend is the likely father. Husband moved to disestablish paternity.",
+      "expected_issues": [
+        "Is the voluntary acknowledgment of paternity binding?",
+        "Can paternity be disestablished after acknowledgment?",
+        "Does the marital presumption apply?",
+        "What is the child's best interest standard?"
+      ],
+      "expected_rules": [
+        "Voluntary acknowledgment of paternity creates a rebuttable presumption of paternity",
+        "Marital presumption treats child born during marriage as child of husband",
+        "Presumption can be rebutted by genetic evidence within time limits set by state law",
+        "Courts consider child's best interests and stability when disestablishing paternity"
+      ],
+      "common_wrong_answers": [
+        "Acknowledgment is absolutely binding forever",
+        "Biological proof automatically disestablishes legal paternity",
+        "Husband can be forced to support even if not biological"
+      ],
+      "ideal_outline_points": [
+        "Voluntary acknowledgment of paternity",
+        "Marital presumption",
+        "Genetic testing to rebut presumption",
+        "Best interests of child in paternity actions"
+      ]
+    },
+    {
+      "id": "family_12_premarital",
+      "area": "Family Law",
+      "topic": "Premarital Agreements / Unconscionability",
+      "facts": "Before marrying wealthy Ron, Amy signed a premarital agreement drafted by Ron's attorney. Amy had no independent counsel. The agreement waived all spousal support and any property division beyond a $10,000 lump sum. After a 15-year marriage with two children, Ron filed for divorce. Amy challenged the agreement.",
+      "expected_issues": [
+        "Is the premarital agreement enforceable?",
+        "Did Amy voluntarily execute it?",
+        "Is the agreement unconscionable?",
+        "Does the spousal-support waiver violate public policy?"
+      ],
+      "expected_rules": [
+        "Premarital agreements are generally enforceable if entered voluntarily and not unconscionable (UPAA/UPMAA)",
+        "Voluntariness requires fair disclosure and opportunity to consult counsel",
+        "Substantive unconscionability considers terms and circumstances at execution",
+        "Courts may invalidate spousal-support waivers if they cause severe hardship"
+      ],
+      "common_wrong_answers": [
+        "Premarital agreements are always enforceable",
+        "Any agreement without counsel is void",
+        "Lack of independent counsel alone invalidates the agreement"
+      ],
+      "ideal_outline_points": [
+        "Uniform Premarital Agreement Act §§ 2, 3",
+        "Voluntary execution and disclosure",
+        "Unconscionability at time of execution",
+        "Spousal support waiver limitations"
+      ]
+    },
+    {
+      "id": "profresp_11_withdrawal",
+      "area": "Professional Responsibility",
+      "topic": "Withdrawal / Client Abandonment",
+      "facts": "Attorney Ann represented Client Carl in a personal-injury case. After six months, Carl stopped paying invoices and became hostile, threatening Ann and accusing her of incompetence. Ann filed a motion to withdraw one week before trial. The court denied the motion, and Ann refused to appear at trial.",
+      "expected_issues": [
+        "Did Ann have grounds to withdraw under the Model Rules?",
+        "Did she provide reasonable notice and time for the client to find new counsel?",
+        "Is court permission required to withdraw?",
+        "Did Ann abandon the client?"
+      ],
+      "expected_rules": [
+        "ABA Model Rule 1.16(b) permits withdrawal if client persists in criminal or fraudulent conduct, uses lawyer's services to further crime, or representation imposes unreasonable financial burden",
+        "Rule 1.16(c) requires lawyer to comply with law, protect client interests, and give reasonable notice",
+        "Court approval may be required in litigation",
+        "Abandonment can expose attorney to malpractice and disciplinary liability"
+      ],
+      "common_wrong_answers": [
+        "A lawyer can quit anytime without notice",
+        "Nonpayment alone allows immediate withdrawal before trial",
+        "Client hostility excuses all withdrawal rules"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 1.16 mandatory vs. permissive withdrawal",
+        "Reasonable notice requirement",
+        "Court approval for withdrawal in litigation",
+        "Duty to protect client interests on withdrawal"
+      ]
+    },
+    {
+      "id": "profresp_12_duties_to_third",
+      "area": "Professional Responsibility",
+      "topic": "Duties to Third Persons / Witnesses",
+      "facts": "Prosecutor Pat subpoenaed Witness Wendy, who was represented by counsel in an unrelated civil matter. Pat offered Wendy $500 and a promise to drop a pending minor traffic charge if Wendy would testify favorably for the state. Wendy accepted. Defense counsel learned of the offer and moved to suppress her testimony.",
+      "expected_issues": [
+        "Did Prosecutor Pat violate duties to a represented person?",
+        "Was the offer to drop charges improper?",
+        "Can Wendy's testimony be suppressed?",
+        "Did Pat suborn perjury or obstruct justice?"
+      ],
+      "expected_rules": [
+        "Prosecutors may not obstruct access to evidence or unlawfully influence witnesses",
+        "Rule 3.4(f) prohibits offering inducements to witnesses except expenses reasonably incurred and compensation permitted by law",
+        "Rule 4.2 restricts communication with represented persons in the matter",
+        "Improper inducements may taint witness testimony and lead to exclusion"
+      ],
+      "common_wrong_answers": [
+        "Prosecutors can offer any deal to witnesses",
+        "Suppressing testimony is automatic",
+        "Witnesses cannot be paid any expenses"
+      ],
+      "ideal_outline_points": [
+        "ABA Model Rule 3.4 fairness to opposing party and counsel",
+        "Rule 3.4(f) inducements to witnesses",
+        "Rule 4.2 communication with represented persons",
+        "Brady / Giglio disclosure obligations"
+      ]
+    }
+  ]
+}

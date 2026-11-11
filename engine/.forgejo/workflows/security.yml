@@ -1,0 +1,38 @@
+# Codeberg/Forgejo Actions workflow. Enable Actions in repo Settings → Units.
+# Hosted runners are limited; self-hosted runners or Woodpecker may be required.
+name: Security
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  pip-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pip-audit
+        run: pip install pip-audit
+
+      - name: Run pip-audit
+        # pip-audit exits non-zero on any reported vulnerability (stricter than
+        # high/critical-only; severity filtering is not in pip-audit CLI).
+        run: |
+          set -euo pipefail
+          # Drop VCS/direct URL lines that pip-audit cannot resolve from indexes.
+          grep -vE '^\s*(#|$)|@\s*git\+|://' requirements.txt > /tmp/requirements-audit.txt || true
+          if [ ! -s /tmp/requirements-audit.txt ]; then
+            echo "No PyPI requirements to audit" >&2
+            exit 1
+          fi
+          pip-audit -r /tmp/requirements-audit.txt --progress-spinner off

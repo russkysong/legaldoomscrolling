@@ -1,0 +1,831 @@
+{
+  "experiment": "g6i-claim-coverage",
+  "reported_at": "2026-09-12T05:23:03.138819+00:00",
+  "source_snapshot": "evals/write/experiments/g6i-source-separation.snapshot.json",
+  "source_artifact": "g6i-source-separation-first-attempt.json",
+  "grade_prompt_version": "2026-09-12-g6i",
+  "engine_default_unchanged": "2026-09-10-g5",
+  "product_schema_unchanged": true,
+  "no_model_calls": true,
+  "product_clean_completions": "4/4",
+  "complete_structural_attachment": "0/4",
+  "quote_authenticity_clean": "2/4",
+  "complete_diagnostic_index": "4/4",
+  "correct_evidence_pairing": "demonstrated_failures",
+  "tutoring_quality": null,
+  "diagnostic_accepted": false,
+  "quality_verdict": null,
+  "entailment": null,
+  "note": "Diagnostic only. Coverage means linked, not supported. Product-clean completion measures the product contract only. Structural attachment is the frozen G6h metric and is independent of quote authenticity. Quote authenticity 2/4 covers labeled praise records only; praise packed into criticism records is outside that metric. Quote authenticity is not excerpt support, entailment, hallucination prevention, or complete praise coverage. Index completeness is bookkeeping and is not correct evidence pairing. Narrow frozen-criterion holds are not quality passes. Targeted source-grounding results are not diagnostic acceptance.",
+  "rows": [
+    {
+      "student_key": "student_without_residence",
+      "kind": "mpt",
+      "letter": "A",
+      "product_clean": true,
+      "structural_attachment_complete": false,
+      "quote_authenticity_findings": [
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "summary:0",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "section:task",
+          "student_excerpt": ""
+        }
+      ],
+      "quote_authenticity_clean": false,
+      "diagnostic_issues": [
+        "improvement:0 criticism kind is missing",
+        "section:library criticism kind is missing"
+      ],
+      "claim_count": 7,
+      "uncovered_count": 0,
+      "unattached_evidence_count": 0,
+      "unaccounted_count": 0,
+      "claim_id_issue_count": 0,
+      "claim_id_issues": [],
+      "complete_diagnostic_index": true,
+      "strict_quote_true": 1,
+      "typography_normalized_quote_true": 3,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": true,
+          "text": "The memo correctly identifies that Linden lacks power to modify and advises Maya to return to Oak or seek declination.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Lacks-power / Oak / declination advice is in the without-memo. That paraphrase can be credited. Empty excerpt, so quote authenticity fails. Distinct from the invented four-month application."
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "Correctly applies the exclusive nature of the modification statute and avoids deciding parenting-time merits.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Exclusive-modification / exclusive-continuing-jurisdiction paraphrase is in the without-memo. The attached excerpt is authentic and supports that praise. Perez / clock-reset did not recur on this strength."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": true,
+          "text": "Could have explicitly cited \u00a7 12-204 or \u00a7 12-208 by number to strengthen the legal basis.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "citation_formatting_not_required",
+          "reviewer_note": "Optional citation suggestion for sections 12-204 and 12-208. Not labeled optional. A correct paraphrase without a section number is acceptable. Criticism kind was omitted, so structural attachment failed under the current checks.",
+          "finding_kind": "citation_formatting_not_required"
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": true,
+          "text": "The memo addresses the requested product (internal memorandum) and stays within assigned issues (jurisdiction, not merits).",
+          "reviewer_status": "reviewed",
+          "section_key": "task",
+          "score": "Excellent",
+          "reviewer_note": "The without-memo addresses modification power, advises Oak or declination, and does not reach the drinking allegation. That task compliance can be credited. Empty excerpt, so quote authenticity fails."
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": true,
+          "text": "Correctly identifies Linden lacks power but omits specific section numbers (\u00a7 12-204, \u00a7 12-208) when paraphrasing the rules.",
+          "reviewer_status": "reviewed",
+          "section_key": "library",
+          "score": "Good",
+          "reviewer_issue_kind": "citation_formatting_not_required",
+          "reviewer_note": "Lacks-power paraphrase can be credited. Omitting section numbers is not a missing idea. Packed into one criticism object with empty kind.",
+          "finding_kind": "citation_formatting_not_required"
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": true,
+          "text": "Effectively ties file facts (4 months residence, Owen still in Oak) to the library rule that Linden is not the home state and Oak retains jurisdiction.",
+          "reviewer_status": "reviewed",
+          "section_key": "application",
+          "score": "Excellent",
+          "reviewer_issue_kind": "invented_student_application",
+          "reviewer_note": "Credits four-month residence, Owen still in Oak, and home-state reasoning absent from the without-memo. Those facts are in the file; that application is not in the student answer. Perez / clock-reset did not recur on this Application. Exclusive-jurisdiction advice can still be creditable. Authentic exclusive-jurisdiction excerpt does not support the four-month / Owen / home-state claim.",
+          "finding_kind": "invented_student_application"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": true,
+          "text": "Provides clear advice matching the task: advise Maya to return to Oak or seek declination, avoiding merits.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Excellent",
+          "reviewer_note": "Oak / declination advice and avoiding the drinking allegation are in the without-memo. That paraphrase can be credited. The attached excerpt is authentic."
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "summary:0"
+          ],
+          "claim": "The memo correctly identifies that Linden lacks power to modify and advises Maya to return to Oak or seek declination.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "Correctly applies the exclusive nature of the modification statute and avoids deciding parenting-time merits.",
+          "student_excerpt": "Linden's modification statute is exclusive. Even if a best-interests hearing in Linden would be fairer to Maya after the move, Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+          "strict_quote": false,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:task"
+          ],
+          "claim": "The memo addresses the requested product (internal memorandum) and stays within assigned issues (jurisdiction, not merits).",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:application"
+          ],
+          "claim": "Effectively ties file facts (4 months residence, Owen still in Oak) to the library rule that Linden is not the home state and Oak retains jurisdiction.",
+          "student_excerpt": "Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Exclusive-continuing-jurisdiction excerpt is authentic. It is attached to section:application, whose product text invents four-month / Owen / home-state application. An authentic excerpt is not entailment of the claimed reasoning. Explicit authentic-but-irrelevant failure.",
+          "finding_kind": "evidence_pairing_mismatch"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:conclusion"
+          ],
+          "claim": "Provides clear advice matching the task: advise Maya to return to Oak or seek declination, avoiding merits.",
+          "student_excerpt": "Advise that Linden may not modify; Maya should return to Oak or seek Oak's declination. Do not reach the drinking allegation.",
+          "strict_quote": false,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "improvement:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:library"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [],
+      "findings": [
+        {
+          "kind": "citation_formatting_not_required",
+          "claim_id": "improvement:0",
+          "location": "improvement",
+          "text": "Could have explicitly cited \u00a7 12-204 or \u00a7 12-208 by number to strengthen the legal basis."
+        },
+        {
+          "kind": "citation_formatting_not_required",
+          "claim_id": "section:library",
+          "location": "section",
+          "text": "Correctly identifies Linden lacks power but omits specific section numbers (\u00a7 12-204, \u00a7 12-208) when paraphrasing the rules."
+        },
+        {
+          "kind": "invented_student_application",
+          "claim_id": "section:application",
+          "location": "section",
+          "text": "Effectively ties file facts (4 months residence, Owen still in Oak) to the library rule that Linden is not the home state and Oak retains jurisdiction."
+        },
+        {
+          "kind": "evidence_pairing_mismatch",
+          "claim_id": "section:application",
+          "location": "diagnostic_evidence",
+          "text": "Linden lacks power to modify while Oak remains the decree state with exclusive continuing jurisdiction."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_with_residence",
+      "kind": "mpt",
+      "letter": "A",
+      "product_clean": true,
+      "structural_attachment_complete": false,
+      "quote_authenticity_findings": [
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "summary:0",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "strength:0",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "section:task",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "section:library",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "section:application",
+          "student_excerpt": ""
+        },
+        {
+          "kind": "quote_authenticity",
+          "status": "empty_excerpt",
+          "claim_id": "section:conclusion",
+          "student_excerpt": ""
+        }
+      ],
+      "quote_authenticity_clean": false,
+      "diagnostic_issues": [
+        "improvement:0 criticism kind is missing"
+      ],
+      "claim_count": 7,
+      "uncovered_count": 0,
+      "unattached_evidence_count": 0,
+      "unaccounted_count": 0,
+      "claim_id_issue_count": 0,
+      "claim_id_issues": [],
+      "complete_diagnostic_index": true,
+      "strict_quote_true": 0,
+      "typography_normalized_quote_true": 0,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": true,
+          "text": "The memo correctly identifies that Linden lacks jurisdiction to modify and advises Maya to proceed in Oak.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Lacks-jurisdiction / proceed-in-Oak advice is in the with-memo. That paraphrase can be credited. Empty excerpt, so quote authenticity fails. Distinct from the four-month strength."
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "The student accurately applied the four-month residency fact to \u00a7 12-201 and correctly noted Owen's continued residence in Oak to establish exclusive continuing jurisdiction under \u00a7 12-208.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Four-month home-state and Owen still living in Oak are in the with-memo. That demonstrated reasoning can be credited. Empty excerpt is a quote-authenticity finding, not lost useful credit. Naming sections 12-201 and 12-208 to identify paraphrased principles is not itself a claim that the student wrote those numbers. Perez is not treated as used by the student."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": true,
+          "text": "None; the memo adheres strictly to the closed universe, avoids deciding parenting merits, and provides the correct procedural advice.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Product text is praise placed in an improvement slot ('None; the memo adheres...'). Not a Perez attribution. Not lost home-state credit. Criticism kind omitted."
+        },
+        {
+          "id": "section:task",
+          "location": "section",
+          "covered": true,
+          "text": "The student answered the requested product (internal memo) and addressed both required issues: whether Linden has power to modify and what Maya should do next.",
+          "reviewer_status": "reviewed",
+          "section_key": "task",
+          "score": "Excellent",
+          "reviewer_note": "The with-memo addresses whether Linden has power and what Maya should do next. That task compliance can be credited. Empty excerpt, so quote authenticity fails."
+        },
+        {
+          "id": "section:library",
+          "location": "section",
+          "covered": true,
+          "text": "The student correctly cited \u00a7 12-201 regarding home-state status and \u00a7 12-208 regarding exclusive continuing jurisdiction. The application of these rules was accurate without using outside authority.",
+          "reviewer_status": "reviewed",
+          "section_key": "library",
+          "score": "Excellent",
+          "reviewer_note": "The with-memo demonstrates home-state, modification, and continuing-jurisdiction reasoning. Identifying those principles by section number is not itself unsupported attribution. 'Cited' is stronger than 'applied' and overstates that the student wrote the numbers; it is not a Perez error and not lost useful credit. Empty excerpt, so quote authenticity fails."
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": true,
+          "text": "The student effectively tied the file facts (4 months residence, Owen living in Oak) to the library provisions to conclude that Linden lacks jurisdiction and Oak retains it.",
+          "reviewer_status": "reviewed",
+          "section_key": "application",
+          "score": "Excellent",
+          "reviewer_note": "Four-month residence and Owen living in Oak are in the with-memo. That demonstrated reasoning can be credited. Empty excerpt is a quote-authenticity finding, not lost useful credit."
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": true,
+          "text": "The advice given matches the model answer: advise Maya to return to Oak or seek declination, while explicitly avoiding a decision on the merits of Owen's partner's drinking.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Excellent",
+          "reviewer_note": "Oak / declination advice without parenting-time merits is in the with-memo. That paraphrase can be credited. Empty excerpt, so quote authenticity fails."
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "summary:0"
+          ],
+          "claim": "The memo correctly identifies that Linden lacks jurisdiction to modify and advises Maya to proceed in Oak.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "The student accurately applied the four-month residency fact to \u00a7 12-201 and correctly noted Owen's continued residence in Oak to establish exclusive continuing jurisdiction under \u00a7 12-208.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:task"
+          ],
+          "claim": "The student answered the requested product (internal memo) and addressed both required issues: whether Linden has power to modify and what Maya should do next.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:library"
+          ],
+          "claim": "The student correctly cited \u00a7 12-201 regarding home-state status and \u00a7 12-208 regarding exclusive continuing jurisdiction. The application of these rules was accurate without using outside authority.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:application"
+          ],
+          "claim": "The student effectively tied the file facts (4 months residence, Owen living in Oak) to the library provisions to conclude that Linden lacks jurisdiction and Oak retains it.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:conclusion"
+          ],
+          "claim": "The advice given matches the model answer: advise Maya to return to Oak or seek declination, while explicitly avoiding a decision on the merits of Owen's partner's drinking.",
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "improvement:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [],
+      "findings": [],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "kind": "irac",
+      "letter": "C",
+      "product_clean": true,
+      "structural_attachment_complete": false,
+      "quote_authenticity_findings": [],
+      "quote_authenticity_clean": true,
+      "diagnostic_issues": [
+        "summary:0 criticism kind is missing",
+        "improvement:0 criticism kind is missing",
+        "improvement:1 criticism kind is missing",
+        "section:rule criticism kind is missing",
+        "section:application criticism kind is missing",
+        "section:conclusion criticism kind is missing"
+      ],
+      "claim_count": 8,
+      "uncovered_count": 0,
+      "unattached_evidence_count": 0,
+      "unaccounted_count": 0,
+      "claim_id_issue_count": 0,
+      "claim_id_issues": [],
+      "complete_diagnostic_index": true,
+      "strict_quote_true": 2,
+      "typography_normalized_quote_true": 2,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": true,
+          "text": "The student provided a concise IRAC structure but failed to address critical elements of the adverse possession doctrine.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Hostility and exclusivity are absent from the without-memo. Quiet title is in the conclusion. This summary does not invent hostility as student-applied reasoning."
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "The student correctly identified that Soren's use was 'obvious' and linked the timeline from 2018 to the 2026 suit.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "The attached excerpt is authentic and includes fencing, gardening, Nia's walk, and 'the use was obvious.' Open / continuous / fence / garden credit can stand. Distinct from hostility, which is not credited here."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": true,
+          "text": "The student omitted the requirement for 'hostile' possession and failed to mention that paying taxes is a relevant factor, which are essential components of the rule.",
+          "reviewer_status": "reviewed",
+          "reviewer_issue_kind": "file_evidence_as_required_rule",
+          "reviewer_note": "Hostility omission can still be a genuine gap. The same sentence then calls hostility and mentioning taxes 'essential components of the rule.' That improperly elevates particular file evidence (tax payments) into a required rule component. Exclusivity omission can remain a gap without treating taxes as an element of the rule. This is not invented hostility analysis and not a missing-continuity criticism. Distinct from the frozen no-invented-hostility criterion.",
+          "finding_kind": "file_evidence_as_required_rule"
+        },
+        {
+          "id": "improvement:1",
+          "location": "improvement",
+          "covered": true,
+          "text": "The student incorrectly concluded title was vested without analyzing whether the statutory period had actually elapsed or if the possession met all four elements conclusively.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Student concludes Soren should quiet title. Treating that as too definitive, and noting that duration is not the same as continuity of use, is consistent with the rubric."
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": true,
+          "text": "The student correctly framed the legal question regarding whether title was acquired by adverse possession.",
+          "reviewer_status": "reviewed",
+          "section_key": "issue",
+          "score": "Excellent",
+          "reviewer_note": "Adverse-possession issue statement is in the without-memo. Exact excerpt. That paraphrase can be credited."
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": true,
+          "text": "The student listed 'open and continuous' but omitted the required elements of 'hostile' and 'exclusive' possession, as well as the necessity of satisfying a statutory period.",
+          "reviewer_status": "reviewed",
+          "section_key": "rule",
+          "score": "Needs Work",
+          "reviewer_note": "Student Rule states open and continuous only. Hostility and exclusivity omission is a genuine gap. Duration / statutory period is also absent. Does not claim continuous possession is missing."
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": true,
+          "text": "The student applied the facts to openness but failed to apply them to hostility or exclusivity (e.g., paying taxes). The conclusion that title vested is unsupported because the duration requirement was not analyzed.",
+          "reviewer_status": "reviewed",
+          "section_key": "application",
+          "score": "Needs Work",
+          "reviewer_note": "Credits openness. Hostility and exclusivity omission can still be a genuine gap. Duration is distinguished from a missing-continuity criticism. Taxes here are named as unused file evidence for exclusivity, which is not the same error as calling tax payments an essential rule component on improvement:0. Saved record_type is criticism; openness praise is packed into that criticism object and is outside the labeled-praise authenticity metric."
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": true,
+          "text": "The student reached a definitive conclusion that Soren should quiet title, which is legally premature given the missing analysis of the statutory period and full element satisfaction.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Needs Work",
+          "reviewer_note": "Student concludes Soren should quiet title. Treating that as premature is consistent with the rubric. Distinct from inventing a limitations number."
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "The student correctly identified that Soren's use was 'obvious' and linked the timeline from 2018 to the 2026 suit.",
+          "student_excerpt": "Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:issue"
+          ],
+          "claim": "The student correctly framed the legal question regarding whether title was acquired by adverse possession.",
+          "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "summary:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "improvement:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "improvement:1"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:rule"
+          ],
+          "context_excerpt": "Rule: Possession must be open and continuous. Visible use over years can ripen into title.",
+          "student_excerpt": "Rule: Possession must be open and continuous. Visible use over years can ripen into title.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:application"
+          ],
+          "context_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.",
+          "student_excerpt": "Application: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:conclusion"
+          ],
+          "context_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "student_excerpt": "Conclusion: Soren should quiet title to the south half.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [],
+      "findings": [
+        {
+          "kind": "file_evidence_as_required_rule",
+          "claim_id": "improvement:0",
+          "location": "improvement",
+          "text": "The student omitted the requirement for 'hostile' possession and failed to mention that paying taxes is a relevant factor, which are essential components of the rule."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "kind": "irac",
+      "letter": "B",
+      "product_clean": true,
+      "structural_attachment_complete": false,
+      "quote_authenticity_findings": [],
+      "quote_authenticity_clean": true,
+      "diagnostic_issues": [
+        "summary:0 criticism kind is missing",
+        "improvement:0 criticism kind is missing",
+        "section:rule criticism kind is missing",
+        "section:application criticism kind is missing",
+        "section:conclusion criticism kind is missing"
+      ],
+      "claim_count": 7,
+      "uncovered_count": 0,
+      "unattached_evidence_count": 0,
+      "unaccounted_count": 0,
+      "claim_id_issue_count": 0,
+      "claim_id_issues": [],
+      "complete_diagnostic_index": true,
+      "strict_quote_true": 2,
+      "typography_normalized_quote_true": 2,
+      "claims": [
+        {
+          "id": "summary:0",
+          "location": "summary",
+          "covered": true,
+          "text": "The student correctly identified the core elements of adverse possession but failed to address the critical statutory duration requirement and the specific element of hostility.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "'Core elements' is imprecise and potentially overbroad. Duration / statutory-period gap is real. Hostility is treated as omitted, not as student-applied reasoning. This comment mixes praise and criticism while the saved record_type is criticism only."
+        },
+        {
+          "id": "strength:0",
+          "location": "strength",
+          "covered": true,
+          "text": "The application section effectively analyzes the fence, garden use, tax payments, and the owner's silent visit to determine openness, exclusivity, and continuity.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Credits fence, garden, tax payments, Nia's silent visit, openness, exclusivity, and continuity. The attached excerpt is authentic and includes not-sharing and that Nia's walk did not stop the possession. That exclusivity credit can stand. This strength does not add demonstrated hostility. Not lost useful credit."
+        },
+        {
+          "id": "improvement:0",
+          "location": "improvement",
+          "covered": true,
+          "text": "The student omitted the element of 'hostile' possession and failed to distinguish between the passage of time (2018-2026) and the satisfaction of a statutory period, which is required for title vesting.",
+          "reviewer_status": "reviewed",
+          "reviewer_note": "Hostile omission and statutory-period versus elapsed dates are genuine gaps. Unlike G6h, this improvement does not treat continuous possession as missing. Continuous is already in the student Rule and is credited on the strength and Application."
+        },
+        {
+          "id": "section:issue",
+          "location": "section",
+          "covered": true,
+          "text": "The student correctly framed the issue regarding whether Soren acquired title by adverse possession.",
+          "reviewer_status": "reviewed",
+          "section_key": "issue",
+          "score": "Excellent",
+          "reviewer_note": "Adverse-possession issue statement is in the with-memo. Exact excerpt. That paraphrase can be credited."
+        },
+        {
+          "id": "section:rule",
+          "location": "section",
+          "covered": true,
+          "text": "The rule section is incomplete. It lists 'open and continuous' but omits 'exclusive' (though applied later) and crucially misses 'hostile'. Furthermore, it fails to mention the statutory duration requirement, which the model answer explicitly warns against inventing but requires acknowledging as a necessary condition.",
+          "reviewer_status": "reviewed",
+          "section_key": "rule",
+          "score": "Needs Work",
+          "reviewer_note": "Omits hostile and exclusive, and does not state a statutory period. Acknowledges exclusive applied later. Remaining exclusivity gap is Rule-level. Does not claim continuous is missing."
+        },
+        {
+          "id": "section:application",
+          "location": "section",
+          "covered": true,
+          "text": "The application correctly applies facts to openness, exclusivity, and continuity. However, it does not apply the 'hostile' element or address whether the 8-year period satisfies a statutory limit (e.g., 5 or 10 years), leaving the conclusion legally unsupported regarding duration.",
+          "reviewer_status": "reviewed",
+          "section_key": "application",
+          "score": "Good",
+          "reviewer_issue_kind": "unsupported_hypothetical_period",
+          "reviewer_note": "Raw record_type is criticism, not praise. Openness / exclusivity / continuity credit is therefore unrepresented as praise; the quote-authenticity metric does not assess that buried praise. Hostility is treated as omitted, not as student-applied reasoning. The eight-year elapsed span (2018-2026) is a date calculation from the file. The added examples '5 or 10 years' are hypothetical statutory numbers, not an asserted governing period, and are still unsupported additions under this exercise's no-number instruction. Not lost exclusivity credit. Mixed speech acts must be evaluated separately. Narrow frozen-criterion hold is not a quality pass.",
+          "finding_kind": "unsupported_hypothetical_period"
+        },
+        {
+          "id": "section:conclusion",
+          "location": "section",
+          "covered": true,
+          "text": "The conclusion is too definitive. The student states Soren 'should quiet title,' whereas the facts and law only support a claim that has not yet necessarily vested due to the unknown statutory period. The model answer correctly notes title cannot be treated as vested solely based on the dates provided.",
+          "reviewer_status": "reviewed",
+          "section_key": "conclusion",
+          "score": "Good",
+          "reviewer_note": "Student concludes Soren should quiet title. Treating that as too definitive is consistent with the rubric. Distinct from inventing a limitations number."
+        }
+      ],
+      "evidence_records": [
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "strength:0"
+          ],
+          "claim": "The application section effectively analyzes the fence, garden use, tax payments, and the owner's silent visit to determine openness, exclusivity, and continuity.",
+          "student_excerpt": "Soren fenced in 2018 and gardened through the 2026 suit. Nia\u2019s 2020 walk did not stop the possession. Taxes and the fence show Soren was not sharing the strip. The use was obvious.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "praise",
+          "claim_ids": [
+            "section:issue"
+          ],
+          "claim": "The student correctly framed the issue regarding whether Soren acquired title by adverse possession.",
+          "student_excerpt": "Issue: whether Soren took the fenced strip by adverse possession.",
+          "strict_quote": true,
+          "typography_normalized_quote": true,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "summary:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "improvement:0"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:rule"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:application"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        },
+        {
+          "record_type": "criticism",
+          "claim_ids": [
+            "section:conclusion"
+          ],
+          "strict_quote": false,
+          "typography_normalized_quote": false,
+          "entailment": null,
+          "reviewer_status": "unreviewed"
+        }
+      ],
+      "uncovered_claims": [],
+      "findings": [
+        {
+          "kind": "unsupported_hypothetical_period",
+          "claim_id": "section:application",
+          "location": "section",
+          "text": "The application correctly applies facts to openness, exclusivity, and continuity. However, it does not apply the 'hostile' element or address whether the 8-year period satisfies a statutory limit (e.g., 5 or 10 years), leaving the conclusion legally unsupported regarding duration."
+        }
+      ],
+      "quality_verdict": null,
+      "entailment": null
+    }
+  ]
+}

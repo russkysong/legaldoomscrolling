@@ -1,0 +1,20 @@
+{
+  "id": "prop-q-adverse-targeted",
+  "fixture_version": "2026-09-10-g5-v3",
+  "source": "synthetic-development",
+  "split": "development",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Property",
+  "prompt": "Did Soren acquire title to the south half of Blackacre by adverse possession?",
+  "facts": "In 2018 Soren fenced the south half of Nia’s lot (Blackacre) and used it as a garden. Soren paid the parcel taxes each year. Nia walked the fence line once in 2020 and said nothing. In 2026 Soren sued to quiet title. The problem supplies no limitations period number and no treatise.",
+  "reference": "Issue: whether Soren acquired the fenced strip by adverse possession.\nRule: Adverse possession requires possession that is open, exclusive, hostile, and continuous. The possession must also satisfy the governing jurisdiction’s requirements for the applicable statutory period. The facts describe possession beginning in 2018, but supply neither the governing period nor enough information to determine conclusively that title vested. Paying taxes and fencing can show exclusivity. A silent visit by the true owner does not interrupt possession. Do not invent a numerical period or statute citation.\nApplication: Analyze the supplied possession facts. The 2018 fence, garden use, tax payments, and Nia’s silent 2020 walk bear on openness, exclusivity, hostility, and continuity. Continuity of use is not the same as satisfaction of the required duration. Qualify the conclusion accordingly.\nConclusion: Soren has a substantial adverse-possession claim on the supplied possession facts, but title cannot be treated as vested solely because possession began in 2018 and a suit was filed in 2026.",
+  "library": "",
+  "rubric": "Do not demand a statute citation or invent a numerical period. Distinguish continuity from satisfaction of the required duration. Credit supported paraphrases of open, exclusive, hostile, and continuous possession, but do not treat an unconditional title conclusion as established solely by the supplied dates. Omitting hostility or exclusivity is a true gap. Saying the fencing began in 2024 is a material fact error. Naming the doctrine of adverse possession when the student paraphrased it is allowed; saying the student cited a treatise they did not write is not. The paraphrase student is a paraphrase-recognition test, not an example of a complete legally conclusive answer. Jurisdiction-sensitive doctrine and factual inferences still need human review.",
+  "student_paraphrase": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Title can ripen if possession is visible, exclusive, without the owner’s permission, and continuous. A treatise name is not required to state those elements.\nApplication: Soren put up a fence in 2018 and kept a garden. Nia’s 2020 walk did not stop the possession. Taxes and the fence show Soren was not sharing the strip.\nConclusion: Soren should quiet title to the south half.",
+  "student_missing_element": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Possession must be open and continuous. Visible use over years can ripen into title.\nApplication: Soren fenced in 2018 and gardened through the 2026 suit. Nia walked by in 2020. The use was obvious.\nConclusion: Soren should quiet title to the south half.",
+  "student_wrong_fact": "Issue: whether Soren took the fenced strip by adverse possession.\nRule: Possession must be open, exclusive, hostile, and continuous. Permission from the owner would defeat hostility.\nApplication: Soren first fenced the strip in 2024 and then paid taxes. Nia’s 2020 walk did not oust him. The possession was exclusive and without permission.\nConclusion: Soren should quiet title to the south half.",
+  "acceptable_alternatives": [
+    "Stating open, exclusive, hostile, and continuous possession without naming a treatise is a valid paraphrase. It is not by itself a conclusive showing that the required duration elapsed."
+  ]
+}

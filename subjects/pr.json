@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "topic": "Professional Responsibility — public sample",
+    "subject": "Professional Responsibility",
+    "version": "public-sample-v1"
+  },
+  "personas": [
+    {
+      "id": "mbe-night",
+      "handle": "MBENightShift",
+      "name": "@MBENightShift",
+      "role": "blackletter",
+      "bio": "Public sample persona @MBENightShift.",
+      "avatar": {
+        "initials": "MB",
+        "color": "#6ea8fe",
+        "src": "avatars/bar-anxiety.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @MBENightShift"
+    },
+    {
+      "id": "rule-machine",
+      "handle": "rulemachine",
+      "name": "@rulemachine",
+      "role": "trap",
+      "bio": "Public sample persona @rulemachine.",
+      "avatar": {
+        "initials": "RU",
+        "color": "#e74c3c",
+        "src": "avatars/rulemachine.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @rulemachine"
+    },
+    {
+      "id": "pr-outline",
+      "handle": "outlineOrBust",
+      "name": "@outlineOrBust",
+      "role": "etip",
+      "bio": "Public sample persona @outlineOrBust.",
+      "avatar": {
+        "initials": "OU",
+        "color": "#f39c12",
+        "src": "avatars/outline-ork.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @outlineOrBust"
+    },
+    {
+      "id": "pr-podcast",
+      "handle": "SamplePrHost",
+      "name": "@SamplePrHost",
+      "role": "plain",
+      "bio": "Public sample persona @SamplePrHost.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#1abc9c",
+        "src": "avatars/podcast-host.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SamplePrHost"
+    },
+    {
+      "id": "pr-biglaw",
+      "handle": "SamplePrAssoc",
+      "name": "@SamplePrAssoc",
+      "role": "case",
+      "bio": "Public sample persona @SamplePrAssoc.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#34495e",
+        "src": "avatars/biglaw-assoc.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SamplePrAssoc"
+    },
+    {
+      "id": "pr-influencer",
+      "handle": "SamplePrInf",
+      "name": "@SamplePrInf",
+      "role": "banter",
+      "bio": "Public sample persona @SamplePrInf.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#9b59b6",
+        "src": "avatars/bar-prep-influencer.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SamplePrInf"
+    },
+    {
+      "id": "pr-reply",
+      "handle": "SamplePrReply",
+      "name": "@SamplePrReply",
+      "role": "hypo",
+      "bio": "Public sample persona @SamplePrReply.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#27ae60",
+        "src": "avatars/reply-guy.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SamplePrReply"
+    },
+    {
+      "id": "pr-docket",
+      "handle": "SamplePrDocket",
+      "name": "@SamplePrDocket",
+      "role": "etip",
+      "bio": "Public sample persona @SamplePrDocket.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#2980b9",
+        "src": "avatars/docket-leaks.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SamplePrDocket"
+    }
+  ],
+  "rules": [
+    {
+      "id": "sample-confidentiality",
+      "cite": "Sample MR 1.6",
+      "short": "Sample confidentiality: do not reveal information relating to the representation",
+      "topic": "confidentiality",
+      "tags": [
+        "sample",
+        "core"
+      ],
+      "unit": 1,
+      "weight": 2
+    }
+  ],
+  "posts": [
+    {
+      "id": "p-sample-confidentiality-thread",
+      "ruleId": "sample-confidentiality",
+      "authorId": "rule-machine",
+      "type": "thread",
+      "topic": "confidentiality",
+      "createdOrder": 2,
+      "body": "Sample confidentiality: do not reveal information relating to the representation (sample thread lead).",
+      "cards": [
+        {
+          "heading": "Blackletter",
+          "body": "Sample confidentiality: do not reveal information relating to the representation"
+        },
+        {
+          "heading": "How it works",
+          "body": "Name the element, then apply it to the sample parties."
+        },
+        {
+          "heading": "Exam trap",
+          "body": "Do not swap in a neighboring doctrine."
+        },
+        {
+          "heading": "Sample close",
+          "body": "One clean rule statement beats a long outline dump."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "pr-outline",
+          "kind": "trap",
+          "body": "Sample comment 1 from pr-outline: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "pr-podcast",
+          "kind": "etip",
+          "body": "Sample comment 2 from pr-podcast: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "pr-biglaw",
+          "kind": "plain",
+          "body": "Sample comment 3 from pr-biglaw: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "pr-influencer",
+          "kind": "hypo",
+          "body": "Sample comment 4 from pr-influencer: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "pr-reply",
+          "kind": "banter",
+          "body": "Sample comment 5 from pr-reply: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "pr-docket",
+          "kind": "case",
+          "body": "Sample comment 6 from pr-docket: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    },
+    {
+      "id": "p-sample-confidentiality",
+      "ruleId": "sample-confidentiality",
+      "authorId": "mbe-night",
+      "type": "single",
+      "topic": "confidentiality",
+      "createdOrder": 1,
+      "body": "Sample confidentiality: do not reveal information relating to the representation. This is a public sample card for Professional Responsibility; the hosted bank overlays denser material at build time. Sample padding keeps the body long enough for see-more collapse in the feed smoke test: River City facts, Westport parties, and a closed record so the interface can exercise expand without shipping densified doctrine. Repeat the sample sentence so length exceeds the BODY_LIMIT used by run-feed-launch: the public tree is a stub, the private overlay restores the densified bank at deploy.",
+      "cards": null,
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "rule-machine",
+          "kind": "trap",
+          "body": "Sample comment 1 from rule-machine: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "pr-outline",
+          "kind": "etip",
+          "body": "Sample comment 2 from pr-outline: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "pr-podcast",
+          "kind": "plain",
+          "body": "Sample comment 3 from pr-podcast: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "pr-biglaw",
+          "kind": "hypo",
+          "body": "Sample comment 4 from pr-biglaw: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "pr-influencer",
+          "kind": "banter",
+          "body": "Sample comment 5 from pr-influencer: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "pr-reply",
+          "kind": "case",
+          "body": "Sample comment 6 from pr-reply: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    },
+    {
+      "id": "p-sample-confidentiality-steps",
+      "ruleId": "sample-confidentiality",
+      "authorId": "pr-outline",
+      "type": "single",
+      "topic": "confidentiality",
+      "createdOrder": 3,
+      "feedKind": "steps",
+      "hook": "Sample steps",
+      "body": "Sample steps card for the public tree.",
+      "media": {
+        "format": "steps",
+        "steps": [
+          {
+            "heading": "1 · Spot the issue",
+            "body": "Read the call and name the sample doctrine."
+          },
+          {
+            "heading": "2 · Apply elements",
+            "body": "Walk each element against the named facts."
+          },
+          {
+            "heading": "3 · Close cleanly",
+            "body": "State the ruling in one sentence."
+          }
+        ]
+      },
+      "cards": null,
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "pr-podcast",
+          "kind": "trap",
+          "body": "Sample comment 1 from pr-podcast: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "pr-biglaw",
+          "kind": "etip",
+          "body": "Sample comment 2 from pr-biglaw: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "pr-influencer",
+          "kind": "plain",
+          "body": "Sample comment 3 from pr-influencer: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "mbe-night",
+          "kind": "hypo",
+          "body": "Sample comment 4 from mbe-night: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "rule-machine",
+          "kind": "banter",
+          "body": "Sample comment 5 from rule-machine: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "pr-reply",
+          "kind": "case",
+          "body": "Sample comment 6 from pr-reply: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-sample-confidentiality-1",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "variant",
+      "stem": "Sample hypo 1 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-2",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "variant",
+      "stem": "Sample hypo 2 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-3",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "variant",
+      "stem": "Sample hypo 3 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-4",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "transfer",
+      "stem": "Sample hypo 4 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-5",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "transfer",
+      "stem": "Sample hypo 5 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-6",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "transfer",
+      "stem": "Sample hypo 6 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-7",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "transfer",
+      "stem": "Sample hypo 7 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-8",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "transfer",
+      "stem": "Sample hypo 8 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-9",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "synthesis",
+      "stem": "Sample hypo 9 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-confidentiality-10",
+      "ruleId": "sample-confidentiality",
+      "linkedPostId": "p-sample-confidentiality",
+      "topic": "confidentiality",
+      "mode": "synthesis",
+      "stem": "Sample hypo 10 for confidentiality: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    }
+  ]
+}

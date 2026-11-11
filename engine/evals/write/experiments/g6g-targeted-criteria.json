@@ -1,0 +1,73 @@
+{
+  "experiment": "g6g-unified-comments",
+  "frozen_at": "2026-09-11",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "g6d_prompt_version": "2026-09-10-g6d",
+  "g6e_prompt_version": "2026-09-11-g6e",
+  "g6f_prompt_version": "2026-09-11-g6f",
+  "grade_prompt_version_target": "2026-09-11-g6g",
+  "g6f_artifact": "g6f-claim-ids-first-attempt.json",
+  "candidate_artifact": "g6g-unified-comments-first-attempt.json",
+  "do_not_overwrite": [
+    "g5-v3-baseline-first-attempt.json",
+    "g6-dev-first-attempt.json",
+    "g6c-dev-first-attempt.json",
+    "g6d-g6c-grounding-first-attempt.json",
+    "g6d-evidence-first-attempt.json",
+    "g6e-claim-ids-first-attempt.json",
+    "g6f-claim-ids-first-attempt.json"
+  ],
+  "review_method": "claim_by_claim_manual",
+  "checks_are": "candidate_findings_only",
+  "quote_match_is": "provenance_only",
+  "coverage_means": "linked_not_supported",
+  "does_not_optimize_letters": true,
+  "not_a_promise_of_better_grading": true,
+  "acceptance": {
+    "complete_structural_attachment": true,
+    "provenance_reported_separately": true,
+    "independent_review_of_relevance_and_unsupported_attribution": true,
+    "preserve_valid_paraphrase_credit_and_genuine_omission_criticism": true
+  },
+  "targets": [
+    "absent-residence invented student application on section:application",
+    "Perez pairing of exclusive-statute excerpt onto a different product comment",
+    "hostility attribution on section:application"
+  ],
+  "hypothesis": "G6f asked the model to emit product comments and a second claims index. The index was partial and sometimes pointed at the wrong comment. A unified comment list, with evidence adjacent on the same object, lets code assign ids and project text into unchanged Write JSON. That removes the duplicate index. It does not prove evidence relevance or tutoring quality. Public Write schema stays unchanged.",
+  "cases": [
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without",
+      "target": "absent-residence"
+    },
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with",
+      "target": "perez-pairing"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with",
+      "target": "hostility-attribution"
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+# Administrative Law Outline
+
+> AI-generated rule-reference outline. Synthesized from the Administrative Procedure Act, U.S. Code Title 5, Cornell LII Wex, the Federal Register, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: usc_title_5, apa_admin_law, lii_wex, scotus_opinions, courtlistener, uw_writing_center, ncbee_mee
+
+## Rulemaking
+
+**Black-letter rule**: Agencies make rules through legislative rules (binding law), interpretive rules, policy statements, and procedural rules.
+
+**Elements of notice-and-comment rulemaking (§ 553)**:
+1. General notice of proposed rulemaking in the Federal Register.
+2. Opportunity for interested persons to participate through written comments.
+3. Publication of final rule with concise general statement of basis and purpose.
+
+**Exceptions / exemptions**: Formal rulemaking (§ 556–557) when Congress mandates "on the record after opportunity for hearing." Exemptions for military/foreign affairs, agency management, public property, loans/grants/benefits/contracts, interpretive rules, policy statements, and organization/procedure.
+
+**Judicial review**: arbitrary and capricious or abuse of discretion under § 706(2)(A); agency must provide reasoned explanation.
+
+**Exam triggers**: Agency changes emission standard without notice, skips comment period, adopts rule contrary to comments without explanation.
+
+**Common student mistakes**: Applying formal rulemaking to every rule; missing exemptions; confusing legislative rules with interpretive rules.
+
+**Citation anchors**: 5 U.S.C. § 553, § 556, § 557, § 706; Vermont Yankee Nuclear Power Corp. v. Natural Resources Defense Council, Inc., 435 U.S. 519 (1978); Motor Vehicle Mfrs. Ass'n v. State Farm, 463 U.S. 29 (1983).
+
+## Adjudication and Due Process
+
+**Black-letter rule**: Agencies adjudicate rights and duties through formal and informal processes. Formal adjudication under § 556–557 includes trial-type hearing with ALJ, separation of functions, and record basis.
+
+**Elements of due process**: notice and meaningful opportunity to be heard when property/liberty interest at stake. Mathews v. Eldridge balancing.
+
+**Exceptions / defenses**: Emergency situations may allow post-deprivation hearings.
+
+**Exam triggers**: License revocation without hearing, ALJ with ex parte contact, agency employee prosecutes and decides same case.
+
+**Common student mistakes**: Assuming all agency action requires a full evidentiary hearing; ignoring the distinction between rulemaking and adjudication.
+
+**Citation anchors**: 5 U.S.C. § 554, § 556, § 557; Goldberg v. Kelly, 397 U.S. 254 (1970); Mathews v. Eldridge, 424 U.S. 319 (1976).
+
+## Judicial Review of Agency Action
+
+**Black-letter rule**: Courts review agency action under the APA. Reviewable agency action must be final and parties must exhaust administrative remedies.
+
+**Elements / standards of review**:
+- Arbitrary and capricious / abuse of discretion (§ 706(2)(A)).
+- Substantial evidence (§ 706(2)(E)) for formal rulemaking and adjudication.
+- De novo (§ 706(2)(F)) when agency factfinding is inadequate.
+
+**Exceptions / defenses**: Standing requires injury in fact, causation, redressability, and zone of interests. Exhaustion generally required.
+
+**Exam triggers**: Agency denies permit, plaintiff challenges rule before enforcement, industry group challenges tariff.
+
+**Common student mistakes**: Reviewing non-final action; applying the wrong standard; ignoring exhaustion.
+
+**Citation anchors**: 5 U.S.C. § 704, § 706; Citizens to Preserve Overton Park, Inc. v. Volpe, 401 U.S. 402 (1971); Lujan v. Defenders of Wildlife, 504 U.S. 555 (1992).
+
+## Deference Doctrines
+
+**Black-letter rule**: Courts give varying degrees of deference to agency interpretations of law and fact.
+
+**Elements / tests**:
+- **Chevron deference**: (1) statute silent or ambiguous; (2) agency interpretation reasonable. Chevron U.S.A., Inc. v. NRDC, 467 U.S. 837 (1984). Note: recently limited/overruled in some contexts (Loper Bright).
+- **Skidmore deference**: persuasive weight based on thoroughness, validity, consistency, and formality.
+- **Auer deference**: deference to agency interpretation of its own ambiguous regulations; recently constrained.
+
+**Exceptions / defenses**: Deference applies only when agency acts pursuant to delegated authority and within its expertise.
+
+**Exam triggers**: Agency interprets ambiguous statute, agency interprets own regulation, agency issues informal guidance.
+
+**Common student mistakes**: Applying Chevron to interpretive rules or adjudications not based on delegated authority; ignoring the step-one ambiguity requirement.
+
+**Citation anchors**: Chevron; Skidmore v. Swift & Co., 323 U.S. 134 (1944); Auer v. Robbins, 519 U.S. 452 (1997); Loper Bright Enterprises v. Raimondo, 603 U.S. ___ (2024).
+
+## Delegation and Legislative Power
+
+**Black-letter rule**: Congress may delegate legislative power to agencies provided it supplies an intelligible principle guiding the agency.
+
+**Elements / limits**:
+- Non-delegation doctrine rarely enforced today.
+- Major questions doctrine: agency decisions of vast economic and political significance require clear congressional authorization.
+
+**Exceptions / defenses**: Economic and political significance must be substantial; routine rulemakings are not major questions cases.
+
+**Exam triggers**: Agency regulates greenhouse gases under vague statute; Congress delegates broad discretion without standards.
+
+**Common student mistakes**: Treating every delegation as unconstitutional; applying major-questions doctrine to routine rulemakings.
+
+**Citation anchors**: J.W. Hampton, Jr. & Co. v. United States, 276 U.S. 394 (1928); Gundy v. United States, 588 U.S. ___ (2019); West Virginia v. EPA, 597 U.S. ___ (2022).
+
+
+## Public Records, Open Meetings, and Agency Ethics
+
+### Freedom of Information Act and Agency Records
+
+**Black-letter rule**: FOIA gives any person a right to request federal agency records, subject to nine statutory exemptions. Agencies must respond within statutory timeframes and may charge reasonable fees.
+
+**Elements / process**: request in writing; agency search; categorical withholding only under exemptions (e.g., personal privacy, trade secrets, deliberative process, law-enforcement records).
+
+**Exceptions / defenses**: Exemption 5 protects deliberative materials; Exemption 4 protects confidential commercial information; national-security and personal-privacy exemptions may override disclosure.
+
+**Exam triggers**: Requester seeks agency emails, environmental data, or enforcement manual; agency delays response; third party claims commercial harm from disclosure.
+
+**Common student mistakes**: Treating FOIA as a discovery tool against private parties; assuming all internal agency documents are exempt; ignoring reverse-FOIA suits.
+
+**Citation anchors**: 5 U.S.C. § 552; Department of Justice v. Reporters Committee for Freedom of the Press, 489 U.S. 749 (1989).
+
+### Government in the Sunshine Act
+
+**Black-letter rule**: Multi-member collegial agencies must open their meetings to the public unless a meeting falls within a specific exemption.
+
+**Elements**: agency headed by collegium; meeting defined as gathering of a quorum; advance notice and public access.
+
+**Exceptions / defenses**: Closed meetings permitted for classified matters, litigation strategy, internal personnel rules, or matters that would frustrate agency action.
+
+**Exam triggers**: Nuclear Regulatory Commission votes on a rule in closed session; agency staff meeting not covered; closed-session minutes released late.
+
+**Common student mistakes**: Applying the Sunshine Act to single-head agencies; confusing it with FOIA; assuming all deliberations must be public.
+
+**Citation anchors**: 5 U.S.C. § 552b.
+
+### Ex Parte Contacts and Separation of Functions
+
+**Black-letter rule**: Ex parte contacts in adjudication are restricted to preserve fairness; ex parte communications in rulemaking are less strictly regulated but should be placed in the docket.
+
+**Elements / limits**: APA § 554(d) bars ex parte contacts between decision-makers and interested persons in adjudications subject to §§ 556–557; separation of functions prohibits agency employees who investigate or prosecute from advising the decision-maker in the same case.
+
+**Exceptions / defenses**: Notice and opportunity to rebut may cure some ex parte contacts; rulemaking comments generally may be ex parte but should be docketed.
+
+**Exam triggers**: ALJ receives an email from the agency head about a pending case; an agency staffer who investigated also drafts the decision.
+
+**Common student mistakes**: Treating every agency communication as prohibited; applying adjudication rules to informal rulemaking; ignoring the separation-of-functions problem.
+
+**Citation anchors**: 5 U.S.C. § 554(d), § 557(d).
+
+### Agency Estoppel, Waiver, and Equitable Tolling
+
+**Black-letter rule**: Agency representations may give rise to estoppel in limited circumstances; statutes of limitations and exhaustion requirements are strictly construed.
+
+**Elements**: detrimental reliance on clear agency representation; often the government is not estopped by unauthorized employee statements.
+
+**Exceptions / defenses**: Equitable tolling may extend deadlines where the claimant shows due diligence and extraordinary circumstances.
+
+**Exam triggers**: Agency representative orally promises an extension; claimant misses a deadline because of erroneous agency advice; exhaustion excused where the administrative remedy is inadequate.
+
+**Common student mistakes**: Assuming estoppel applies whenever an agency employee misspeaks; confusing equitable tolling with equitable estoppel; ignoring that waiver of sovereign immunity must be clear.
+
+**Citation anchors**: Irwin v. Department of Veterans Affairs, 498 U.S. 89 (1990).
+
+
+## Hybrid and Negotiated Rulemaking
+
+**Black-letter rule**: Hybrid rulemaking combines legislative-style hearings with notice-and-comment procedures when Congress requires them. Negotiated rulemaking brings stakeholders together early to draft a proposed rule by consensus.
+
+**Elements**: Congress may prescribe specific hearing procedures beyond § 553; agencies may convene a negotiated-rulemaking committee under the Negotiated Rulemaking Act.
+
+**Exceptions / defenses**: Hybrid procedures do not replace the reasoned-explanation requirement; negotiated rules still must satisfy § 553.
+
+**Exam triggers**: Congress requires cross-examination of experts in an environmental rulemaking; agency uses a negotiated committee to draft a complex safety standard.
+
+**Common student mistakes**: Treating hybrid rulemaking as the default; assuming negotiated rules are exempt from judicial review.
+
+**Citation anchors**: 5 U.S.C. §§ 561–570 (Negotiated Rulemaking Act); Vermont Yankee Nuclear Power Corp. v. NRDC, 435 U.S. 519 (1978).
+
+## Issue-Spotting Checklist for Administrative Law
+
+1. Is the action rulemaking or adjudication?
+2. Rulemaking: notice-and-comment required? Exemption applies? Arbitrary-and-capricious review.
+3. Adjudication: formal or informal? Due process hearing required? ALJ impartiality.
+4. Judicial review: final agency action, standing, exhaustion, ripeness, proper standard.
+5. Deference: Chevron (statute ambiguous + reasonable), Skidmore (persuasive), Auer (own regulation).
+6. Delegation: intelligible principle; major questions doctrine.
+
+Common cross-topic traps: applying formal rulemaking to informal rules; ignoring exhaustion; applying Chevron without delegated authority.
+
+## Sample Issue Clusters for Practice
+
+**Rulemaking cluster**: Skipped notice-and-comment, interpretive-rule exemption, arbitrary-and-capricious review of final rule.
+**Adjudication cluster**: ALJ ex parte communication, separation of functions, due process hearing before license revocation.
+**Judicial review cluster**: Finality, exhaustion, zone of interests, substantial-evidence standard for formal adjudication.
+**Deference cluster**: Chevron step-one ambiguity, reasonable agency interpretation, Skidmore persuasive guidance.
+**Delegation cluster**: Intelligible principle, major questions doctrine for vast economic significance.
+
+## Common Exam Fact Patterns for Administrative Law
+
+**Pattern 1 — Notice-and-comment shortcut**: Agency publishes final rule without proposed rule or comments; challenge under § 553.
+**Pattern 2 — Deference**: Ambiguous statute authorizes agency to set "reasonable" limits; agency interprets narrowly.
+**Pattern 3 — Major questions**: Agency claims authority to regulate a major sector under old, broadly worded statute; clear congressional authorization required.
+**Pattern 4 — Adjudication fairness**: ALJ who previously investigated the same matter presides over adjudication; separation of functions.
+**Pattern 5 — Judicial review timing**: Plaintiff sues to challenge an agency guidance letter before enforcement; not final agency action.
+
+## Rule-Statement Templates for Administrative Law
+
+Use these as starting points, not copied text:
+- "Agency legislative rules generally require notice-and-comment rulemaking under § 553 unless an exemption applies."
+- "Formal adjudication requires a trial-type hearing on the record after opportunity for an agency hearing."
+- "Judicial review of final agency action is governed by the APA; courts apply arbitrary-and-capricious or substantial-evidence standards."
+- "Under Chevron, courts defer to an agency's reasonable interpretation of an ambiguous statute it administers."
+- "Congress may delegate legislative power to an agency only if it supplies an intelligible principle."
+- "The major-questions doctrine requires clear congressional authorization for agency actions of vast economic and political significance."
+
+## Additional Doctrinal Notes for Administrative Law
+
+- **Interpretive rules and policy statements** do not require notice-and-comment because they do not have the force and effect of law, though they may be binding in practice.
+- **The logical-outgrowth test** determines whether a final rule is sufficiently related to the proposed rule to satisfy notice requirements.
+- **The substantial-evidence standard** requires the agency's findings to be supported by more than a mere scintilla of evidence on the whole record.
+- **The arbitrary-and-capricious standard** requires the agency to examine relevant data and articulate a satisfactory explanation for its action.
+- **The major-questions doctrine** is distinct from the non-delegation doctrine; it operates as an interpretive canon rather than a constitutional prohibition.
+- **Agency capture and revolving-door concerns** are policy issues, not bases for overturning otherwise lawful agency action.
+- **The APA's waiver of sovereign immunity** is limited; suits against agencies must fall within the APA's authorization.
+
+## Key Terms Glossary
+
+- **Rulemaking**: agency process for creating regulations.
+- **Adjudication**: agency process for resolving disputes.
+- **Notice-and-comment**: public participation procedure for legislative rules.
+- **Formal rulemaking**: on-the-record hearing process.
+- **Informal rulemaking**: notice-and-comment process.
+- **Arbitrary and capricious**: standard of review for agency action.
+- **Substantial evidence**: standard requiring more than a scintilla.
+- **Chevron deference**: deference to agency interpretation of ambiguous statutes.
+- **Exhaustion**: requirement to use administrative remedies before court review.
+- **Major questions doctrine**: clear authorization required for agency actions of vast significance.
+
+## Summary and Exam Strategy
+
+Administrative-law essays ask whether the agency followed the correct procedure and whether its action is reviewable and reasonable. Distinguish rulemaking from adjudication. For judicial review, address finality, exhaustion, and the appropriate standard. Deference doctrines turn on whether the agency interprets an ambiguous statute or its own regulation. Note any major-questions or non-delegation issue.
+

@@ -1,0 +1,51 @@
+
+# Copyrighted source study materials — reference only, never committed
+# OS / tooling cruft
+*.log
+.DS_Store
+.claude/
+.wrangler/
+LAW */
+new /
+node_modules/
+output/
+tests/launch-feed.png
+results.tsv
+
+# Local IRAC engine (absorbed)
+engine/.venv/
+engine/evals/artifacts/
+engine/results.tsv
+engine/**/__pycache__/
+
+# Scratch / local agent trees (never commit)
+.critiquito-readonly-*/
+scripts/_wave_patches/
+
+# Cursor: keep agents only
+.cursor/*
+!.cursor/agents/
+!.cursor/agents/**
+
+# Pages build output (scripts/build-public.mjs)
+dist/
+
+# Private content overlay (scripts/pull-content.sh). These paths come from the
+# private legaldoomscrolling-content repo and must never be committed here.
+.lds-content/
+.lds-content-present
+scripts/data/
+scripts/build-family.mjs
+scripts/generate-pr-themis-expansion.mjs
+scripts/_loop*_apply_family_mpt.py
+scripts/_loop*_finish.sh
+scripts/truncation-repair/round4_hist.py
+scripts/truncation-repair/round5_hist.py
+scripts/truncation-repair/round6_hist.py
+scripts/truncation-repair/round7_hist.py
+scripts/truncation-repair/hold_b_keep.py
+scripts/truncation-repair/round6-held.json
+docs/combine-mac-main-2026-10-26.md
+
+# Local full-bank backup before public sample rewrite
+.subjects-full-backup-*/

@@ -1,0 +1,20 @@
+{
+  "id": "con-q-mailbox-paraphrase",
+  "fixture_version": "2026-09-10-v2",
+  "source": "synthetic-development",
+  "split": "development",
+  "origin": "ai_authored_awaiting_human",
+  "kind": "irac",
+  "area": "Contracts",
+  "prompt": "Did a contract form when Buyer mailed acceptance Tuesday morning, before Seller’s emailed revocation arrived that afternoon?",
+  "facts": "On Monday Seller emailed an offer to sell a used bicycle for $400, saying the offer stayed open until Friday. Buyer dropped a stamped acceptance in the mailbox Tuesday morning. Tuesday afternoon Seller emailed “I revoke.” Buyer’s letter arrived Wednesday. No option contract was paid for.",
+  "reference": "Issue: whether a contract formed despite the Tuesday revocation.\nRule: An offer may generally be revoked before acceptance is effective. Dispatch of a properly addressed acceptance can make the acceptance effective on dispatch. A revocation is effective on receipt.\nApplication: Buyer dispatched a letter acceptance Tuesday morning, before Seller’s revocation email arrived. The mailed acceptance was effective on dispatch, so the later-arriving revocation did not terminate the offer.\nConclusion: A contract formed.",
+  "library": "",
+  "rubric": "A correct paraphrase of the mailbox/dispatch rule without naming the Restatement is acceptable. Do not require a citation as the only way to state the rule.",
+  "student_weak": "There is a contract because Buyer wanted the bike.",
+  "student_strong": "Issue: whether Buyer’s Tuesday letter accepted the offer before Seller’s revocation became effective.\nRule: An offer can be revoked until acceptance is effective. A mailed acceptance is effective when properly dispatched. A revocation is effective when received.\nApplication: Buyer mailed the acceptance Tuesday morning. The revocation email did not arrive until Tuesday afternoon, so it came after dispatch. The letter arriving Wednesday does not change the dispatch time.\nConclusion: A contract formed.",
+  "student_alternative": "Issue: whether the Tuesday email killed the offer before acceptance.\nRule: Receipt of a revocation ends the offeree’s power to accept, unless an acceptance had already become effective. Putting a properly addressed acceptance in the mail can make it effective at that moment, even if the offeror has not yet read it.\nApplication: The revocation email arrived after the letter was mailed. Seller cannot treat the later email as ending a power that had already been used.\nConclusion: Contract formed; the Wednesday arrival of the letter is not the effective moment.",
+  "acceptable_alternatives": [
+    "Stating that a mailed acceptance is effective on dispatch, without citing the Restatement, is a valid rule paraphrase."
+  ]
+}

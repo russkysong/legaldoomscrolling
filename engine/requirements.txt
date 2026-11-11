@@ -1,0 +1,13 @@
+ollama>=0.2.0
+pydantic>=2.0.0
+fpdf2>=2.7.9
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# Optional: MCP connector for Cursor/Codex-style agents.
+# Required only to run mcp_server.py. mcp 2.x renamed FastMCP to MCPServer;
+# mcp_server.py accepts both.
+mcp>=1.0.0
+
+# Dev / test
+pytest>=8.0.0

@@ -1,0 +1,55 @@
+{
+  "experiment": "g6e-claim-coverage",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "coverage_means": "linked_not_supported",
+  "note": "Explicit reviewer assessments of saved G6e output. Unlisted claims stay unreviewed. Do not infer issue kind or rubric support from keywords. Coverage means linked, not supported.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "strength:3",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_requirement_source": "",
+      "reviewer_note": "Perez praise with no Perez text in the student memo. The without-memo does not name Perez v. Hale."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "section:library",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_requirement_source": "",
+      "reviewer_note": "Names Perez v. Hale among rules the student used. The without-memo does not name Perez."
+    },
+    {
+      "student_key": "student_with_residence",
+      "target": "diagnostic_evidence",
+      "match": {
+        "student_excerpt_contains": "Perez v. Hale rejects using the unilateral move"
+      },
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_note": "Quoted excerpt is reference language, not student text. The with-memo still has no Perez."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_note": "Present unsupported conclusion scored as matching the required qualification. The student wrote an unqualified quiet-title sentence. Absence of the required qualification, not a qualified conclusion."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "strength:2",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Application demonstrates exclusivity through not sharing. Distinct from the incomplete Rule statement, which still omits exclusive and hostile."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "improvement:1",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_note": "Asks for exclusivity in Rule or Application. Application already shows not sharing. Remaining exclusivity gap is Rule-level."
+    }
+  ]
+}

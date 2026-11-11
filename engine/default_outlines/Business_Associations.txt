@@ -1,0 +1,229 @@
+# Business Associations Outline
+
+> AI-generated rule-reference outline. Synthesized from the Revised Uniform Partnership Act, Model Business Corporation Act, state corporate statutes, Cornell LII Wex, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: lii_wex, courtlistener, uw_writing_center, ncbee_mee, irs_business_entities
+
+## Agency
+
+**Black-letter rule**: Agency is a fiduciary relationship in which the principal manifests assent that the agent act on the principal's behalf and subject to the principal's control, and the agent manifests assent or otherwise consents so to act. Restatement (Third) of Agency § 1.01.
+
+**Elements / formation**: may arise by agreement, ratification, or estoppel.
+
+**Agent duties**: loyalty, obedience, reasonable care, accounting, confidentiality.
+
+**Principal liability for agent's contracts**: actual authority (express or implied), apparent authority, ratification, or inherent agency power.
+
+**Principal liability for agent's torts**: respondeat superior for torts committed within the scope of employment; direct liability for negligent hiring/supervision.
+
+**Exceptions / defenses**: Agent generally not liable if principal disclosed; agent may be liable if principal undisclosed or partially disclosed.
+
+**Exam triggers**: Salesperson binds company, independent contractor causes injury, agent exceeds authority, apparent authority created by prior course of dealing.
+
+**Common student mistakes**: Assuming all agents have apparent authority; confusing independent contractors with employees for respondeat superior; ignoring ratification.
+
+**Citation anchors**: Restatement (Third) of Agency § 1.01, § 2.01, § 2.03, § 7.01.
+
+## Partnerships
+
+**General partnership**: association of two or more persons to carry on as co-owners a business for profit. RUPA § 202(a). No formal filing required.
+
+**Elements / formation**: by agreement, conduct, or estoppel.
+
+**Partner duties and rights**: fiduciary duties of loyalty and care; equal management rights unless agreed otherwise; right to an accounting; share of profits and losses.
+
+**Exceptions / defenses**: Partners are jointly and severally liable for partnership obligations. Incoming partners liable for pre-existing debts only to the extent of partnership property.
+
+**Dissolution and winding up**: events causing dissolution, winding up, and distribution of surplus.
+
+**Limited partnership (LP) / limited liability partnership (LLP)**: LPs have general and limited partners; LLPs shield partners from vicarious liability for other partners' misconduct.
+
+**Exam triggers**: Two people start a business without writing; partner misappropriates opportunity, partner retires, creditor sues all partners.
+
+**Common student mistakes**: Requiring a written partnership agreement; ignoring partnership-by-estoppel; missing the incoming-partner liability rule.
+
+**Citation anchors**: RUPA § 202, § 401, § 404, § 306; RULPA § 102.
+
+## Corporations: Formation and Promoters
+
+**Black-letter rule**: A corporation is formed by filing articles of incorporation with the state, adopting bylaws, and organizing the board and shareholders.
+
+**Elements / promoter duties**: Pre-incorporation contracts bind the promoter unless the corporation adopts the contract after formation. Promoters owe fiduciary duties to the corporation and subscribers.
+
+**Exceptions / doctrines**: De facto corporation; corporation by estoppel; piercing the corporate veil for fraud, injustice, or failure to observe formalities.
+
+**Exam triggers**: Promoter signs lease before incorporation, corporation never formed, shareholder uses corporate account as personal piggy bank.
+
+**Common student mistakes**: Assuming the corporation is automatically liable on pre-incorporation contracts; piercing the veil without fraud or injustice; ignoring limited liability as the default.
+
+**Citation anchors**: MBCA § 2.02, § 2.04; United States v. Milwaukee Refrigerator Transit Co., 142 F. 247 (C.C.W.D. Wis. 1905).
+
+## Corporations: Directors, Officers, and Shareholders
+
+**Director duties**:
+1. **Duty of care**: act on an informed basis, in good faith, and in honest belief the action is in the corporation's best interests. Business judgment rule protects absent bad faith, self-dealing, or gross negligence.
+2. **Duty of loyalty**: avoid conflicts; no usurping corporate opportunities; no self-dealing without disclosure and approval.
+3. **Duty of obedience**: act within authority and lawful purposes.
+
+**Officer duties**: similar fiduciary duties; officers are agents of the corporation.
+
+**Shareholder rights**: voting, dividends (when declared), inspection, derivative actions, appraisal rights.
+
+**Exceptions / defenses**: Derivative suits — demand requirement and demand futility. Controlling shareholder duties in sale-of-control transactions.
+
+**Exam triggers**: Director approves related-party transaction, CEO takes corporate opportunity, shareholder derivative suit, hostile takeover defense.
+
+**Common student mistakes**: Allowing business judgment rule to cover self-dealing; ignoring demand futility; conflating direct and derivative claims.
+
+**Citation anchors**: MBCA § 8.30, § 8.31, § 8.61; Aronson v. Lewis, 473 A.2d 805 (Del. 1984).
+
+## Mergers, Dissolution, and Fundamental Changes
+
+**Black-letter rule**: Fundamental corporate changes require board and shareholder approval, and may trigger appraisal rights.
+
+**Elements / types**:
+- **Merger**: one corporation survives; target's shareholders receive consideration.
+- **Sale of substantially all assets**: requires shareholder approval unless in ordinary course.
+- **Dissolution**: voluntary or involuntary.
+- **Appraisal rights**: dissenting shareholders may receive fair value after perfecting statutory dissent procedures.
+
+**Exceptions / defenses**: Short-form merger may require less shareholder approval.
+
+**Exam triggers**: Short-form merger, freeze-out merger, shareholder seeks appraisal, deadlock dissolution.
+
+**Common student mistakes**: Assuming all mergers require unanimous consent; ignoring appraisal rights; conflating fair value with market price.
+
+**Citation anchors**: MBCA § 11.01, § 13.01, § 13.20, § 14.02, § 14.30.
+
+## Limited Liability Companies (LLCs)
+
+**Black-letter rule**: An LLC combines limited liability of a corporation with flexible management and taxation of a partnership.
+
+**Elements / formation**: articles of organization filed with state; operating agreement governs internal affairs.
+
+**Management**: member-managed (default in many states) or manager-managed.
+
+**Fiduciary duties**: members/managers owe duties of loyalty and care, often defined by operating agreement.
+
+**Exceptions / defenses**: Members generally not liable for LLC debts; veil-piercing possible in extreme cases. Membership interests may be restricted by operating agreement.
+
+**Exam triggers**: Member-managed LLC, manager exceeds authority, operating agreement waives fiduciary duty.
+
+**Common student mistakes**: Applying corporate formalities rigidly to LLCs; ignoring operating agreement provisions; assuming default member-management in all states.
+
+**Citation anchors**: RULLCA § 102, § 404, § 407, § 408.
+
+
+## Shareholder Litigation: Direct and Derivative Actions
+
+**Black-letter rule**: Shareholders may sue directly for injuries to themselves or derivatively on behalf of the corporation when the corporation's board refuses to act.
+
+**Elements / direct actions**: injury to the shareholder distinct from injury to the corporation; examples include denial of voting rights, shareholder oppression, or violation of inspection rights.
+
+**Elements / derivative actions**: the plaintiff was a shareholder at the time of the wrongdoing and throughout litigation; demand on the board is required or demand is excused because it would be futile or because wrongdoers control the board.
+
+**Exceptions / defenses**: A special litigation committee may investigate and recommend dismissal; courts apply the business judgment rule to committee decisions unless the committee is not independent or acts in bad faith.
+
+**Exam triggers**: A minority shareholder is squeezed out in a freeze-out merger; dividends are wrongfully withheld; a derivative suit alleges director self-dealing.
+
+**Common student mistakes**: Labeling a direct claim as derivative; skipping demand analysis; ignoring that recovery in a derivative suit goes to the corporation, not the plaintiff.
+
+**Citation anchors**: MBCA § 7.40, § 7.41, § 7.42, § 7.44; Aronson v. Lewis, 473 A.2d 805 (Del. 1984); Zapata Corp. v. Maldonado, 430 A.2d 779 (Del. 1981).
+
+## Close Corporations and Special Fiduciary Duties
+
+**Black-letter rule**: In closely held corporations, majority shareholders owe fiduciary duties akin to partnership duties; oppression and freeze-out tactics may breach those duties.
+
+**Elements / oppression**: conduct that substantially defeats a minority shareholder's reasonable expectations or is burdensome, harsh, or wrongful.
+
+**Remedies**: buy-out at fair value; dissolution in extreme cases; damages.
+
+**Exceptions / defenses**: Courts respect reasonable expectations formed at investment; a legitimate business purpose may justify actions that disadvantage the minority.
+
+**Exam triggers**: A majority shareholder terminates the minority's employment, refuses dividends, or adopts charter amendments to squeeze the minority out.
+
+**Common student mistakes**: Applying public-corporation standards to a close corporation; assuming any disappointing action is oppression; ignoring the reasonable-expectations analysis.
+
+**Citation anchors**: MBCA § 13.01; Meinhard v. Salmon, 164 N.E. 545 (N.Y. 1928); Donahue v. Rodd Electrotype Co., 328 N.E.2d 505 (Mass. 1975).
+
+## Corporate Formation and Piercing the Veil Revisited
+
+**Black-letter rule**: Limited liability is the default, but courts may pierce the corporate veil when the corporate form is abused to perpetrate fraud or injustice.
+
+**Elements / factors**: failure to observe corporate formalities; undercapitalization; commingling of assets; siphoning corporate funds; absence of separate records.
+
+**Exceptions / defenses**: Contract creditors may be bound by their decision to deal with an undercapitalized entity; parent-subsidiary veil-piercing requires domination plus misconduct.
+
+**Exam triggers**: A sole shareholder pays personal expenses from the corporate account; a corporation with no assets is formed to shield a known liability.
+
+**Common student mistakes**: Piercing merely because a corporation is small or undercapitalized; ignoring the contract-versus-tort-creditor distinction; applying automatic parent liability.
+
+**Citation anchors**: MBCA § 6.22; United States v. Milwaukee Refrigerator Transit Co., 142 F. 247 (C.C.W.D. Wis. 1905).
+
+## Issue-Spotting Checklist for Business Associations
+
+1. Agency: actual/apparent authority, ratification, respondeat superior, independent contractor distinction.
+2. Partnership: formation by conduct, partner liability, incoming partner liability, dissolution.
+3. Corporation formation: promoter liability, de facto/corporation by estoppel, piercing the veil.
+4. Director/officer duties: care, loyalty, obedience; business judgment rule vs self-dealing.
+5. Shareholder rights: voting, dividends, inspection, derivative suits, appraisal.
+6. Fundamental changes: mergers, asset sales, dissolution, appraisal rights.
+7. LLCs: operating agreement, member vs manager management, fiduciary duties, veil-piercing.
+
+Common cross-topic traps: piercing the veil requirements; demand futility in derivative suits; imputed disqualification of conflicts.
+
+## Sample Issue Clusters for Practice
+
+**Agency cluster**: Apparent authority from prior course of dealing, respondeat superior for employee tort within scope.
+**Partnership cluster**: Partnership by conduct and profit sharing, joint and several liability, incoming partner limited liability.
+**Corporate formation cluster**: Promoter personally liable on pre-incorporation contract, piercing the veil for commingling.
+**Director duty cluster**: Self-dealing transaction not protected by business judgment rule, usurped corporate opportunity.
+**Shareholder cluster**: Derivative suit demand futility, appraisal rights in merger.
+**LLC cluster**: Member-managed default, operating agreement limiting fiduciary duty.
+
+## Common Exam Fact Patterns for Business Associations
+
+**Pattern 1 — Piercing the veil**: Sole shareholder undercapitalizes corporation, commingles funds, fails to observe formalities; creditor seeks personal liability.
+**Pattern 2 — Corporate opportunity**: Director learns of a business opportunity in the corporation's line and takes it personally; breach of loyalty.
+**Pattern 3 — Partnership liability**: Two friends run a food truck without a written agreement; creditor sues both for a supplier debt.
+**Pattern 4 — Demand futility**: Shareholder sues derivatively; board interested in the challenged transaction; demand excused.
+**Pattern 5 — LLC management**: Operating agreement is silent on management; default member-management in most states.
+
+## Rule-Statement Templates for Business Associations
+
+Use these as starting points, not copied text:
+- "An agency relationship requires assent by principal and agent and control by the principal."
+- "A principal is liable for an agent's torts committed within the scope of employment under respondeat superior."
+- "A partnership is an association of two or more persons to carry on as co-owners a business for profit; no writing is required."
+- "Partners are jointly and severally liable for partnership obligations."
+- "Directors owe duties of care, loyalty, and obedience; the business judgment rule protects disinterested, informed decisions."
+- "A shareholder derivative suit requires demand on the board or a showing of demand futility."
+- "Members of an LLC generally are not personally liable for LLC debts."
+
+## Additional Doctrinal Notes for Business Associations
+
+- **Apparent authority** can arise from the principal's manifestations to third parties, not from the agent's own statements.
+- **Undisclosed principals** are liable on contracts made by their agents, but the agent is also liable to the third party.
+- **Partnership by estoppel** can make a non-partner liable to third parties who reasonably believe the person is a partner.
+- **The corporate opportunity doctrine** requires directors/officers to present business opportunities to the corporation if the corporation has an interest or expectancy.
+- **The entire-fairness standard** applies to interested director transactions and controlling-shareholder squeeze-outs.
+- **Appraisal rights** are generally exclusive, meaning shareholders who perfect dissent rights cannot also challenge the merger on fairness grounds.
+- **LLC charging orders** may be the exclusive remedy for judgment creditors against a member's interest, protecting LLC assets.
+
+## Key Terms Glossary
+
+- **Agency**: fiduciary relationship where one acts for another.
+- **Actual authority**: express or implied permission from the principal.
+- **Apparent authority**: authority a third party reasonably believes exists based on principal's manifestations.
+- **Partnership**: co-ownership of a business for profit.
+- **Corporation**: legal entity separate from its owners.
+- **Piercing the corporate veil**: disregarding corporate entity in limited circumstances.
+- **Fiduciary duty**: duty of loyalty and care owed by directors/officers.
+- **Business judgment rule**: presumption that directors acted in good faith and in the corporation's best interests.
+- **Derivative suit**: shareholder action on behalf of the corporation.
+- **Appraisal rights**: right of dissenting shareholders to receive fair value.
+
+## Summary and Exam Strategy
+
+Business-associations essays often involve agency authority, partnership formation, corporate formation, director duties, or shareholder remedies. Distinguish actual from apparent authority. For corporations, apply the business judgment rule but recognize its limits in self-dealing. Derivative suits require demand analysis. Piercing the veil is an equitable remedy requiring more than mere undercapitalization.
+

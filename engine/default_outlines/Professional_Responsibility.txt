@@ -1,0 +1,221 @@
+# Professional Responsibility Outline
+
+> AI-generated rule-reference outline. Synthesized from the ABA Model Rules of Professional Conduct, state bar ethics opinions, Cornell LII Wex, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: aba_model_rules, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Regulation of the Legal Profession and the Lawyer-Client Relationship
+
+**Black-letter rule**: Lawyers are licensed by states and governed by rules of professional conduct. The ABA Model Rules are the basis for most state rules.
+
+**Elements of lawyer-client relationship**: may arise by agreement, appearance in proceeding, or conduct manifesting assent to representation.
+
+**Scope of representation**: lawyer must abide by client's decisions concerning objectives and consult with client about means. Model Rule 1.2.
+
+**Competence**: lawyer must provide competent representation requiring legal knowledge, skill, thoroughness, and preparation. Model Rule 1.1.
+
+**Exceptions / defenses**: Diligence and communication duties. Model Rules 1.3, 1.4.
+
+**Exam triggers**: Lawyer misses deadline, fails to return calls, ignores client's objective.
+
+**Common student mistakes**: Allowing lawyer to overrule client's objectives; confusing competence with malpractice.
+
+**Citation anchors**: ABA Model Rule 1.1, 1.2, 1.3, 1.4.
+
+## Confidentiality
+
+**Black-letter rule**: A lawyer may not reveal information relating to the representation of a client unless the client gives informed consent, the disclosure is impliedly authorized, or an exception applies. Model Rule 1.6.
+
+**Elements / exceptions**:
+- Prevent reasonably certain death or bodily harm.
+- Prevent client from committing a crime or fraud likely to injure financial interests and using lawyer's services.
+- Establish a claim or defense in a controversy between lawyer and client.
+- Comply with court order or other law.
+
+**Exceptions / defenses**: Past crimes generally protected unless disclosure required by other law or necessary for lawyer's defense.
+
+**Exam triggers**: Client confesses to past crime, client plans future fraud, lawyer subpoenaed for client communications.
+
+**Common student mistakes**: Revealing confidential information to prevent any crime; confusing confidentiality with the attorney-client privilege; revealing information without client consent when no exception applies.
+
+**Citation anchors**: ABA Model Rule 1.6; Restatement (Third) of the Law Governing Lawyers § 59, § 60, § 66.
+
+## Conflicts of Interest
+
+**Black-letter rule**: A lawyer shall not represent a client if the representation involves a concurrent conflict of interest unless the lawyer reasonably believes they can represent both, the representation is not prohibited by law, and each affected client gives informed consent. Model Rule 1.7.
+
+**Elements / types**:
+- Concurrent conflicts: directly adverse interests; significant risk that representation will be materially limited.
+- Former client conflicts: same or substantially related matter with materially adverse interests unless former client consents. Model Rule 1.9.
+
+**Exceptions / defenses**: Imputed disqualification within a firm; screening exceptions for government and non-lawyer personnel in some situations.
+
+**Exam triggers**: Lawyer represents opposing parties in unrelated matters, lawyer's personal interest conflicts with client, lawyer leaves government and represents private client on same matter.
+
+**Common student mistakes**: Assuming informed consent cures every conflict; ignoring the substantially-related-matter test for former clients.
+
+**Citation anchors**: ABA Model Rule 1.7, 1.9, 1.10, 1.11, 1.12, 1.18.
+
+## Duties to the Tribunal and Third Persons
+
+**Candor toward the tribunal**: lawyer shall not knowingly make false statements of material fact or law, fail to disclose controlling adverse legal authority, offer false evidence, or engage in fraud. Model Rule 3.3.
+
+**Fairness to opposing party and counsel**: no obstructing access to evidence, falsifying evidence, or frivolous discovery. Model Rule 3.4.
+
+**Impartiality and decorum**: no improper influence on judges. Model Rule 3.5.
+
+**Truthfulness in statements to others**: no knowingly false statements of material fact or law to third persons. Model Rule 4.1.
+
+**Exceptions / defenses**: Confidentiality may limit disclosure even when correcting tribunal.
+
+**Exam triggers**: Lawyer knows client will lie, discovers perjured testimony, offers fabricated document.
+
+**Common student mistakes**: Allowing the false testimony because of zealous advocacy; disclosing confidential information unnecessarily.
+
+**Citation anchors**: ABA Model Rule 3.3, 3.4, 3.5, 4.1.
+
+## Fees, Client Funds, and Advertising
+
+**Fees**: lawyer may not make an agreement for, charge, or collect an unreasonable fee. Model Rule 1.5.
+
+**Client funds**: lawyer must hold client property separate from own property; maintain records; promptly deliver funds. Model Rule 1.15.
+
+**Advertising and solicitation**: truthful, non-misleading advertising; restrictions on in-person solicitation for profit. Model Rules 7.1, 7.2, 7.3.
+
+**Exceptions / defenses**: Contingency fees prohibited in criminal and domestic-representation matters; referral fees generally prohibited unless client consents and division is proportional.
+
+**Exam triggers**: Contingency fee in criminal or domestic case, commingled client funds, misleading billboard.
+
+**Common student mistakes**: Assuming contingency fees are allowed in all cases; ignoring the prohibition on commingling.
+
+**Citation anchors**: ABA Model Rule 1.5, 1.15, 7.1, 7.2, 7.3.
+
+## Reporting Misconduct and Professional Discipline
+
+**Black-letter rule**: A lawyer who knows that another lawyer has committed a violation raising a substantial question as to honesty, trustworthiness, or fitness may report it to the appropriate professional authority. Model Rule 8.3.
+
+**Exceptions / defenses**: Information protected by confidentiality may not be revealed unless disclosure is permitted by Rule 1.6.
+
+**Unauthorized practice of law**: lawyer may not assist non-lawyers in unauthorized practice. Model Rule 5.5.
+
+**Exam triggers**: Lawyer learns colleague stole client funds, paralegal gives legal advice, lawyer suspended in one state practices in another.
+
+**Common student mistakes**: Revealing confidential information to report misconduct when Rule 1.6 forbids it; ignoring mandatory reporting of serious misconduct.
+
+**Citation anchors**: ABA Model Rule 8.3, 8.4, 5.5.
+
+
+## The Lawyer as Advisor and Meritorious Claims
+
+**Black-letter rule**: A lawyer shall not bring or defend a proceeding unless there is a basis in law and fact for doing so; the lawyer also must advise the client about the law and the practical consequences of conduct. Model Rule 3.1.
+
+**Elements / counseling duty**: explain the law; discuss advantages and risks; respect the client's right to decide objectives; do not assist the client in crime or fraud.
+
+**Exceptions / defenses**: A good-faith argument for extension or modification of existing law is permitted; a client may choose a lawful objective even if unwise.
+
+**Exam triggers**: A lawyer drafts a contract known to be part of a securities fraud; a client wants to file a frivolous lawsuit; a lawyer pressures a client to settle against the client's wishes.
+
+**Common student mistakes**: Allowing the lawyer to overrule a lawful client objective; confusing a frivolous claim with a long-shot claim; ignoring the prohibition on assisting future crime or fraud.
+
+**Citation anchors**: ABA Model Rule 1.2, 1.4, 1.16, 2.1, 3.1.
+
+## Pro Bono, Access to Justice, and Professional Discipline
+
+**Black-letter rule**: Most states encourage, but do not mandate, pro bono service and support contributions to legal-services organizations. Discipline may be imposed for violations of the rules of professional conduct.
+
+**Elements / discipline**: bar counsel investigates; the respondent receives notice and a hearing; sanctions range from a private reprimand to disbarment.
+
+**Reinstatement**: a disciplined lawyer may petition for reinstatement after showing rehabilitation, compliance with conditions, and fitness to practice.
+
+**Malpractice vs. discipline**: malpractice is civil negligence causing client loss; discipline is public regulation of fitness, though the same act may give rise to both.
+
+**Exceptions / defenses**: Discipline cannot be based on protected speech or conduct outside practice unless it reflects adversely on fitness.
+
+**Exam triggers**: A lawyer fails to file a suit within the limitations period; a suspended lawyer practices; the bar seeks disbarment for repeated trust-account violations.
+
+**Common student mistakes**: Conflating malpractice damages with disciplinary sanctions; assuming every ethical lapse automatically results in disbarment; ignoring the rehabilitation and reinstatement process.
+
+**Citation anchors**: ABA Model Rule 6.1, 8.4, 8.5.
+
+
+## Technology Competence and Confidentiality in Electronic Communications
+
+**Black-letter rule**: Lawyers must maintain competence in relevant technology and take reasonable precautions to protect confidential client information in electronic communications and storage. Model Rule 1.1 comment and Rule 1.6.
+
+**Elements / precautions**: encryption where appropriate; secure storage; informed client consent for unusual risks; training on common cyber threats.
+
+**Exceptions / defenses**: A lawyer need not be an IT expert but must understand the risks and options enough to advise and protect the client.
+
+**Exam triggers**: Lawyer stores client files on an unencrypted, shared drive; lawyer emails privileged documents to the wrong recipient.
+
+**Common student mistakes**: Assuming email is per se confidential; ignoring the duty to remediate an inadvertent disclosure.
+
+**Citation anchors**: ABA Model Rule 1.1, 1.6; ABA Formal Opinion 477R.
+
+## Issue-Spotting Checklist for Professional Responsibility
+
+1. Formation and competence: scope of representation, client objectives, diligence, communication.
+2. Confidentiality: Rule 1.6 exceptions; distinguish confidentiality from privilege.
+3. Conflicts: current (Rule 1.7), former client (Rule 1.9), imputed disqualification, government lawyer screening.
+4. Duties to tribunal: candor (Rule 3.3), false evidence, controlling adverse authority.
+5. Duties to third persons: truthfulness (Rule 4.1), no improper influence.
+6. Fees and client funds: reasonableness (Rule 1.5), trust account (Rule 1.15).
+7. Advertising/solicitation: truthful ads, restrictions on in-person solicitation.
+8. Reporting misconduct: Rule 8.3, but confidentiality may bar disclosure.
+
+Common cross-topic traps: disclosing past crime as future crime/fraud; applying business judgment to self-dealing; ignoring mandatory reporting limits.
+
+## Sample Issue Clusters for Practice
+
+**Competence cluster**: Missed statute of limitations, failure to communicate settlement offer.
+**Confidentiality cluster**: Client's planned future fraud against bank, past crime must remain confidential.
+**Conflicts cluster**: Former client same substantially related matter, imputed disqualification in small firm.
+**Tribunal cluster**: Client plans perjury, lawyer's duty to correct false evidence vs confidentiality.
+**Fees/funds cluster**: Commingled client funds, unreasonable contingency fee in criminal case.
+**Misconduct cluster**: Colleague embezzlement from client trust account, reporting under Rule 8.3 limited by confidentiality.
+
+## Common Exam Fact Patterns for Professional Responsibility
+
+**Pattern 1 — Confidentiality vs future crime**: Client tells lawyer she plans to embezzle from employer tomorrow; Rule 1.6(b)(1) or (2) may permit disclosure.
+**Pattern 2 — Former client conflict**: Lawyer previously represented a company in contract disputes; now represents a plaintiff suing the company on a related contract.
+**Pattern 3 — False testimony**: Criminal defendant insists on testifying falsely about an alibi; Rule 3.3 candor and possible withdrawal.
+**Pattern 4 — Commingled funds**: Lawyer deposits client settlement check into general operating account; Rule 1.15 violation.
+**Pattern 5 — Reporting misconduct**: Lawyer learns partner stole from client trust account; Rule 8.3 vs Rule 1.6 confidentiality.
+
+## Rule-Statement Templates for Professional Responsibility
+
+Use these as starting points, not copied text:
+- "A lawyer must provide competent representation, including the legal knowledge, skill, thoroughness, and preparation reasonably necessary."
+- "A lawyer may not reveal information relating to the representation of a client unless the client gives informed consent or an exception applies."
+- "A lawyer shall not represent a client if the representation involves a concurrent conflict of interest unless each affected client gives informed consent."
+- "A lawyer may not knowingly make a false statement of material fact or law to a tribunal."
+- "A lawyer shall not charge or collect an unreasonable fee or unreasonably fail to explain a matter to the extent reasonably necessary to permit the client to make informed decisions."
+- "A lawyer who knows of another lawyer's serious misconduct raising substantial questions as to fitness may report it, subject to confidentiality."
+
+## Additional Doctrinal Notes for Professional Responsibility
+
+- **The attorney-client privilege** is an evidentiary rule held by the client and protects confidential communications made for legal advice.
+- **Work-product protection** is broader than privilege; it protects materials prepared in anticipation of litigation even if not communications.
+- **Informed consent** requires the client to understand the material risks and reasonably foreseeable ways the representation could be affected by a conflict.
+- **A lawyer representing an organization** represents the entity, not its officers or employees individually, and must report violations up the ladder if necessary.
+- **Subordinate lawyers** are not excused from ethics rules merely because they follow a supervising lawyer's orders.
+- **Lawyer advertising** must be truthful and not misleading; it may include client testimonials if not misleading.
+- **Pro bono and access-to-justice** obligations vary by state; some states require reporting of pro bono hours without mandating them.
+
+## Key Terms Glossary
+
+- **Competence**: legal knowledge, skill, thoroughness, and preparation reasonably necessary.
+- **Confidentiality**: duty not to reveal information relating to representation.
+- **Attorney-client privilege**: evidentiary protection for confidential communications for legal advice.
+- **Conflict of interest**: representation adversely affected by duties to another client or third person.
+- **Informed consent**: client's agreement after disclosure of material risks.
+- **Candor**: duty to be truthful to the tribunal.
+- **Zealous advocacy**: vigorous representation within the bounds of the law.
+- **Trust account**: separate account for client funds.
+- **Reasonable fee**: fee not excessive under the circumstances.
+- **Reporting misconduct**: duty to report serious lawyer misconduct, subject to confidentiality.
+
+## Summary and Exam Strategy
+
+Professional-responsibility essays are rule-driven. Identify the relevant Model Rule, then apply its elements to the facts. Conflicts questions require careful parsing of current vs former client and imputed disqualification. Confidentiality questions require distinguishing past crimes from future fraud. Candor-to-tribunal questions may conflict with confidentiality; state which rule governs and why.
+

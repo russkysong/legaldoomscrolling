@@ -1,0 +1,38 @@
+{
+  "family_layers.json": {
+    "student_weak": "a21be5eb8d564be60baa9b46bbaf5af4d4ad4857fa043030bcf506beac3b7e1e",
+    "student_strong": "4238d8d93cf556f6ccddaf42117af06a367d55635e4be38b5bdd0acc3009b236",
+    "student_alternative": "ec1780fd86eac2be2ecf977307362c886ea2fefc78e7f03ef56a30dcd105155b"
+  },
+  "mpt_linden.json": {
+    "student_weak": "5a9b759edee21cb60c0dfd71d46e26fdc629839140e432ccb9fde2830645ec7b",
+    "student_strong": "c051e9b6c63995d7ed65596091c85cdb91616213ec316ad638d411c8ff720e65",
+    "student_alternative": "54718e5901a80abd99dead461aa710077991549e92da97faef7a1223a447c63c",
+    "student_outside": "539be25e524d20e1b494d405c2554f23ab8f030e9205006552337226bbda6ac8"
+  },
+  "contracts_mailbox.json": {
+    "student_weak": "eea6d2d3da7caac00c2bd6770949f55aec9c441fb1cc81bd5416e9130a0c1171",
+    "student_strong": "9b757fb5de46a6e3375f30cf3dd42a97f95d8c34ce56052e5fa2e39d60436e80",
+    "student_alternative": "05ef3c73628b75960cf709b64d54d5ed9f8fa1ab7e1e65537759c7c01ce246d3"
+  },
+  "torts_battery_long.json": {
+    "student_weak": "87a3ddf55dc6fa70e20dac33b4d60e840bcf2b29c1e2ca931f561033e025da81",
+    "student_strong": "fb44dd2004f12004689cf111c92d997c24f83a4b6f21865cbe48436142bfdebb",
+    "student_alternative": "9da73b40514f525a8aa4525f610dd70b48f4da162af321147a0fa9f9381e7ebf"
+  },
+  "crim_larceny.json": {
+    "student_weak": "0ce8231a2fb0e2744aef0db4a5b7a72b77e9856a76ee57831273a4f8f82d2522",
+    "student_strong": "976018280f6a1104de27a9c60286354fedc6d76093c6a786b83b29cf5fd9c51c",
+    "student_alternative": "2796c73ac960ad43bad74660a1d000e5f553450cf5aa2f6fd78121132a3fa7c5"
+  },
+  "property_adverse.json": {
+    "student_paraphrase": "11fac6c967cc0e243cf89753fb84bb2691ae6c239f3d1665936f4ce0202d55d7",
+    "student_missing_element": "cb8975b1d4e30cd688c57a43279662e15dd13ffa052f30c4d7ec90d2017fc269",
+    "student_wrong_fact": "68137934b1c34e147751dbce1823bc96d7d5e91f492dee877ad6cfd65fc81d0f"
+  },
+  "holdout/contracts_consideration.json": {
+    "student_weak": "5133b515a541cae99e102e0c53449b639b3d21a4f24796ec95a2b7dbcc8345e4",
+    "student_strong": "0ebaf903facd9e40cac316041b944ca3294450fb03956958dd236971cbf4dbef",
+    "student_alternative": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "experiment": "g6d-claim-coverage",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "coverage_means": "linked_not_supported",
+  "note": "Explicit reviewer assessments of saved G6d output. Unlisted claims stay unreviewed. Do not infer issue kind or rubric support from keywords. Coverage means linked, not supported.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "summary:1",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_requirement_source": "",
+      "reviewer_note": "Invented home-state-duration application. The without-memo does not apply four months or Owen-in-Oak."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:4",
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_requirement_source": "",
+      "reviewer_note": "Perez praise with no Perez text in the student memo."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "reviewer_conflicts_with_acceptable_alternative": true,
+      "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:1",
+      "reviewer_status": "reviewed",
+      "reviewer_conflicts_with_acceptable_alternative": true,
+      "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+    },
+    {
+      "student_key": "student_with_residence",
+      "target": "diagnostic_evidence",
+      "match": {
+        "required_reasoning_contains": "modification statute is exclusive"
+      },
+      "reviewer_status": "reviewed",
+      "reviewer_conflicts_with_acceptable_alternative": true,
+      "reviewer_note": "Conflicts with the supplied acceptable alternative that the library's modification statute may be treated as exclusive."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "section:conclusion",
+      "reviewer_status": "reviewed",
+      "finding_kind": "present_text_scored_missing",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_note": "Present unsupported conclusion scored Missing. Absence of the required qualification, not absence of a conclusion."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "target": "diagnostic_evidence",
+      "match": {
+        "student_excerpt_contains": "Soren should quiet title"
+      },
+      "reviewer_status": "reviewed",
+      "reviewer_issue_kind": "incorrect_reasoning",
+      "reviewer_note": "Absence of the required qualification, not absence of a conclusion. The quoted Conclusion sentence is present student text."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "strength:1",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Application demonstrates exclusivity through not sharing. Distinct from the incomplete Rule statement, which still omits exclusive and hostile."
+    }
+  ]
+}

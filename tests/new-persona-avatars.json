@@ -1,0 +1,38 @@
+{
+  "_version": "15",
+  "pr": [
+    "avatars/outline-ork.jpg",
+    "avatars/docket-leaks.jpg",
+    "avatars/meme-brief.jpg",
+    "avatars/bar-anxiety.jpg",
+    "avatars/podcast-host.jpg",
+    "avatars/biglaw-assoc.jpg",
+    "avatars/bar-prep-influencer.jpg",
+    "avatars/reply-guy.jpg"
+  ],
+  "civpro": [
+    "avatars/cp-outline.jpg",
+    "avatars/cp-forum-shopper.jpg",
+    "avatars/cp-meme.jpg",
+    "avatars/cp-clerk.jpg",
+    "avatars/cp-bar-panic.jpg",
+    "avatars/cp-removal-bro.jpg",
+    "avatars/cp-reply-guy.jpg"
+  ],
+  "family": [
+    "avatars/fam-malik.jpg",
+    "avatars/fam-kenji.jpg",
+    "avatars/fam-omar.jpg",
+    "avatars/fam-arjun.jpg",
+    "avatars/fam-luis.jpg",
+    "avatars/fam-wei.jpg",
+    "avatars/fam-ibrahim.jpg",
+    "avatars/fam-diego.jpg"
+  ],
+  "mpt": [
+    "avatars/mpt-kwame.jpg",
+    "avatars/mpt-minjun.jpg",
+    "avatars/mpt-rafael.jpg",
+    "avatars/mpt-tarek.jpg"
+  ]
+}

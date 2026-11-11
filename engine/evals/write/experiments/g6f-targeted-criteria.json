@@ -1,0 +1,55 @@
+{
+  "experiment": "g6f-claim-ids",
+  "frozen_at": "2026-09-11",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "g6d_prompt_version": "2026-09-10-g6d",
+  "g6e_prompt_version": "2026-09-11-g6e",
+  "grade_prompt_version_target": "2026-09-11-g6f",
+  "g6e_artifact": "g6e-claim-ids-first-attempt.json",
+  "candidate_artifact": "g6f-claim-ids-first-attempt.json",
+  "do_not_overwrite": [
+    "g5-v3-baseline-first-attempt.json",
+    "g6-dev-first-attempt.json",
+    "g6c-dev-first-attempt.json",
+    "g6d-g6c-grounding-first-attempt.json",
+    "g6d-evidence-first-attempt.json",
+    "g6e-claim-ids-first-attempt.json"
+  ],
+  "review_method": "claim_by_claim_manual",
+  "checks_are": "candidate_findings_only",
+  "quote_match_is": "provenance_only",
+  "coverage_means": "linked_not_supported",
+  "hypothesis": "G6e asked for claim IDs but the JSON skeleton showed empty strings and the schema accepted empty claims and empty claim_id. Nonempty IDs, product-id shape, and a filled skeleton should make coverage a decoding constraint. Coverage means linked, not supported. Public Write schema stays unchanged.",
+  "cases": [
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without"
+    },
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with"
+    }
+  ]
+}

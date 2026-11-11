@@ -1,0 +1,490 @@
+{
+  "meta": {
+    "topic": "Wills, Trusts & Estates — public sample",
+    "subject": "Wills, Trusts & Estates",
+    "version": "public-sample-v1"
+  },
+  "personas": [
+    {
+      "id": "lapse",
+      "handle": "LapseAlert",
+      "name": "@LapseAlert",
+      "role": "blackletter",
+      "bio": "Public sample persona @LapseAlert.",
+      "avatar": {
+        "initials": "LA",
+        "color": "#27ae60",
+        "src": "avatars/gunner.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @LapseAlert"
+    },
+    {
+      "id": "wte-cast1",
+      "handle": "SampleWte1",
+      "name": "@SampleWte1",
+      "role": "trap",
+      "bio": "Public sample persona @SampleWte1.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#c0392b",
+        "src": "avatars/cast-ryan.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWte1"
+    },
+    {
+      "id": "wte-cast2",
+      "handle": "SampleWte2",
+      "name": "@SampleWte2",
+      "role": "hypo",
+      "bio": "Public sample persona @SampleWte2.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#16a085",
+        "src": "avatars/cast-tomas.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWte2"
+    },
+    {
+      "id": "wte-cast3",
+      "handle": "SampleWte3",
+      "name": "@SampleWte3",
+      "role": "plain",
+      "bio": "Public sample persona @SampleWte3.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#7f8c8d",
+        "src": "avatars/cast-wes.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWte3"
+    },
+    {
+      "id": "wte-frank",
+      "handle": "SampleWteFrank",
+      "name": "@SampleWteFrank",
+      "role": "case",
+      "bio": "Public sample persona @SampleWteFrank.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#2c3e50",
+        "src": "avatars/compliance-frank.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWteFrank"
+    },
+    {
+      "id": "wte-priv",
+      "handle": "SampleWtePriv",
+      "name": "@SampleWtePriv",
+      "role": "banter",
+      "bio": "Public sample persona @SampleWtePriv.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#8e44ad",
+        "src": "avatars/privilege-paul.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWtePriv"
+    },
+    {
+      "id": "wte-waiver",
+      "handle": "SampleWteWaiver",
+      "name": "@SampleWteWaiver",
+      "role": "etip",
+      "bio": "Public sample persona @SampleWteWaiver.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#2980b9",
+        "src": "avatars/waiver-wally.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWteWaiver"
+    },
+    {
+      "id": "wte-influ",
+      "handle": "SampleWteInflu",
+      "name": "@SampleWteInflu",
+      "role": "etip",
+      "bio": "Public sample persona @SampleWteInflu.",
+      "avatar": {
+        "initials": "SA",
+        "color": "#27ae60",
+        "src": "avatars/cp-reply-guy.jpg"
+      },
+      "archetype": "sample",
+      "energy": "sample",
+      "shelfLabel": "More from @SampleWteInflu"
+    }
+  ],
+  "rules": [
+    {
+      "id": "sample-execution",
+      "cite": "Sample UPC 2-502",
+      "short": "Sample will execution: writing, signature, and attestation formalities",
+      "topic": "execution",
+      "tags": [
+        "sample",
+        "core"
+      ],
+      "unit": 1,
+      "weight": 2
+    }
+  ],
+  "posts": [
+    {
+      "id": "p-sample-execution-thread",
+      "ruleId": "sample-execution",
+      "authorId": "wte-cast1",
+      "type": "thread",
+      "topic": "execution",
+      "createdOrder": 2,
+      "body": "Sample will execution: writing, signature, and attestation formalities (sample thread lead).",
+      "cards": [
+        {
+          "heading": "Blackletter",
+          "body": "Sample will execution: writing, signature, and attestation formalities"
+        },
+        {
+          "heading": "How it works",
+          "body": "Name the element, then apply it to the sample parties."
+        },
+        {
+          "heading": "Exam trap",
+          "body": "Do not swap in a neighboring doctrine."
+        },
+        {
+          "heading": "Sample close",
+          "body": "One clean rule statement beats a long outline dump."
+        }
+      ],
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "wte-cast2",
+          "kind": "trap",
+          "body": "Sample comment 1 from wte-cast2: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "wte-cast3",
+          "kind": "etip",
+          "body": "Sample comment 2 from wte-cast3: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "wte-frank",
+          "kind": "plain",
+          "body": "Sample comment 3 from wte-frank: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "wte-priv",
+          "kind": "hypo",
+          "body": "Sample comment 4 from wte-priv: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "wte-waiver",
+          "kind": "banter",
+          "body": "Sample comment 5 from wte-waiver: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "wte-influ",
+          "kind": "case",
+          "body": "Sample comment 6 from wte-influ: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    },
+    {
+      "id": "p-sample-execution",
+      "ruleId": "sample-execution",
+      "authorId": "lapse",
+      "type": "single",
+      "topic": "execution",
+      "createdOrder": 1,
+      "body": "Sample will execution: writing, signature, and attestation formalities. This is a public sample card for Wills, Trusts & Estates; the hosted bank overlays denser material at build time. Sample padding keeps the body long enough for see-more collapse in the feed smoke test: River City facts, Westport parties, and a closed record so the interface can exercise expand without shipping densified doctrine. Repeat the sample sentence so length exceeds the BODY_LIMIT used by run-feed-launch: the public tree is a stub, the private overlay restores the densified bank at deploy.",
+      "cards": null,
+      "comments": [
+        {
+          "id": "c1",
+          "authorId": "wte-cast1",
+          "kind": "trap",
+          "body": "Sample comment 1 from wte-cast1: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c2",
+          "authorId": "wte-cast2",
+          "kind": "etip",
+          "body": "Sample comment 2 from wte-cast2: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c3",
+          "authorId": "wte-cast3",
+          "kind": "plain",
+          "body": "Sample comment 3 from wte-cast3: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c4",
+          "authorId": "wte-frank",
+          "kind": "hypo",
+          "body": "Sample comment 4 from wte-frank: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c5",
+          "authorId": "wte-priv",
+          "kind": "banter",
+          "body": "Sample comment 5 from wte-priv: keep the call narrow and name the element before arguing outcome."
+        },
+        {
+          "id": "c6",
+          "authorId": "wte-waiver",
+          "kind": "case",
+          "body": "Sample comment 6 from wte-waiver: keep the call narrow and name the element before arguing outcome."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-sample-execution-1",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "variant",
+      "stem": "Sample hypo 1 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-2",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "variant",
+      "stem": "Sample hypo 2 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-3",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "variant",
+      "stem": "Sample hypo 3 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode variant. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-4",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "transfer",
+      "stem": "Sample hypo 4 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-5",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "transfer",
+      "stem": "Sample hypo 5 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-6",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "transfer",
+      "stem": "Sample hypo 6 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-7",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "transfer",
+      "stem": "Sample hypo 7 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-8",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "transfer",
+      "stem": "Sample hypo 8 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode transfer. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-9",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "synthesis",
+      "stem": "Sample hypo 9 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels even when the record already fixes every party's home state and the filing date",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    },
+    {
+      "id": "q-sample-execution-10",
+      "ruleId": "sample-execution",
+      "linkedPostId": "p-sample-execution",
+      "topic": "execution",
+      "mode": "synthesis",
+      "stem": "Sample hypo 10 for execution: River City shopkeeper Dana Chen sues Westport visitor Omar Ruiz in federal court after a warehouse scuffle. The complaint names the parties, the forum, and the dollar amount; the judge asks only the narrow sample question for mode synthesis. Which ruling best matches the sample blackletter on these facts?",
+      "options": [
+        "Apply the sample blackletter to the named parties and forum facts",
+        "Ignore citizenship and decide only on fairness labels",
+        "Treat a neighboring doctrine as if it controlled without elements",
+        "Dismiss because the dollar figure was written in words not digits"
+      ],
+      "correct": 0,
+      "explanation": "The sample bank trains the interface only. Pick the option that applies the posted blackletter to the named facts.",
+      "distractorNote": "Fairness labels, neighboring doctrines, and formatting quibbles are sample traps.",
+      "wrongExplanations": [
+        null,
+        "Fairness labels do not replace the sample blackletter elements on these named facts.",
+        "A neighboring doctrine is not the call; apply the posted sample rule instead.",
+        "Formatting of the dollar figure is not a sample jurisdictional element here."
+      ]
+    }
+  ]
+}

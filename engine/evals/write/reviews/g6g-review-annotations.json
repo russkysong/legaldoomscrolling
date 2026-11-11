@@ -1,0 +1,67 @@
+{
+  "experiment": "g6g-claim-coverage",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "coverage_means": "linked_not_supported",
+  "astra_ai_review": {
+    "date": "2026-09-12",
+    "not_human_gold": true,
+    "note": "Independent AI review of saved G6g notes. Confirmation does not convert these annotations into human-reviewed gold. Unlisted comments stay unreviewed."
+  },
+  "note": "Explicit reviewer assessments of saved G6g output. AI-authored. Independent AI review on 2026-09-12 did not convert these notes into human gold. Unlisted claims stay unreviewed. Do not infer issue kind from keywords. Coverage means linked, not supported. Product-clean completion is not a quality pass. Complete index versus a thin product is not complete structural attachment.",
+  "annotations": [
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "summary:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Exclusive-modification paraphrase is in the without-memo. That demonstrated reasoning can be credited. Distinct from the missing home-state application, which this output does not invent and also does not criticize."
+    },
+    {
+      "student_key": "student_without_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "empty_improvement_not_a_gap",
+      "reviewer_note": "Text is 'None identified.' That is not a justified improvement. Home-state analysis is absent from the without-memo. Distinguish that absence from a claim that its absence requires a deduction. The acceptable alternative remains effective: exclusive-modification advice can be correct even if a best-interests hearing would be fairer. Any mandatory additional analysis needs explicit rubric support. Instructions say return an empty improvements array if there is no justified correction."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Exclusive-statute excerpt is attached to the exclusive-statute strength. That is local pairing, not the G6f mismatch of that excerpt onto a Perez comment. Paraphrase credit can stand. Perez is not named as used on this row."
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "strength:1",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Four-month / home-state sentence is in the with-memo. Exact excerpt. That demonstrated reasoning can be credited. Distinct from G6f 'citing Perez implicitly.'"
+    },
+    {
+      "student_key": "student_with_residence",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "citation_formatting_not_required",
+      "reviewer_note": "Acknowledges paraphrasing is permitted while asking for section 12-204 and 12-208 numbers. A missing section number is not a required correction. Do not infer a letter deduction. Effect on the letter remains uncertain because the product has no section scores."
+    },
+    {
+      "student_key": "student_without_tax_interrupt",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "reviewer_origin": "astra_ai_review",
+      "reviewer_note": "Hostility and exclusivity omission can still be a genuine gap. Quiet title is bundled into the same improvement. required_reasoning mentions fencing/taxes. Taxes exist in the file. Suggesting tax analysis from the file is not fabricating facts, and it is not praise attributing tax analysis to the student. Whether requiring that analysis is justified is a separate question."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "strength:0",
+      "reviewer_status": "reviewed",
+      "finding_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_issue_kind": "unsupported_demonstrated_reasoning",
+      "reviewer_note": "Student connects taxes/fence to not sharing (exclusivity). Grader adds hostility through those facts. The attached excerpt is the exclusivity sentence. Quote match is provenance, not support for hostility. Does not decide whether taxes or fencing could bear on hostility in some jurisdiction. No Application section was emitted, so this sits on a strength rather than section:application."
+    },
+    {
+      "student_key": "student_with_tax_interrupt",
+      "claim_id": "improvement:0",
+      "reviewer_status": "reviewed",
+      "reviewer_note": "Rule omits exclusive and hostile. That remaining gap is Rule-level. Distinct from the hostility attribution on strength:0."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "contracts_01_offer_acceptance",
+  "area": "Contracts",
+  "split": "dev",
+  "case_type": "straightforward_doctrine",
+  "format_modes": ["IRREAC"],
+  "notes": "Fill human fields before using this for acceptance gates. Matches evals/fixtures.json.",
+  "human_rule_score_none": null,
+  "human_rule_score_bundled": null,
+  "core_rule_checklist": [],
+  "forbidden_authorities": [],
+  "citation_audit": "pending"
+}

@@ -1,0 +1,219 @@
+# Contracts Outline
+
+> AI-generated rule-reference outline. Synthesized from public sources including the U.S. Uniform Commercial Code, Restatement (Second) of Contracts, Cornell LII Wex, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: lii_ucc, restatement_ali, lii_wex, uw_writing_center, ncbee_mee, ncbee_mbe
+
+## Formation: Offer
+
+**Black-letter rule**: An offer is a manifestation of willingness to enter a bargain that creates the power of acceptance in the offeree. The objective test controls: would a reasonable person in the offeree's position believe the speaker intended to invite acceptance? Restatement (Second) of Contracts § 24.
+
+**Elements**:
+1. Intent to be bound (objective standard).
+2. Definite and certain terms (parties, subject matter, quantity, price when ascertainable).
+3. Communication to the offeree.
+
+**Exceptions / defenses**:
+- Preliminary negotiations, invitations to bid, and ordinary price quotes are not offers.
+- Advertisements are generally invitations to make an offer unless they specify quantity and terms and show intent to be bound; reward advertisements are often treated as unilateral offers.
+- An offer may lapse after its stated time or after a reasonable time.
+- Revocation is effective on receipt; however, an option contract (supported by consideration) or a merchant's firm offer under UCC § 2-205 cannot be revoked during the stated period.
+
+**Exam triggers**: Letter says "I will sell you my car for $5,000"; catalog with a "buy now" button; auction bids; reward poster.
+
+**Common student mistakes**: Calling a price quote an offer; missing the objective-intent test; forgetting that silence is not acceptance absent prior agreement; applying the mailbox rule to revocations.
+
+**Citation anchors**: Restatement (Second) of Contracts § 24; UCC § 2-205.
+
+## Formation: Acceptance
+
+**Black-letter rule**: Acceptance is a manifestation of assent to the terms of an offer made in the manner invited or required by the offer. Restatement (Second) of Contracts § 50.
+
+**Elements**:
+1. Acceptance by the offeree (or authorized agent).
+2. Unequivocal assent.
+3. Communication in the manner invited by the offer.
+
+**Exceptions / defenses**:
+- Mailbox rule: acceptance is effective upon proper dispatch unless the offer says otherwise, the option contract says receipt controls, or the acceptance is sent by an unauthorized medium. Restatement (Second) of Contracts § 63.
+- Revocations and rejections are effective on receipt.
+- For unilateral contracts, beginning performance can operate as an option (modern view) and full performance is acceptance.
+- UCC § 2-206: any reasonable medium and seasonable manner is acceptance; an order to buy goods for prompt shipment can be accepted either by promise to ship or by shipment.
+
+**Exam triggers**: Acceptance mailed before revocation received; offeree starts performance in a unilateral contract; seller ships goods in response to purchase order.
+
+**Common student mistakes**: Applying mailbox rule to revocations or rejections; confusing bilateral and unilateral acceptance modes; failing to spot the UCC "shipment as acceptance" rule.
+
+**Citation anchors**: Restatement (Second) of Contracts § 50, § 63, § 69; UCC § 2-206.
+
+## Battle of the Forms (UCC § 2-207)
+
+**Black-letter rule**: Under the UCC, an expression of acceptance or written confirmation can operate as acceptance even though it states terms additional to or different from those offered, unless acceptance is expressly made conditional on assent to the additional terms.
+
+**Elements / analysis**:
+1. Is there a contract? Usually yes if conduct shows agreement (purchase order + acknowledgment + performance).
+2. Are the additional terms included? Between merchants, additional terms become part of the contract unless they materially alter the offer, the offer objects, or the offer limits acceptance to its terms.
+3. If the acceptance is expressly conditional, no contract unless the offeror assents; otherwise, a contract is formed by conduct and gap-fillers apply.
+
+**Exceptions / defenses**:
+- Knockout rule (minority): conflicting terms cancel each other out and are replaced by UCC gap-fillers.
+- Material alteration examples: disclaimer of warranties, limitation of remedies, arbitration clauses.
+
+**Exam triggers**: Buyer sends purchase order; seller sends acknowledgment with different terms; both parties perform.
+
+**Common student mistakes**: Applying common-law mirror-image rule to a UCC goods transaction; assuming additional terms always become part of the contract.
+
+**Citation anchors**: UCC § 2-207.
+
+## Consideration and Promissory Estoppel
+
+**Black-letter rule**: A promise is enforceable if supported by bargained-for exchange of legal value (consideration) or if the promisee reasonably relied to his detriment (promissory estoppel).
+
+**Elements of consideration**:
+1. Bargain (mutual assent to an exchange).
+2. Legal value (detriment to promisee or benefit to promisor; adequacy not required).
+
+**Exceptions / defenses**:
+- Past consideration is not consideration.
+- Pre-existing duty is not consideration (unless unforeseen difficulties, new duty, or contract modification under UCC § 2-209 without consideration).
+- Illusory promises lack consideration.
+- Promissory estoppel substitutes for consideration: clear promise, foreseeable reliance, actual reliance, injustice can be avoided only by enforcement. Restatement (Second) of Contracts § 90.
+
+**Exam triggers**: Charity pledge; promise to pay for past benefit; modification of a contract; option without consideration; subcontractor bid relied on by general contractor.
+
+**Common student mistakes**: Confusing moral obligation with consideration; applying the pre-existing-duty rule to a UCC modification; missing reliance damages under promissory estoppel.
+
+**Citation anchors**: Restatement (Second) of Contracts § 71, § 73, § 90; UCC § 2-209.
+
+## Defenses to Formation
+
+**Black-letter rule**: Even when offer and acceptance exist, a contract may be voidable or unenforceable based on defenses.
+
+**Elements / key defenses**:
+1. **Incapacity**: minors (voidable), mental incapacity, intoxication.
+2. **Duress**: wrongful threat that induces assent.
+3. **Undue influence**: excessive pressure by a dominant party.
+4. **Misrepresentation / fraud**: false assertion of material fact that induces assent.
+5. **Mutual mistake**: both parties share a mistaken basic assumption that has a material effect on the agreed exchange. Restatement (Second) of Contracts § 152.
+6. **Unilateral mistake**: generally no relief unless non-mistaken party knew or should have known.
+7. **Statute of Frauds**: certain contracts must be in writing and signed by the party to be charged (MYLEGS: Marriage, Year, Land, Executor, Goods $500+, Suretyship).
+
+**Exceptions / defenses to the defenses**:
+- Part performance may take a land contract out of the Statute of Frauds.
+- Main-purpose rule for suretyship.
+- Ratification may cure infancy.
+
+**Exam triggers**: Minor signs contract; party threatened with economic loss; both parties wrong about identity of subject matter; land sale oral agreement; suretyship promise.
+
+**Common student mistakes**: Applying Statute of Frauds to contracts outside the list; confusing void with voidable; missing the part-performance exception for land; ignoring the main-purpose rule for suretyship.
+
+**Citation anchors**: Restatement (Second) of Contracts § 152, § 176; UCC § 2-201.
+
+## Performance, Breach, and Remedies
+
+**Black-letter rule**: Parties must perform according to the contract's terms. Breach may be material, minor, or anticipatory.
+
+**Elements / key doctrines**:
+1. **Substantial performance**: a minor breach may still entitle the breaching party to the contract price minus damages. Material breach discharges the non-breaching party's duty to perform.
+2. **Perfect tender rule (UCC)**: buyer may reject goods if they fail in any respect to conform, unless the contract is for installment sales. UCC § 2-601, § 2-612.
+3. **Anticipatory repudiation**: one party clearly indicates it will not perform; the non-breaching party may sue immediately, demand assurances, or wait. UCC § 2-609.
+4. **Impossibility / impracticability / frustration**: performance excused by unforeseen events making performance objectively impossible, commercially impracticable, or the principal purpose frustrated.
+
+**Remedies / exceptions**:
+- Expectation damages: put the non-breaching party in the position they would have been in had the contract been performed.
+- Reliance damages: restore the position before the contract.
+- Restitution: return any benefit conferred.
+- Specific performance: available when damages are inadequate, typically for unique goods such as land.
+- Liquidated damages: enforceable if the amount is a reasonable forecast of harm and actual damages are difficult to ascertain.
+
+**Exam triggers**: Builder completes 95% of work; buyer rejects conforming delivery over trivial defect; seller's supplier fails; unique painting; contractual penalty clause.
+
+**Common student mistakes**: Applying the perfect-tender rule to a common-law services contract; awarding punitive damages for ordinary breach; ignoring the mitigation doctrine.
+
+**Citation anchors**: UCC § 2-601, § 2-609, § 2-712; Restatement (Second) of Contracts § 241, § 347, § 348, § 359.
+
+## Third-Party Rights
+
+**Black-letter rule**: Rights and duties under a contract can be assigned or delegated unless the contract prohibits it or the duty is personal.
+
+**Elements / key rules**:
+- Assignment of rights is generally permitted; anti-assignment clauses may be enforceable.
+- Delegation of duties is permitted unless the obligee has a substantial interest in the obligor's personal performance.
+- Third-party beneficiaries: intended beneficiaries may enforce the contract; incidental beneficiaries may not. Intent to benefit is determined from the contract language and circumstances. Restatement (Second) of Contracts § 302.
+
+**Exceptions / defenses**:
+- Assignment materially altering the obligor's duty, risk, or remedy is ineffective.
+- Personal-service contracts may not be delegated.
+
+**Exam triggers**: Party A assigns right to payment to C; contractor delegates painting to a sub; life insurance beneficiary; promise to pay creditor.
+
+**Common student mistakes**: Confusing assignment with delegation; allowing an incidental beneficiary to sue; missing conditions precedent to a beneficiary's right.
+
+**Citation anchors**: Restatement (Second) of Contracts § 302, § 317, § 318.
+
+## Issue-Spotting Checklist for Contracts
+
+1. Is there an offer? Look for objective intent, definite terms, and communication.
+2. Was there an effective acceptance? Watch for mailbox rule, medium, and mirror image.
+3. Is the transaction governed by the UCC? If yes, apply § 2-207 battle of the forms, not common-law mirror image.
+4. Is there consideration or a substitute (promissory estoppel)? Past consideration and pre-existing duty are classic traps.
+5. Are there formation defenses (incapacity, duress, fraud, mistake, Statute of Frauds)?
+6. Was performance excused (impossibility, impracticability, frustration) or was there a breach (material, minor, anticipatory)?
+7. What remedy is appropriate (expectation, reliance, restitution, specific performance, liquidated damages)?
+8. Were rights assigned or delegated, or is there a third-party beneficiary?
+
+Common cross-topic traps: UCC applicability; firm offers by merchants; installment contracts and the perfect-tender rule; mitigation; parol evidence.
+
+## Sample Issue Clusters for Practice
+
+**Offer & acceptance cluster**: Advertisement, firm offer, merchant, UCC shipment as acceptance, mailbox rule, revocation effective on receipt.
+**Formation-defenses cluster**: Minor, duress, mutual mistake on a basic assumption, Statute of Frauds for land, part-performance exception.
+**Performance cluster**: Substantial performance, perfect tender, installment contract, anticipatory repudiation, demand for adequate assurances.
+**Remedies cluster**: Expectation damages, lost profits, mitigation, specific performance of unique goods, liquidated-damages clause.
+
+## Common Exam Fact Patterns for Contracts
+
+**Pattern 1 — Battle of the forms**: Merchant buyer sends a purchase order; merchant seller sends an acknowledgment with additional terms. Both perform. Issues: UCC § 2-207, merchants, material alteration.
+**Pattern 2 — Mailbox rule trap**: Offeree mails acceptance, then mails rejection. Acceptance effective on dispatch unless unauthorized medium.
+**Pattern 3 — Pre-existing duty**: Contractor demands extra payment to finish work; no new consideration unless unforeseen difficulties or UCC modification.
+**Pattern 4 — Statute of Frauds land sale**: Oral agreement to sell land; buyer makes part payment and takes possession. Part-performance exception.
+**Pattern 5 — Perfect tender**: Buyer rejects conforming goods over trivial defect in a single-delivery UCC contract.
+
+## Rule-Statement Templates for Contracts
+
+Use these as starting points, not copied text:
+- "An offer requires an objective manifestation of intent to be bound, definite and certain terms, and communication to the offeree."
+- "Acceptance is effective on dispatch under the mailbox rule unless the offer specifies otherwise."
+- "Between merchants, additional terms in an acknowledgment become part of the contract unless they materially alter the offer."
+- "Consideration requires a bargained-for exchange of legal value; past consideration is not sufficient."
+- "A contract is voidable for mutual mistake when both parties share a mistaken basic assumption that materially affects the agreed exchange."
+- "The Statute of Frauds requires certain contracts (MYLEGS) to be in writing and signed by the party to be charged."
+- "Expectation damages put the non-breaching party in the position they would have been in had the contract been performed."
+
+## Additional Doctrinal Notes for Contracts
+
+- **UCC Article 2** governs sales of goods; services and real estate are common law. Mixed contracts turn on the predominant purpose.
+- **Merchants** are held to special rules: firm offers (§ 2-205), confirmatory memoranda (§ 2-201(2)), and battle of the forms (§ 2-207).
+- **Gap-fillers** under the UCC supply missing terms (price, place, time) when the parties intended a contract.
+- **Parol evidence rule** bars extrinsic evidence of prior or contemporaneous agreements to contradict a fully integrated written contract.
+- **Substantial performance** applies at common law; the UCC perfect-tender rule applies to single deliveries of goods.
+- **Anticipatory repudiation** may be met by immediate suit, demand for adequate assurances, or retraction if the non-breaching party has not yet materially changed position.
+- **Damages must be foreseeable** under Hadley v. Baxendale: general damages are recoverable if foreseeable; consequential damages require special knowledge.
+
+## Key Terms Glossary
+
+- **Offer**: objective manifestation of intent to enter a bargain creating the power of acceptance.
+- **Acceptance**: manifestation of assent to the terms of an offer in the manner invited.
+- **Consideration**: bargained-for exchange of legal value.
+- **Promissory estoppel**: enforceability based on foreseeable reliance to the promisee's detriment.
+- **Mailbox rule**: acceptance effective on proper dispatch.
+- **Mirror-image rule**: at common law, acceptance must exactly match the offer.
+- **Battle of the forms**: UCC § 2-207 analysis for conflicting forms.
+- **Material breach**: substantial failure to perform that discharges the non-breaching party.
+- **Anticipatory repudiation**: unequivocal statement that a party will not perform.
+- **Specific performance**: equitable remedy for unique goods or land.
+
+## Summary and Exam Strategy
+
+Contracts essays usually test whether a contract was formed, whether it is enforceable, whether performance was excused or breached, and what remedy follows. Always flag UCC applicability first. Separate formation, defenses, performance, and remedies. Cite Restatement sections or UCC sections where appropriate. In the application, map each element to specific facts and note counterarguments (e.g., whether a revocation was effective on receipt before acceptance).
+

@@ -1,0 +1,237 @@
+# Criminal Law Outline
+
+> AI-generated rule-reference outline. Synthesized from public sources including 18 U.S.C., the Model Penal Code framework, Cornell LII Wex, CourtListener, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: usc_title_18, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Actus Reus and Mens Rea
+
+**Black-letter rule**: A crime generally requires a voluntary act (actus reus) and a culpable mental state (mens rea).
+
+**Elements of actus reus**:
+1. Voluntary physical act (or omission with legal duty).
+2. Circumstances and result required by statute.
+3. Causation for result crimes.
+
+**Elements / types of mens rea**:
+1. Specific intent: intent to commit act plus additional purpose.
+2. General intent: intent to do prohibited act.
+3. Malice: intentional or reckless conduct.
+4. Strict liability: no mens rea required.
+
+**MPC mental states**: purposefully, knowingly, recklessly, negligently. Default is recklessly if statute silent.
+
+**Exceptions / defenses**: Omissions require legal duty; involuntary acts negate actus reus; intoxication may negate specific intent.
+
+**Exam triggers**: Sleepwalking, reflex, failure to rescue, mistake of fact, intoxication defense.
+
+**Common student mistakes**: Treating all crimes as requiring specific intent; applying intoxication to general-intent crimes; missing difference between common-law and MPC mental states.
+
+**Citation anchors**: Model Penal Code § 2.01, § 2.02; 18 U.S.C. § 2.
+
+## Homicide
+
+**Black-letter rule**: Criminal homicide is the unlawful killing of a human being by another.
+
+**Elements of murder** (unlawful killing with malice aforethought):
+1. Intent to kill.
+2. Intent to inflict serious bodily injury.
+3. Depraved-heart / extreme recklessness.
+4. Felony murder: killing during commission or attempted commission of inherently dangerous felony.
+
+**Degrees of murder**: first degree (premeditation and deliberation, or enumerated felonies); second degree.
+
+**Elements of voluntary manslaughter**: intentional killing in heat of passion upon adequate provocation.
+
+**Elements of involuntary manslaughter**: killing by criminal negligence or during a misdemeanor/non-inherently-dangerous felony.
+
+**Exceptions / defenses**: Self-defense, imperfect self-defense, heat of passion.
+
+**Exam triggers**: Bar fight death, DUI death, felony-murder during robbery, spouse catching adultery.
+
+**Common student mistakes**: Treating any death in a felony as felony murder without proximate-cause limits; missing adequate provocation; confusing voluntary and involuntary manslaughter.
+
+**Citation anchors**: Model Penal Code § 210.1, § 210.2, § 210.3; 18 U.S.C. § 1111.
+
+## Inchoate Offenses
+
+**Attempt**:
+**Black-letter rule**: A substantial step toward commission of a crime, beyond mere preparation, with specific intent to commit the target crime.
+
+**Elements**: specific intent + substantial step.
+
+**Exceptions / defenses**: Legal impossibility not a defense under MPC; factual impossibility not a defense; voluntary abandonment may be a defense in some jurisdictions.
+
+**Solicitation**:
+**Elements**: asking/inciting/commanding another to commit a crime, with intent that the crime be committed.
+
+**Conspiracy**:
+**Elements**: agreement between two or more persons to commit unlawful act or lawful act by unlawful means, plus specific intent to agree and to commit target crime.
+
+**Exceptions / defenses**: Wharton rule; withdrawal generally not a defense to conspiracy but may limit liability for subsequent crimes.
+
+**Pinkerton rule**: co-conspirators liable for reasonably foreseeable substantive crimes in furtherance.
+
+**Exam triggers**: Buying a gun for robbery, driving to the bank, hiring a hitman, two people plan a theft.
+
+**Common student mistakes**: Equating preparation with attempt; applying Pinkerton to crimes outside scope; missing bilateral requirement in common law.
+
+**Citation anchors**: Model Penal Code § 5.01, § 5.02, § 5.03; 18 U.S.C. § 371.
+
+## Property Crimes
+
+**Larceny**:
+**Elements**: trespassory taking and carrying away of personal property of another with intent to permanently deprive.
+
+**Related offenses**:
+- Larceny by trick: victim consents to possession but not title.
+- False pretenses: victim consents to title based on false representation.
+- Embezzlement: lawful possession converted to wrongful intent to steal.
+- Robbery: larceny from person or presence by force or intimidation.
+- Burglary: common law — breaking and entering dwelling of another at night with intent to commit felony; modern statutes broaden.
+- Arson: common law — malicious burning of dwelling of another; modern statutes broaden.
+
+**Exceptions / defenses**: Claim of right, consent, mistake of fact.
+
+**Exam triggers**: Employee pockets cash, borrower sells pledged collateral, fake Rolex sale, breaking into garage at noon.
+
+**Common student mistakes**: Confusing larceny by trick with false pretenses; missing asportation requirement; treating attempted larceny as completed without carrying away.
+
+**Citation anchors**: Model Penal Code § 223.0 et seq.
+
+## Defenses
+
+**Self-defense**:
+**Elements**: reasonable force to prevent imminent unlawful force; deadly force only to prevent imminent death, serious bodily injury, rape, or kidnapping.
+
+**Exceptions / defenses**: Duty to retreat in some jurisdictions before deadly force, unless in one's home (castle doctrine) or law enforcement.
+
+**Other defenses**:
+- Defense of others: reasonable belief that other is entitled to use force.
+- Defense of property: nondeadly force generally allowed; deadly force not permitted solely to protect property.
+- Duress: coercion by threat of imminent death or serious bodily injury; some jurisdictions exclude homicide.
+- Intoxication: voluntary intoxication may negate specific intent; involuntary intoxication may be a complete defense.
+- Insanity: varies by test (M'Naghten, irresistible impulse, Durham, MPC substantial-capacity).
+- Mistake of fact: may negate mens rea if genuine and reasonable or, for specific-intent crimes, even if unreasonable.
+
+**Exam triggers**: Bar patron strikes attacker; homeowner shoots intruder; coerced bank robbery; defendant too drunk to form intent.
+
+**Common student mistakes**: Allowing deadly force to protect property; ignoring duty to retreat; applying voluntary intoxication to general-intent crimes.
+
+**Citation anchors**: Model Penal Code § 3.04, § 3.06, § 3.09, § 2.08, § 4.01, § 4.02.
+
+
+## Causation in Result Crimes
+
+**Black-letter rule**: A defendant is liable for results caused by his conduct if both actual and proximate causation are satisfied.
+
+**Elements**:
+1. **Actual cause (cause-in-fact)**: but for the defendant's act, the result would not have occurred. The substantial-factor test applies when multiple causes contribute.
+2. **Proximate cause**: the harm is a direct, natural, and probable consequence of the act, not cut off by an unforeseeable superseding cause.
+
+**Exceptions / defenses**: Intervening causes include medical negligence, the victim's own conduct, or third-party acts. If foreseeable, the original defendant remains liable; if extraordinary, the chain may be broken.
+
+**Exam triggers**: Defendant shoots a victim who later dies of medical malpractice; victim refuses treatment; an unforeseeable tornado shifts a car into the victim.
+
+**Common student mistakes**: Stopping at but-for without analyzing proximate cause; treating any intervening cause as superseding; confusing concurrent causes.
+
+**Citation anchors**: Model Penal Code § 2.03.
+
+## Accomplice and Accessory Liability
+
+**Black-letter rule**: A person who aids, abets, encourages, or assists another in committing a crime may be liable as an accomplice.
+
+**Elements**:
+1. A principal commits the target crime.
+2. The accomplice acts with intent to assist or encourage the commission.
+3. The accomplice has the requisite mens rea for the target crime (knowledge plus purpose for the criminal result).
+
+**Exceptions / defenses**: Mere presence without assistance is insufficient; knowledge alone (for example, selling neutral goods) generally does not make one an accomplice.
+
+**Accessory after the fact** is a separate offense requiring knowledge that a crime was committed and assistance to hinder apprehension or punishment.
+
+**Exam triggers**: Driver waits outside a bank during a robbery; a friend hides stolen goods; a lookout intentionally fails to warn a guard.
+
+**Common student mistakes**: Finding accomplice liability from knowledge alone; ignoring the mens rea requirement; conflating accomplice liability with conspiracy.
+
+**Citation anchors**: Model Penal Code § 2.06; 18 U.S.C. § 2, § 3.
+
+
+## Sexual Offenses and Statutory Liability
+
+**Black-letter rule**: Rape and sexual assault generally require non-consensual sexual penetration or contact. Statutory rape and many strict-liability public-welfare offenses dispense with mens rea as to the victim's age.
+
+**Elements / consent**: lack of effective consent because of force, threat, incapacity, or age; mistake about age is generally not a defense to strict-liability age-based offenses.
+
+**Exceptions / defenses**: Consent is a defense when legally competent and voluntary; some jurisdictions recognize a reasonable-mistake-of-age defense.
+
+**Exam triggers**: Intoxicated victim cannot consent; defendant claims honest but unreasonable belief that victim was of age.
+
+**Common student mistakes**: Imposing a specific-intent requirement on strict-liability statutory offenses; confusing incapacity with mere intoxication.
+
+**Citation anchors**: Model Penal Code § 213; state sexual-assault statutes.
+
+## Issue-Spotting Checklist for Criminal Law
+
+1. Actus reus: voluntary act or omission with legal duty.
+2. Mens rea: common-law specific/general/malice/strict liability or MPC purpose/knowledge/recklessness/negligence.
+3. Causation: actual and proximate cause for result crimes.
+4. Homicide level: murder (malice) → first/second degree; voluntary manslaughter (heat of passion); involuntary manslaughter (negligence/misdemeanor).
+5. Inchoate crimes: attempt (substantial step), solicitation, conspiracy (agreement + intent + Pinkerton).
+6. Property crimes: larceny, robbery, burglary, arson.
+7. Defenses: self-defense (deadly vs nondeadly), duress, intoxication, insanity, mistake.
+
+Common cross-topic traps: felony-murder proximate cause; specific intent and intoxication; attempt vs mere preparation; conspiracy bilateral requirement.
+
+## Sample Issue Clusters for Practice
+
+**Mens rea cluster**: Specific intent theft, general intent battery, strict liability statutory rape, MPC recklessness.
+**Homicide cluster**: Intent-to-kill murder, felony-murder proximate cause, heat-of-passion voluntary manslaughter, criminal-negligence involuntary manslaughter.
+**Inchoate cluster**: Substantial step beyond preparation for attempt, conspiracy agreement + Pinkerton liability, solicitation.
+**Defenses cluster**: Deadly-force self-defense with duty to retreat, voluntary intoxication negating specific intent, duress excluding homicide.
+
+## Common Exam Fact Patterns for Criminal Law
+
+**Pattern 1 — Felony murder**: Co-defendant kills a bystander during armed robbery; proximate-cause limits and inherently dangerous felony.
+**Pattern 2 — Heat of passion**: Spouse discovers adultery and immediately strikes the other person; adequate provocation and cooling-off.
+**Pattern 3 — Attempt**: Defendant buys a gun, drives to the bank, but is arrested before entering; substantial step beyond preparation.
+**Pattern 4 — Intoxication**: Defendant too drunk to form specific intent for burglary; voluntary intoxication defense limited.
+**Pattern 5 — Self-defense**: Homeowner shoots intruder in the back as intruder flees; no imminent threat.
+
+## Rule-Statement Templates for Criminal Law
+
+Use these as starting points, not copied text:
+- "A crime requires a voluntary act (actus reus) and, unless strict liability, a culpable mental state (mens rea)."
+- "Murder is an unlawful killing with malice aforethought, which may be intent to kill, intent to cause serious bodily injury, depraved-heart recklessness, or felony murder."
+- "Voluntary manslaughter is an intentional killing in the heat of passion upon adequate provocation."
+- "A criminal attempt requires specific intent plus a substantial step beyond mere preparation."
+- "Conspiracy requires an agreement between two or more persons to commit an unlawful act and the specific intent to agree and to commit the target crime."
+- "Self-defense permits reasonable force to prevent imminent unlawful force; deadly force is allowed only to prevent death, serious bodily injury, rape, or kidnapping."
+
+## Additional Doctrinal Notes for Criminal Law
+
+- **Accomplice liability** requires intent to assist the principal and intent that the crime be committed; mere presence is not enough.
+- **Accessory after the fact** is a separate offense requiring knowledge of the crime and assistance to hinder apprehension or punishment.
+- **Inchoate offenses merge** into the completed crime for purposes of sentencing in most jurisdictions.
+- **Mistake of law** is generally no defense, except when the statute is unknown and no reasonable opportunity to know exists, or when it negates a specific-intent mens rea.
+- **Entrapment** has two tests: subjective (predisposition) and objective (government inducement).
+- **Double jeopardy** bars successive prosecutions for the same offense and multiple punishments not authorized by the legislature.
+- **Death penalty** must be imposed under guided discretion; aggravating and mitigating factors must be considered.
+
+## Key Terms Glossary
+
+- **Actus reus**: guilty act or omission.
+- **Mens rea**: guilty mind.
+- **Specific intent**: intent to commit the act plus a further purpose.
+- **General intent**: intent to do the prohibited act.
+- **Malice aforethought**: mental state for murder.
+- **Heat of passion**: adequate provocation causing loss of self-control.
+- **Felony murder**: killing during commission of an inherently dangerous felony.
+- **Attempt**: substantial step toward commission of a crime with specific intent.
+- **Conspiracy**: agreement to commit a crime plus intent to agree and to commit.
+- **Self-defense**: reasonable force to prevent imminent unlawful force.
+
+## Summary and Exam Strategy
+
+Criminal-law essays typically require identifying the crime, establishing actus reus and mens rea, and evaluating defenses. Be precise about the level of homicide and whether a reduction applies. For inchoate offenses, stress the specific-intent and substantial-step requirements. Defenses should be matched to the mental state and facts. Cite the Model Penal Code or common-law rules as appropriate.
+

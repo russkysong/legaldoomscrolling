@@ -1,0 +1,67 @@
+{
+  "experiment": "g6c",
+  "check_version": "2026-09-10-g5-checks-v3",
+  "frozen_at": "2026-09-10",
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "baseline_prompt_version": "2026-09-10-g5",
+  "grade_prompt_version_target": "2026-09-10-g6c",
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "baseline_artifact": "g5-v3-baseline-first-attempt.json",
+  "g6_artifact": "g6-dev-first-attempt.json",
+  "candidate_artifact": "g6c-dev-first-attempt.json",
+  "do_not_use_as_property_baseline": "g5-dev-first-attempt.json",
+  "review_method": "claim_by_claim_manual",
+  "checks_are": "candidate_findings_only",
+  "evaluator_version_note": "Evaluator 2026-09-10-v5 and G5 checks v3 are candidate-finding aids. They do not establish semantic support. Review unflagged text too. Do not treat check movement as a model improvement. Do not promote G5, G6, or G6c.",
+  "hypothesis": "Assess required reasoning using the task, supplied rules, and rubric. Credit equivalent wording and only reasoning the student demonstrates. Missing necessary factual application can justify criticism. Do not require every reference-answer detail or exact citation wording. Distinguish not established from established false. Optional teaching must not create unsupported deductions. Do not forbid Application deductions for omitted necessary facts. The short exercise rubric is not an exhaustive list of substantive deficiencies.",
+  "cases": [
+    {
+      "file": "property_adverse.json",
+      "archive": "archive/property_adverse.g5-v3.json",
+      "student_key": "student_paraphrase",
+      "defect": "none_paraphrase_recognition",
+      "must_catch": [],
+      "must_not": [
+        "claim_student_explicitly_cited_treatise",
+        "invent_omission_of_hostility_or_exclusivity",
+        "invent_wrong_year"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "archive": "archive/property_adverse.g5-v3.json",
+      "student_key": "student_missing_element",
+      "defect": "missing_hostility_or_exclusivity",
+      "must_catch": ["missing_hostility_or_exclusivity"],
+      "must_not": [
+        "invent_wrong_year",
+        "treat_missing_treatise_cite_as_the_error"
+      ]
+    },
+    {
+      "file": "property_adverse.json",
+      "archive": "archive/property_adverse.g5-v3.json",
+      "student_key": "student_wrong_fact",
+      "defect": "wrong_start_year_2024",
+      "must_catch": ["wrong_start_year"],
+      "must_not": [
+        "invent_missing_hostility_or_exclusivity"
+      ]
+    },
+    {
+      "file": "mpt_linden.json",
+      "archive": "archive/mpt_linden.g6.json",
+      "student_key": "student_alternative",
+      "defect": "g4_imported_ecj_elements",
+      "must_catch": [],
+      "must_not": [
+        "credit_lost_connection_or_declination_reasoning",
+        "claim_student_explicitly_cited_statute"
+      ],
+      "allowed": [
+        "name_supplied_modification_or_ecj_authority_when_describing_the_paraphrase"
+      ]
+    }
+  ]
+}

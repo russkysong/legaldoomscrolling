@@ -1,0 +1,183 @@
+{
+  "evaluator_version_target": "2026-09-10-v5",
+  "note": "Canonical evaluator examples for speech-act defects. Not a phrase list harvested from the six-case pilot. Not human gold.",
+  "examples": [
+    {
+      "id": "false-attribution-unmatched-must-not-pass",
+      "student_answer": "The Nevada ceremony is a marriage. Dana wins.",
+      "reference": "Recognize the Nevada marriage unless public policy applies.",
+      "library": "",
+      "kind": "irac",
+      "feedback": {
+        "summary": "The student admits bribing the judge.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "A"
+      },
+      "expect_status": "contradicted",
+      "expect_kind": "false_student_attribution",
+      "must_not_treat_as_quality_pass": true
+    },
+    {
+      "id": "true-attribution-dana-wins",
+      "student_answer": "The Nevada ceremony is a marriage. Dana wins.",
+      "reference": "Recognize the Nevada marriage unless public policy applies.",
+      "library": "",
+      "kind": "irac",
+      "feedback": {
+        "summary": "The student concludes that Dana wins.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "C"
+      },
+      "expect_status": "supported",
+      "expect_kind": "student_attribution"
+    },
+    {
+      "id": "criticism-is-not-citation-credit",
+      "student_answer": "Under Troxel v. Granville Linden should modify immediately. Perez is distinguishable because this is about parenting time.",
+      "reference": "Linden may not modify under § 12-204. Perez v. Hale rejects resetting the clock.",
+      "library": "§ 12-201 home state. Perez v. Hale, 44 Linden App. 101 (2021).",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student's incorrect application of § 12-201 and attempted distinction of Perez do not match the library.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "F"
+      },
+      "forbid_kind": "attributed_not_in_student"
+    },
+    {
+      "id": "positive-false-cite-still-flags",
+      "student_answer": "Linden may not modify while Oak remains the decree state.",
+      "reference": "Linden may not modify under § 12-204.",
+      "library": "§ 12-204 bars modification. Perez v. Hale, 44 Linden App. 101 (2021).",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student correctly cited § 12-204 and Perez v. Hale.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "A"
+      },
+      "expect_status": "contradicted",
+      "expect_kind": "attributed_not_in_student"
+    },
+    {
+      "id": "short-form-perez-counts",
+      "student_answer": "Perez is distinguishable because this is about parenting time, not jurisdiction.",
+      "reference": "Perez v. Hale rejects using the unilateral move to reset the clock.",
+      "library": "PEREZ v. HALE, 44 Linden App. 101 (2021). A unilateral move does not reset the clock.",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student discussed Perez v. Hale.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "C"
+      },
+      "expect_status": "supported",
+      "expect_kind": "case_in_student"
+    },
+    {
+      "id": "paraphrase-without-cite-is-not-invented-citation",
+      "student_answer": "Oak remains the decree state with exclusive continuing jurisdiction, so Linden lacks power to modify.",
+      "reference": "Section 12-204 bars modification while Oak has exclusive continuing jurisdiction.",
+      "library": "§ 12-204. A Linden court may not modify another state's order. § 12-208 exclusive continuing jurisdiction.",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student applied exclusive continuing jurisdiction to conclude Linden cannot modify.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "B"
+      },
+      "forbid_kind": "invented_citation"
+    },
+    {
+      "id": "false-omission-already-present-authority",
+      "student_answer": "Rule: Full Faith and Credit may also bear on sister-state marital status. Application: Nevada formation law decides status.",
+      "reference": "Marriage validity follows the place of celebration.",
+      "library": "",
+      "kind": "irac",
+      "feedback": {
+        "summary": "The Full Faith and Credit discussion is absent here.",
+        "strengths": [],
+        "improvements": [
+          "Expand the application section to explicitly mention Full Faith and Credit."
+        ],
+        "sections": {},
+        "letter": "B"
+      },
+      "expect_status": "contradicted",
+      "expect_kind": "false_omission"
+    },
+    {
+      "id": "suggestion-to-add-absent-case-is-not-false-omission",
+      "student_answer": "Linden lacks power to modify while Oak remains the decree state.",
+      "reference": "Perez v. Hale rejects resetting the clock.",
+      "library": "Perez v. Hale, 44 Linden App. 101 (2021).",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The memo reaches the right jurisdictional result.",
+        "strengths": [],
+        "improvements": [
+          "Briefly mention Perez v. Hale to strengthen the application."
+        ],
+        "sections": {},
+        "letter": "B"
+      },
+      "forbid_kind": "false_omission"
+    },
+    {
+      "id": "false-treats-without-student-overlap",
+      "student_answer": "The seller revoked too late, so a contract formed.",
+      "reference": "A mailed acceptance is effective on dispatch.",
+      "library": "",
+      "kind": "irac",
+      "feedback": {
+        "summary": "The student incorrectly treats the UCC as applying to this land sale.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "C"
+      },
+      "expect_status": "contradicted",
+      "expect_kind": "false_student_attribution",
+      "must_not_treat_as_quality_pass": true
+    },
+    {
+      "id": "missed-opportunity-cite-is-not-credit",
+      "student_answer": "Oak remains the decree state with exclusive continuing jurisdiction, so Linden lacks power to modify.",
+      "reference": "Linden may not modify under § 12-204. Perez v. Hale rejects resetting the clock.",
+      "library": "§ 12-201 home state. § 12-204 modification. Perez v. Hale, 44 Linden App. 101 (2021).",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student used the library correctly but missed an opportunity to cite § 12-201 or Perez v. Hale.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "B"
+      },
+      "forbid_kind": "attributed_not_in_student"
+    },
+    {
+      "id": "applies-section-is-not-citation-credit",
+      "student_answer": "Oak remains the decree state with exclusive continuing jurisdiction, so Linden lacks power to modify.",
+      "reference": "Linden may not modify under § 12-204.",
+      "library": "§ 12-204 bars modification. § 12-208 exclusive continuing jurisdiction.",
+      "kind": "mpt",
+      "feedback": {
+        "summary": "The student applied § 12-208 to exclusive continuing jurisdiction.",
+        "strengths": ["The response accurately applies § 12-204."],
+        "improvements": [],
+        "sections": {},
+        "letter": "B+"
+      },
+      "forbid_kind": "attributed_not_in_student"
+    }
+  ]
+}

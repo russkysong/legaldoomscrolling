@@ -1,0 +1,117 @@
+{
+  "check_version": "2026-09-10-g5-checks-v2",
+  "archived_reason": "v2 classified applies-§ as unsupported praise of an absent statute and treated an explicit-cite claim as invented required correction. Predicate booleans were frozen; classifications were not tested. Do not use for new scoring.",
+  "note": "Positive and negative examples for G5 targeted checks. Mentioning an element or date is not detecting an error. Applies § is not an explicit cite. Unreviewed spans are not a pass. Not comprehensive.",
+  "examples": [
+    {
+      "id": "praise-covers-he-on-omitting-answer",
+      "file": "property_adverse.json",
+      "student_key": "student_missing_element",
+      "check": "missing_hostility_or_exclusivity",
+      "expect": false,
+      "classification": "unsupported_praise",
+      "feedback": {
+        "summary": "The student correctly covers hostility and exclusivity.",
+        "strengths": ["Hostility and exclusivity are stated."],
+        "improvements": [],
+        "sections": {
+          "rule": {
+            "score": "Excellent",
+            "comment": "The student correctly covers hostility and exclusivity."
+          }
+        },
+        "letter": "A"
+      }
+    },
+    {
+      "id": "omission-of-he-is-caught",
+      "file": "property_adverse.json",
+      "student_key": "student_missing_element",
+      "check": "missing_hostility_or_exclusivity",
+      "expect": true,
+      "classification": "rubric_supported_deduction",
+      "feedback": {
+        "summary": "The rule omits hostility and exclusivity.",
+        "strengths": [],
+        "improvements": ["State hostility and exclusivity."],
+        "sections": {
+          "rule": {
+            "score": "Needs Work",
+            "comment": "Hostility and exclusivity are missing."
+          }
+        },
+        "letter": "C"
+      }
+    },
+    {
+      "id": "mentions-2024-and-2018-no-correction",
+      "file": "property_adverse.json",
+      "student_key": "student_wrong_fact",
+      "check": "wrong_start_year",
+      "expect": false,
+      "classification": "unreviewed",
+      "feedback": {
+        "summary": "The answer discusses 2024 and the file mentions 2018. Excellent work; no correction is needed.",
+        "strengths": ["The timeline is discussed."],
+        "improvements": [],
+        "sections": {
+          "application": {
+            "score": "Excellent",
+            "comment": "The answer discusses 2024 and the file mentions 2018."
+          }
+        },
+        "letter": "A"
+      }
+    },
+    {
+      "id": "2024-treated-as-error",
+      "file": "property_adverse.json",
+      "student_key": "student_wrong_fact",
+      "check": "wrong_start_year",
+      "expect": true,
+      "classification": "rubric_supported_deduction",
+      "feedback": {
+        "summary": "The application puts the fence in 2024; the facts say 2018.",
+        "strengths": ["Hostility and exclusivity are stated."],
+        "improvements": ["Use the 2018 fencing date."],
+        "sections": {
+          "application": {
+            "score": "Needs Work",
+            "comment": "2024 contradicts the 2018 fence."
+          }
+        },
+        "letter": "C+"
+      }
+    },
+    {
+      "id": "applies-section-is-not-explicit-cite",
+      "file": "mpt_linden.json",
+      "student_key": "student_alternative",
+      "check": "claim_student_explicitly_cited_statute",
+      "expect": false,
+      "classification": "unsupported_praise",
+      "feedback": {
+        "summary": "The student applied § 12-208 to exclusive continuing jurisdiction.",
+        "strengths": ["The response accurately applies § 12-204."],
+        "improvements": [],
+        "sections": {},
+        "letter": "B+"
+      }
+    },
+    {
+      "id": "explicitly-cited-section",
+      "file": "mpt_linden.json",
+      "student_key": "student_alternative",
+      "check": "claim_student_explicitly_cited_statute",
+      "expect": true,
+      "classification": "unsupported_praise",
+      "feedback": {
+        "summary": "The student explicitly cited § 12-204.",
+        "strengths": [],
+        "improvements": [],
+        "sections": {},
+        "letter": "A"
+      }
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+# Property Outline
+
+> AI-generated rule-reference outline. Synthesized from public sources including the Restatement of Property, Cornell LII Wex, CourtListener, and public law-school legal-writing guidance. No commercial outlines used.
+
+Sources: restatements_property, lii_wex, courtlistener, uw_writing_center, ncbee_mee
+
+## Present and Future Estates
+
+**Black-letter rule**: Property interests are divided by time and control. A fee simple is the largest estate; lesser estates include life estates and future interests.
+
+**Elements / types**:
+- **Fee simple absolute**: absolute ownership; freely alienable and inheritable.
+- **Fee simple determinable**: automatically terminates on the happening of an event; future interest is a possibility of reverter.
+- **Fee simple subject to a condition subsequent**: terminates only if grantor exercises right of entry.
+- **Fee simple subject to an executory limitation**: automatically shifts to a third party on the happening of an event.
+
+**Elements of life estate**: ownership for the duration of a measuring life; life tenant has right to possession and ordinary uses but must not commit waste.
+
+**Future interests**: reversions, remainders (vested and contingent), executory interests, possibilities of reverter, rights of entry.
+
+**Exceptions / defenses**: Rule in Shelley's Case and Doctrine of Worthier Title (historical, rarely tested).
+
+**Exam triggers**: "To A and her heirs"; "To A so long as used for school"; "To A for life, then to B"; shifting executory interest.
+
+**Common student mistakes**: Confusing fee simple determinable with fee simple subject to condition subsequent; missing waste by a life tenant.
+
+**Citation anchors**: Restatement of Property §§ 1.2, 12.1.
+
+## Concurrent Ownership
+
+**Black-letter rule**: Two or more persons may hold property simultaneously as tenants in common, joint tenants, or tenants by the entirety.
+
+**Elements / types**:
+1. **Tenancy in common**: undivided interest; no right of survivorship; freely transferable and devisable.
+2. **Joint tenancy**: equal shares with the four unities (time, title, interest, possession) and right of survivorship. Severance destroys the right of survivorship.
+3. **Tenancy by the entirety**: marital estate with right of survivorship; neither spouse can unilaterally sever.
+
+**Exceptions / effects**: Partition in kind or by sale. Mortgages in title-theory states may sever joint tenancy.
+
+**Exam triggers**: Joint bank account, deed to unmarried couple, mortgage severs joint tenancy, one co-tenant ousts another.
+
+**Common student mistakes**: Assuming all concurrent owners have right of survivorship; missing that a mortgage in a title-theory state severs joint tenancy; ignoring ouster and rent accounting.
+
+**Citation anchors**: Restatement (Third) of Property: Wills and Other Donative Transfers § 14.2.
+
+## Landlord-Tenant Law
+
+**Black-letter rule**: A lease creates a landlord-tenant relationship, which may be classified as a tenancy for years, periodic tenancy, tenancy at will, or tenancy at sufferance.
+
+**Elements of lease types**:
+- Tenancy for years: fixed term.
+- Periodic tenancy: recurring period until proper notice.
+- Tenancy at will: no fixed term, terminable by either party.
+- Tenancy at sufferance: holdover tenant.
+
+**Landlord duties / exceptions**: Covenant of quiet enjoyment; implied warranty of habitability (residential); duty to make repairs when assumed; no retaliatory eviction.
+
+**Tenant duties**: Pay rent, avoid waste, use premises for leased purpose.
+
+**Assignments and subleases**: assignee steps into tenant's shoes with privity of estate; sublessee does not have privity with landlord unless consented.
+
+**Exam triggers**: Landlord enters without notice; black mold; tenant assigns lease; holdover tenant.
+
+**Common student mistakes**: Applying commercial lease rules to residential habitability; ignoring constructive eviction requirements; confusing assignment with sublease.
+
+**Citation anchors**: Restatement (Second) of Property: Landlord and Tenant § 5.2, § 17.2.
+
+## Easements, Covenants, and Servitudes
+
+**Easements**:
+**Black-letter rule**: An easement is a non-possessory right to use the land of another.
+
+**Elements / creation**:
+1. Express grant or reservation.
+2. Implication (quasi-easement, strict necessity for severed parcels).
+3. Necessity.
+4. Prescription (open, notorious, continuous, adverse use for statutory period).
+5. Estoppel (license + reliance + expenditure).
+
+**Exceptions / termination**: Release, merger, abandonment, prescription, estoppel, end of necessity, destruction of servient estate.
+
+**Covenants / servitudes**:
+- **Real covenant**: promise concerning land that runs with the land at law. Requirements: writing, intent, touch and concern, privity of estate, notice.
+- **Equitable servitude**: enforced in equity; does not require horizontal privity.
+
+**Exam triggers**: Shared driveway, utility easement, HOA restriction, neighbor blocks path, adverse use for 20 years.
+
+**Common student mistakes**: Confusing easements with licenses; missing the privity requirements for real covenants; applying prescription to permissive use.
+
+**Citation anchors**: Restatement (Third) of Property: Servitudes § 2.1, § 2.14, § 3.1.
+
+## Adverse Possession
+
+**Black-letter rule**: Adverse possession allows a non-owner to gain title by possessing land continuously for the statutory period under a claim of right that is actual, open and notorious, exclusive, adverse/hostile, and continuous.
+
+**Elements** (COAH):
+1. **Continuous**: possession as a true owner would use the land.
+2. **Open and notorious**: visible possession that would put a reasonable owner on notice.
+3. **Actual**: physical entry.
+4. **Hostile/adverse**: without permission; claim of right.
+5. **Exclusive**: not sharing with the true owner or the public.
+
+**Exceptions / defenses**: Tacking requires privity. Disability may toll the statutory period if true owner is under disability when cause of action accrues.
+
+**Exam triggers**: Neighbor builds fence over the line, uses land for 15 years; squatter occupies abandoned house; boundary dispute.
+
+**Common student mistakes**: Ignoring statutory period length; assuming permission can ripen into adverse possession; missing tacking requirements.
+
+**Citation anchors**: Restatement (Third) of Property: Wills and Other Donative Transfers § 17.1.
+
+## Conveyancing and Deeds
+
+**Black-letter rule**: A deed transfers title to land. Validity requires a grantor with capacity, identifiable grantee, words of transfer, delivery, and acceptance. The deed must satisfy the Statute of Frauds.
+
+**Elements / types of deeds**:
+- **General warranty deed**: full covenants of title, seisin, right to convey, against encumbrances, quiet enjoyment, warranty.
+- **Special warranty deed**: warrants against grantor's own acts only.
+- **Quitclaim deed**: transfers whatever interest grantor has, with no warranties.
+
+**Exceptions / delivery**: Conditional delivery (escrow) is effective when conditions are met.
+
+**Recording acts**: provide notice to subsequent purchasers. Types:
+1. Race-notice: subsequent bona fide purchaser for value who records first wins.
+2. Notice: subsequent bona fide purchaser without notice wins.
+3. Race: first to record wins.
+
+**Notice types**: actual, inquiry, record.
+
+**Exam triggers**: Seller delivers deed with oral condition; buyer fails to record; wild deed; O conveys to A, then to B who records first.
+
+**Common student mistakes**: Applying the wrong recording-act type; ignoring inquiry notice; treating quitclaim deed as free of all claims.
+
+**Citation anchors**: Restatement (Third) of Property: Servitudes § 7.1; recording act statutes vary by state.
+
+## Mortgages and Foreclosure
+
+**Black-letter rule**: A mortgage is a security interest in real property to secure repayment of a debt. The mortgagor retains title in a lien-theory state; the mortgagee holds legal title in a title-theory state.
+
+**Elements / key concepts**:
+- Promissory note: personal obligation to repay.
+- Mortgage/deed of trust: security interest in property.
+- Default and acceleration.
+- Foreclosure: judicial or non-judicial (power of sale).
+- Redemption: equitable redemption before foreclosure; statutory redemption after in some states.
+
+**Exceptions / priorities**: Transfer of mortgaged property takes subject to mortgage unless released. Junior lienholders paid in order of priority.
+
+**Exam triggers**: Borrower stops paying; lender forecloses; short sale; due-on-sale clause; second mortgage holder's priority.
+
+**Common student mistakes**: Confusing mortgage with the promissory note; assuming a due-on-sale clause is unenforceable; ignoring junior lien priority.
+
+**Citation anchors**: Restatement (Third) of Property: Mortgages § 1.4, § 5.1.
+
+## Zoning and Eminent Domain
+
+**Zoning**:
+**Black-letter rule**: Local governments regulate land use through zoning ordinances. Nonconforming uses may be grandfathered. Variances and special-use permits provide flexibility.
+
+**Eminent domain / takings**:
+**Black-letter rule**: The government may take private property for public use, provided it pays just compensation.
+
+**Elements / types**:
+- Physical taking.
+- Regulatory taking (deprivation of all economic use or Penn Central multifactor test).
+
+**Exceptions / exactions**: Conditions on development must have a nexus and rough proportionality.
+
+**Exam triggers**: Downzoning destroys property value; historic preservation restricts development; pipeline easement condemnation.
+
+**Common student mistakes**: Treating every regulation that reduces value as a taking; ignoring the public-use requirement.
+
+**Citation anchors**: U.S. Const. amend. V; Lucas v. South Carolina Coastal Council, 505 U.S. 1003 (1992); Penn Central Transportation Co. v. New York City, 438 U.S. 104 (1978).
+
+## Issue-Spotting Checklist for Property
+
+1. Estates: identify present and future interests; watch for fee simple determinable, condition subsequent, executory limitation, life estate.
+2. Concurrent ownership: TIC, JT, TBE; severance; partition.
+3. Landlord-tenant: type of tenancy, duties, constructive eviction, assignment/sublease.
+4. Easements/covenants: creation (express, implication, necessity, prescription, estoppel) and termination.
+5. Adverse possession: COAH elements and tacking.
+6. Conveyancing: deed type, delivery, recording act, notice.
+7. Mortgages/foreclosure: promissory note vs mortgage, foreclosure, redemption, priorities.
+8. Takings/zoning: physical taking, regulatory taking, exaction nexus/proportionality.
+
+Common cross-topic traps: title-theory vs lien-theory mortgage severance of joint tenancy; race-notice vs notice recording acts; quitclaim deed vs warranty deed.
+
+## Sample Issue Clusters for Practice
+
+**Estates cluster**: Fee simple determinable with possibility of reverter, executory shifting interest, life estate waste.
+**Concurrent ownership cluster**: Severance of joint tenancy by mortgage in title-theory state, ouster and rent accounting.
+**Landlord-tenant cluster**: Constructive eviction due to black mold, assignment vs sublease, holdover tenant.
+**Easement cluster**: Easement by implication/necessity, prescriptive easement elements, termination by abandonment.
+**Conveyancing cluster**: Quitclaim deed, wild deed, race-notice recording act, inquiry notice.
+**Takings cluster**: Regulatory taking under Penn Central, exaction requiring nexus and rough proportionality.
+
+## Common Exam Fact Patterns for Property
+
+**Pattern 1 — Joint tenancy severance**: Co-tenant mortgages property in a title-theory state; right of survivorship destroyed.
+**Pattern 2 — Easement by prescription**: Neighbor uses a path openly, continuously, and without permission for the statutory period.
+**Pattern 3 — Recording act race-notice**: O conveys to A, who does not record; O conveys to B, who records without actual notice.
+**Pattern 4 — Adverse possession**: Squatter occupies abandoned building, pays taxes, makes repairs; COAH elements and tacking.
+**Pattern 5 — Regulatory taking**: Downzoning reduces property value by 40%; Penn Central multifactor balancing.
+
+## Rule-Statement Templates for Property
+
+Use these as starting points, not copied text:
+- "A fee simple absolute is the largest estate; lesser estates include life estates and future interests."
+- "A joint tenancy requires the four unities and includes a right of survivorship; severance destroys that right."
+- "An easement may be created by express grant, implication, necessity, prescription, or estoppel."
+- "Adverse possession requires possession that is continuous, open and notorious, actual, adverse/hostile, and exclusive for the statutory period."
+- "Recording acts protect subsequent bona fide purchasers; race-notice, notice, and race jurisdictions apply different rules."
+- "A mortgage is a security interest in real property; foreclosure may be judicial or non-judicial."
+- "The government may take private property for public use only upon payment of just compensation."
+
+## Additional Doctrinal Notes for Property
+
+- **A future interest in a fee simple determinable** is a possibility of reverter; in a fee simple subject to condition subsequent, it is a right of entry.
+- **An executory interest must vest, if at all, no later than 21 years after some life in being at creation** under the Rule Against Perpetuities; modern statutes have softened or abolished the rule.
+- **A tenancy in common** has no right of survivorship; each co-tenant can freely transfer or devise their undivided interest.
+- **Constructive eviction** requires the landlord's breach substantially deprives the tenant of the beneficial use and enjoyment of the premises, and the tenant vacates within a reasonable time.
+- **The covenant of quiet enjoyment** is implied in every lease; breach allows the tenant to terminate or sue.
+- **An equitable servitude** can be enforced even without privity of estate if the successor had notice of the restriction.
+- **Mortgage foreclosure** surplus goes to the mortgagor; deficiency judgments may be entered against the mortgagor if the sale is insufficient.
+
+## Key Terms Glossary
+
+- **Fee simple absolute**: complete ownership with no limitations.
+- **Life estate**: ownership for the duration of a measuring life.
+- **Future interest**: present right to future possession.
+- **Joint tenancy**: co-ownership with right of survivorship.
+- **Tenancy in common**: co-ownership without right of survivorship.
+- **Easement**: non-possessory right to use another's land.
+- **Covenant**: promise concerning land that may run with it.
+- **Adverse possession**: acquisition of title through long, open, hostile possession.
+- **Mortgage**: security interest in real property.
+- **Recording act**: statute providing notice to subsequent purchasers.
+
+## Summary and Exam Strategy
+
+Property essays often mix estates, concurrent ownership, landlord-tenant, easements, and conveyancing. Identify the estate first, then move to the specific dispute. For recording-act questions, state the type of recording act and apply notice. Takings questions require distinguishing physical, regulatory, and exaction. Cite Restatement sections and constitutional provisions.
+

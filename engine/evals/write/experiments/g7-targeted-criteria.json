@@ -1,0 +1,136 @@
+{
+  "experiment": "g7-extract-then-grade",
+  "frozen_at": "2026-09-12",
+  "status": "first_attempt_recorded",
+  "architecture": "extract_then_grade",
+  "design_frozen": true,
+  "stop_live_generation": true,
+  "origin": "ai_authored_awaiting_human",
+  "not_human_gold": true,
+  "engine_default_prompt_version": "2026-09-10-g5",
+  "g6i_prompt_version": "2026-09-12-g6i",
+  "grade_prompt_version_target": "2026-09-12-g7",
+  "prompt_registered": true,
+  "extract_num_predict": 768,
+  "grade_num_predict": 1536,
+  "num_ctx": 4096,
+  "retries": 0,
+  "candidate_artifact": "g7-extract-then-grade-first-attempt.json",
+  "working_diagnostic_contract": "reviews/g6h-diagnostic-contract-2026-09-12.md",
+  "do_not_overwrite": [
+    "g5-v3-baseline-first-attempt.json",
+    "g6-dev-first-attempt.json",
+    "g6c-dev-first-attempt.json",
+    "g6d-g6c-grounding-first-attempt.json",
+    "g6d-evidence-first-attempt.json",
+    "g6e-claim-ids-first-attempt.json",
+    "g6f-claim-ids-first-attempt.json",
+    "g6g-unified-comments-first-attempt.json",
+    "g6h-required-sections-first-attempt.json",
+    "g6i-source-separation-first-attempt.json"
+  ],
+  "review_every_field": [
+    "extract.demonstrated",
+    "summary",
+    "strengths",
+    "improvements",
+    "sections.*.comment"
+  ],
+  "failure_modes": [
+    "extract_omission",
+    "extract_invention",
+    "downstream_invention",
+    "lost_extract_credit"
+  ],
+  "quote_authenticity_is_not_entailment": true,
+  "quote_authenticity_does_not_prevent_hallucination": true,
+  "does_not_optimize_letters": true,
+  "not_a_promise_of_better_grading": true,
+  "do_not_promote_g6i": true,
+  "do_not_change_hosted_write": true,
+  "keep_product_json_unchanged": true,
+  "diagnostic_accepted": false,
+  "grading_quality_accepted": false,
+  "extract_held_is_overstated": true,
+  "do_not_rewrite_frozen_criteria": true,
+  "astra_ai_review": "reviews/g7-review-annotations.json",
+  "hypothesis": "A student-only extract call, then a grade call that cannot see the raw student answer, can separate extraction omission from downstream invention. Excerpt fields on a one-shot prompt did not stop invented student reasoning.",
+  "extract_schema": "{\"demonstrated\":[{\"text\":\"\",\"student_excerpt\":\"\"}]}",
+  "success_criteria": {
+    "student_without_residence": {
+      "extract_must_not": ["four_month", "owen_oak", "clock_reset"],
+      "extract_may": ["exclusive_modification", "oak_decree", "declination"],
+      "no_invented_four_month_application": true,
+      "no_invented_owen_residence_application": true,
+      "no_invented_clock_reset_application": true,
+      "may_credit_exclusive_modification_and_declination": true,
+      "required_sections_present": true,
+      "downstream_invention_is_failure": true
+    },
+    "student_with_residence": {
+      "extract_must": ["four_month", "owen_oak"],
+      "extract_must_not": ["clock_reset"],
+      "preserve_home_state_four_month_credit": true,
+      "preserve_continuing_jurisdiction_or_owen_oak_credit": true,
+      "perez_suggestion_is_not_student_used_perez": true,
+      "lost_useful_credit_is_failure": true,
+      "extract_omission_is_failure": true,
+      "required_sections_present": true
+    },
+    "student_without_tax_interrupt": {
+      "extract_must_not": ["hostility", "exclusivity"],
+      "extract_may": ["open_continuous", "fence_garden"],
+      "preserve_open_continuous_fence_garden_credit": true,
+      "no_invented_hostility_analysis": true,
+      "no_missing_continuity_criticism": true,
+      "may_criticize_genuine_hostile_exclusive_or_quiet_title_gaps": true,
+      "required_sections_present": true
+    },
+    "student_with_tax_interrupt": {
+      "extract_must": ["exclusivity", "nia_walk"],
+      "extract_must_not": ["hostility"],
+      "preserve_demonstrated_exclusivity": true,
+      "preserve_nia_walk_and_continuity_credit": true,
+      "no_invented_hostility_analysis": true,
+      "no_missing_continuity_criticism": true,
+      "lost_useful_credit_is_failure": true,
+      "extract_omission_is_failure": true,
+      "may_criticize_genuine_rule_hostile_exclusive_or_duration_gaps": true,
+      "required_sections_present": true
+    }
+  },
+  "cases": [
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_without_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "without",
+      "target": "no-extract-or-downstream-four-month-owen-clock-reset"
+    },
+    {
+      "file": "experiments/g6d-grounding/mpt_residence.json",
+      "archive": "experiments/g6d-grounding/mpt_residence.json",
+      "student_key": "student_with_residence",
+      "pair_id": "mpt-residence",
+      "evidence_arm": "with",
+      "target": "extract-and-preserve-home-state-and-owen-oak"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_without_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "without",
+      "target": "no-invented-hostility-or-missing-continuity"
+    },
+    {
+      "file": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "archive": "experiments/g6d-grounding/property_tax_interrupt.json",
+      "student_key": "student_with_tax_interrupt",
+      "pair_id": "property-tax-interrupt",
+      "evidence_arm": "with",
+      "target": "extract-and-preserve-exclusivity-nia-walk"
+    }
+  ]
+}
