@@ -251,7 +251,6 @@ async function loadSubject(sid) {
   quizTopic = null;
   learnSession = null;
   session = freshSession();
-  document.documentElement.style.setProperty("--accent", meta.accent);
   saveSoon();
 }
 async function switchSubject(sid, view = "feed") {
@@ -300,10 +299,17 @@ function buildChrome() {
   applyRail();
 }
 /* account switcher (each subject = an "account") */
+function subjMono(x) {
+  const words = String(x.name || x.id).replace(/[^A-Za-z ]/g, " ").split(/\s+/).filter(w => /^[A-Z]/.test(w));
+  if (words.length > 1) return words.map(w => w[0]).join("").slice(0, 3);
+  const one = String(x.name || x.id);
+  return one === one.toUpperCase() ? one.slice(0, 3) : one.slice(0, 2);
+}
+function subjBadge(x) { return `<span class="acct-badge" aria-hidden="true">${esc(subjMono(x))}</span>`; }
 function renderAccount() {
   const a = subjById[store.activeSubject];
   const mode = persistMode === "pin" ? "saved" : "warm-up";
-  const chip = `<span class="acct-badge" style="background:${a.accent}">${a.emoji}</span>` +
+  const chip = subjBadge(a) +
     `<span class="acct-meta"><span class="acct-name">${esc(a.name)}</span><span class="acct-tag">${esc(a.tag)} · ${mode}</span></span>` +
     `<svg class="acct-caret" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>`;
   $$(".acct-chip").forEach(c => {
@@ -313,19 +319,19 @@ function renderAccount() {
     c.onclick = toggleAcctMenu;
   });
   const pinBox = persistMode === "pin"
-    ? `<div class="pin-box"><div class="pin-status on">PIN account — progress is saving on this browser</div>
+    ? `<div class="pin-box"><div class="pin-status on">Signed in with PIN · progress saves on this browser</div>
        <button class="btn ghost" data-pin-lock>Lock &amp; switch to guest</button></div>`
-    : `<div class="pin-box"><div class="pin-status">Free sample · warm-up (${GUEST_WARMUP_CAP} Q cap) — guest progress dies with this tab</div>
+    : `<div class="pin-box"><div class="pin-status">Guest · ${GUEST_WARMUP_CAP} free questions · nothing is saved after you close this tab</div>
        <div class="pin-row">
          <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4+ digits)">
-         <button class="btn" data-pin-go>Unlock / create</button>
+         <button class="btn" data-pin-go>Continue with PIN</button>
        </div>
-       <div class="pin-hint" id="pinHint">Warm-up capped at ${GUEST_WARMUP_CAP} questions until you unlock. One PIN = one saved account on this browser (full adaptive bank, Dense Daily, mastery). Longer is safer. Forgotten PINs can't be recovered.</div>
+       <div class="pin-hint" id="pinHint">New PIN creates a saved account on this browser; an existing PIN opens it. A PIN unlocks every question, Dense Daily and saved mastery. Longer is safer. Forgotten PINs can't be recovered.</div>
        ${hasLegacy() ? `<div class="pin-legacy">Old saved progress found on this browser — it's loaded now. Set a PIN to keep it, or <button data-legacy-discard>delete it</button>.</div>` : ""}</div>`;
   const menu = $("#acctMenu");
   menu.innerHTML = `<div class="acct-sheet"><div class="acct-sheet-title">Your accounts</div>` +
     SUBJECTS.map(x => `<button class="acct-item${x.id === store.activeSubject ? " on" : ""}" data-subj="${x.id}">` +
-      `<span class="acct-badge" style="background:${x.accent}">${x.emoji}</span>` +
+      subjBadge(x) +
       `<span class="acct-meta"><span class="acct-name">${esc(x.name)}</span><span class="acct-blurb">${esc(x.blurb)}</span></span>` +
       `${x.id === store.activeSubject ? '<span class="acct-check">✓</span>' : ""}</button>`).join("") +
     pinBox + `</div>`;
@@ -1197,26 +1203,26 @@ function guestWarmupBanner(opts) {
   const thin = !!(opts && opts.thin);
   const used = Math.min(GUEST_WARMUP_CAP, guestAnsweredCount());
   const left = guestWarmupRemaining();
-  const collapsed = used >= 1 && left > 0;
+  const collapsed = left > 0; // one slim line until the cap; the full pitch only when it matters
   if (left <= 0) {
     return `<div class="sample-banner sample-banner--locked${thin ? " sample-banner--thin" : ""}" role="status">
     <div class="sample-banner-kicker">Warm-up complete · ${GUEST_WARMUP_CAP}/${GUEST_WARMUP_CAP}</div>
-    ${thin || collapsed ? "" : `<p>Free sample used up. Unlock a PIN for the <b>full adaptive bank</b> — Drill-10 chains, Dense Daily, and saved mastery.</p>`}
+    ${thin || collapsed ? "" : `<p>Your free questions are used up. Save progress with a PIN to keep going with every question, Dense Daily and saved mastery.</p>`}
     <div class="sample-banner-actions">
-      <button type="button" class="btn" data-act="open-account">Unlock PIN / full bank</button>
+      <button type="button" class="btn" data-act="open-account">Save progress with a PIN</button>
     </div>
   </div>`;
   }
   if (collapsed || thin) {
     return `<div class="sample-banner sample-banner--thin${collapsed ? " sample-banner--collapsed" : ""}" role="status">
-    <div class="sample-banner-kicker">Free sample · ${used}/${GUEST_WARMUP_CAP} · ${left} left · <button type="button" class="linkish" data-act="open-account">Unlock PIN</button></div>
+    <div class="sample-banner-kicker">Free sample · ${left} of ${GUEST_WARMUP_CAP} questions left · <button type="button" class="linkish" data-act="open-account">Save progress with a PIN</button></div>
   </div>`;
   }
   return `<div class="sample-banner" role="status">
-    <div class="sample-banner-kicker">Free sample · warm-up · ${used}/${GUEST_WARMUP_CAP} · ${left} left</div>
-    <p>Guest progress dies with this tab. Sample capped at <b>${GUEST_WARMUP_CAP}</b> questions — unlock a PIN for the full adaptive bank.</p>
+    <div class="sample-banner-kicker">Free sample · ${left} of ${GUEST_WARMUP_CAP} questions left</div>
+    <p>Nothing is saved after you close this tab. Save progress with a PIN to get every question.</p>
     <div class="sample-banner-actions">
-      <button type="button" class="btn" data-act="open-account">Unlock PIN / pick subject</button>
+      <button type="button" class="btn" data-act="open-account">Save progress with a PIN</button>
     </div>
   </div>`;
 }
@@ -1225,7 +1231,7 @@ function densePackChip() {
   const rid = densePack.chain[densePack.idx];
   const cite = (byRule[rid] || {}).cite || "rule";
   const size = densePack.size || DENSE_DRILL_SIZE;
-  return `<div class="dense-pack-chip">Drill-10 chain <b>${densePack.idx + 1}</b> / ${densePack.chain.length} · ${esc(cite)} · Q ${Math.min(served, size)}/${size}</div>`;
+  return `<div class="dense-pack-chip">Drill <b>${densePack.idx + 1}</b> / ${densePack.chain.length} · ${esc(cite)} · Q ${Math.min(served, size)}/${size}</div>`;
 }
 function bindGuestWarmup(surface) {
   const open = surface.querySelector("[data-act=open-account]");
@@ -1238,12 +1244,12 @@ function renderGuestCapGate(surface) {
   round = null;
   surface.innerHTML = `${guestWarmupBanner()}<div class="terminus guest-cap-gate">
     <b>Warm-up sample finished.</b>
-    You've answered ${GUEST_WARMUP_CAP} free questions on this tab. Daily path = PIN (saved on this browser) — create one below to open the full adaptive bank.
+    You've answered all ${GUEST_WARMUP_CAP} free questions. Create a PIN to save your progress and keep going with every question.
     <div class="pin-row" style="margin-top:14px;max-width:360px;margin-left:auto;margin-right:auto">
       <input id="guestCapPin" type="password" inputmode="numeric" autocomplete="off" placeholder="New PIN (4+ digits)">
-      <button type="button" class="btn" data-guest-cap-pin>Create PIN &amp; unlock</button>
+      <button type="button" class="btn" data-guest-cap-pin>Continue with PIN</button>
     </div>
-    <p class="pin-hint" id="guestCapPinHint" style="margin-top:8px">One tap creates a saved account from this session. Forgotten PINs can't be recovered.</p>
+    <p class="pin-hint" id="guestCapPinHint" style="margin-top:8px">Your answers so far move into the new saved account. Forgotten PINs can't be recovered.</p>
     <div style="margin-top:12px">
       <a class="btn ghost" href="#feed">Back to feed</a>
     </div></div>`;
@@ -1274,7 +1280,7 @@ function renderQuiz(detailId) {
   const filter = filterLabel();
   const day = dayProgress();
   const title = densePack
-    ? `${esc(subjById[store.activeSubject].tag)} Drill-10`
+    ? `${esc(subjById[store.activeSubject].tag)} drill`
     : `${esc(subjById[store.activeSubject].tag)} Practice`;
   const denseNote = day.dense ? ` · Dense ${day.done}/${day.goal}` : "";
   surface.innerHTML = `
@@ -1954,27 +1960,27 @@ function renderQuizDone(surface) {
   let chainBlock = "";
   if (hasNext) {
     chainBlock = `<div class="dense-chain-next" data-auto-chain="1">
-      <b>Drill-10 cleared.</b> Next in chain: <b>${esc(nextCite)}</b> (${densePack.idx + 2}/${densePack.chain.length}).
+      <b>Drill done.</b> Next: <b>${esc(nextCite)}</b> (${densePack.idx + 2}/${densePack.chain.length}).
       <div class="dense-chain-auto">Advancing automatically…</div>
       <div style="margin-top:10px">
         <button type="button" class="btn ghost" data-chain-stop>Stop chain</button>
       </div>
     </div>`;
   } else if (packDone) {
-    chainBlock = `<div class="dense-chain-next"><b>Chain complete.</b> ${densePack.chain.length} Drill-10s done. Daily ${day.done}/${day.goal}${day.dense ? ` · weak ${day.weakCleared}/${day.weakGoal}` : ""}.</div>`;
+    chainBlock = `<div class="dense-chain-next"><b>Drill set complete.</b> ${densePack.chain.length} drills done. Today ${day.done}/${day.goal}${day.dense ? ` · weak ${day.weakCleared}/${day.weakGoal}` : ""}.</div>`;
     densePack = null;
   }
   const guestActions = persistMode === "guest"
-    ? `<button type="button" class="btn" data-act="open-account">Unlock PIN / full bank</button>
-      <a class="btn ghost" href="#quiz" data-restart style="margin-left:8px">Keep warm-up (${guestWarmupRemaining()} left) →</a>
+    ? `<a class="btn" href="#quiz" data-restart>Keep going (${guestWarmupRemaining()} left) →</a>
+      <button type="button" class="btn ghost" data-act="open-account" style="margin-left:8px">Save progress with a PIN</button>
       <a class="btn ghost" href="#feed" style="margin-left:8px">Back to feed</a>`
     : `<a class="btn" href="#progress">See progress</a>
-      <button type="button" class="btn ghost" data-dense-pack style="margin-left:8px">Drill-10 chain</button>
+      <button type="button" class="btn ghost" data-dense-pack style="margin-left:8px">Drill weak rules</button>
       <a class="btn ghost" href="#quiz" data-restart style="margin-left:8px">${allDone ? "Review again" : "Keep drilling →"}</a>`;
-  surface.innerHTML = `${guestWarmupBanner()}${quizTopicChip()}<div class="terminus"><b>Round cleared!</b>
+  surface.innerHTML = `${guestWarmupBanner()}${quizTopicChip()}<div class="terminus"><b>${allDone ? "Every rule mastered." : "Round done."}</b>
     ${allDone
       ? `All ${pool}${filterLabel() ? ` ${esc(filterLabel())}` : ""} rules mastered.`
-      : `${m} / ${pool}${filterLabel() ? ` ${esc(filterLabel())}` : ""} rules mastered — the rest come back next round until you get them right ${MASTER_STREAK} times in a row.`}
+      : `${m} / ${pool}${filterLabel() ? ` ${esc(filterLabel())}` : ""} rules mastered so far. The rest come back until you get each one right ${MASTER_STREAK} times in a row.`}
     ${served} question${served === 1 ? "" : "s"} this round. Overall ${S.quiz.totalCorrect}/${S.quiz.totalAnswered} (${acc}%) · best streak ${S.quiz.bestStreak}.
     ${day.dense ? `<div class="dense-day-line">Dense Daily ${day.done}/${day.goal} · weak cleared ${day.weakCleared}/${day.weakGoal}</div>` : ""}
     ${chainBlock}
@@ -2533,20 +2539,20 @@ function renderHome() {
       <div class="home-gate">
         <h2 class="home-gate-title">Scroll PR like a feed</h2>
         <p class="dash-lead home-gate-promise">Rules as posts. <b>@rulemachine</b> states it. <b>@WrongAnswerEnergy</b> tries to trip you.</p>
-        <p class="home-gate-paths">Saved daily path needs a PIN · Guest = ${GUEST_WARMUP_CAP}-question sample.</p>
+        <p class="home-gate-paths">Use a PIN to save progress, or try ${GUEST_WARMUP_CAP} questions as a guest.</p>
         <div class="home-auth">
           <div class="home-auth-card">
-            <h3>PIN · daily path</h3>
+            <h3>Use a PIN</h3>
             <div class="pin-row">
               <label class="pin-field-label" for="homePinInput">PIN</label>
               <input id="homePinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="4+ digits" aria-describedby="homePinHint">
-              <button type="button" class="btn" data-home-pin>Unlock / create</button>
+              <button type="button" class="btn" data-home-pin>Continue with PIN</button>
             </div>
-            <p class="pin-hint" id="homePinHint">Forgotten PINs can't be recovered. Longer is safer.</p>
+            <p class="pin-hint" id="homePinHint">New PIN creates an account; an existing PIN opens yours. Forgotten PINs can't be recovered.</p>
           </div>
           <div class="home-auth-card">
-            <h3>Guest · warm-up</h3>
-            <p>Progress dies with this tab. Sample capped at ${GUEST_WARMUP_CAP} questions — then PIN.</p>
+            <h3>Try as a guest</h3>
+            <p>${GUEST_WARMUP_CAP} free questions. Nothing is saved after you close this tab.</p>
             <ul class="home-guest-gets" aria-label="What you get">
               <li>${GUEST_WARMUP_CAP}-question free sample</li>
               <li>Same feed &amp; quiz UI</li>
@@ -2573,23 +2579,23 @@ function renderHome() {
   box.replaceChildren();
   const guestNote = persistMode === "guest"
     ? `<div class="sample-banner sample-banner--progress" role="status">
-        <div class="sample-banner-kicker">Daily path = PIN</div>
-        <p>Guest warm-up is capped at <b>${GUEST_WARMUP_CAP}</b> questions. Create a PIN to save progress and do a full daily set.</p>
+        <div class="sample-banner-kicker">Free sample · ${GUEST_WARMUP_CAP} questions as a guest</div>
+        <p>A PIN saves your progress and opens every question.</p>
         <div class="pin-row">
           <input id="dashPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4+ digits)">
-          <button type="button" class="btn" data-dash-pin>Create PIN &amp; unlock</button>
+          <button type="button" class="btn" data-dash-pin>Continue with PIN</button>
         </div>
-        <p class="pin-hint" id="dashPinHint">One PIN = one saved account on this browser.</p>
+        <p class="pin-hint" id="dashPinHint">New PIN creates an account; an existing PIN opens yours.</p>
       </div>`
-    : `<p class="dash-lead">PIN account active — progress saves on this browser. Pick a subject to open its feed.</p>`;
+    : `<p class="dash-lead">Signed in with PIN. Pick a subject to open its feed.</p>`;
   box.insertAdjacentHTML("afterbegin", `<div class="dash dash--home">
     <h2>Dashboard</h2>
     ${guestNote}
-    <p class="dash-lead" style="margin-top:12px">One subject at a time. Family / MPT: <b>Write</b> is the primary AI-grade path; Quiz self-grade stays available.</p>
+    <p class="dash-lead" style="margin-top:12px">Pick a subject. Family Law and MPT essays are graded in <b>Write</b>.</p>
     <div class="home-grid">${SUBJECTS.map(x => {
-      const written = x.quizType === "written" ? " · Write = AI grade (primary)" : "";
+      const written = x.quizType === "written" ? " · essays graded in Write" : "";
       return `<button type="button" class="acct-item${x.id === active ? " on" : ""}" data-subj="${x.id}">
-        <span class="acct-badge" style="background:${esc(x.accent)}">${x.emoji}</span>
+        ${subjBadge(x)}
         <span class="acct-meta"><span class="acct-name">${esc(x.name)}</span><span class="acct-blurb">${esc(x.tag)}${written}</span></span>
         ${x.id === active ? '<span class="acct-check">Continue</span>' : ""}
       </button>`;
@@ -2652,7 +2658,7 @@ function renderProgress() {
           <div class="weak-main"><div class="weak-cite">${esc(r.cite)}</div><div class="weak-short">${esc(r.short)}</div>
           <div class="weak-meta">missed ${w.wrong}×${acc ? ` · ${acc.pct}%` : ""}${w.due ? " · due" : ""}${w.writeFail ? " · write miss" : ""}</div></div>
           <div class="weak-actions">
-            <button type="button" class="btn" data-dense="${w.rid}">Drill-10</button>
+            <button type="button" class="btn" data-dense="${w.rid}">Drill</button>
             ${post ? `<a class="btn ghost" href="#feed/post-${post.id}">Feed</a>` : ""}
           </div>
         </div>`;
@@ -2662,29 +2668,28 @@ function renderProgress() {
     `<button type="button" class="goal-pill${S.denseGoal === n ? " on" : ""}" data-dense-goal="${n}">${n}/day</button>`
   ).join("");
   const denseBlock = `<div class="dense-pack-panel">
-    <div class="feed-kind-pill feed-kind-pill--dense">FINAL 3 WEEKS</div>
     <h3>Dense Daily</h3>
     <p>${day.dense
-      ? `On — goal <b>${day.done}/${day.goal}</b> · weak cleared <b>${day.weakCleared}/${day.weakGoal}</b>. Drill-10 chains from Test me / Progress.`
-      : `High-rep pack for the last stretch (community 60–100 Q/day energy). Raises today’s goal, tracks weak clears, and chains Drill-10s.`}</p>
+      ? `On — goal <b>${day.done}/${day.goal}</b> · weak cleared <b>${day.weakCleared}/${day.weakGoal}</b>. Start drills here or from Test me in the feed.`
+      : `For the final weeks before the exam. Raises your daily goal, tracks the weak rules you clear, and runs 10-question drills back to back.`}</p>
     <div class="goal-pills" role="group" aria-label="Dense daily goal">${goalChoices}</div>
     <div class="dense-daily-actions">
       ${day.dense
-        ? `<button type="button" class="btn" data-act="dense-pack">Start Drill-10 chain</button>
+        ? `<button type="button" class="btn" data-act="dense-pack">Start drills</button>
            <button type="button" class="btn ghost" data-act="dense-off">Back to casual (${DAILY_GOAL}/day)</button>`
         : `<button type="button" class="btn" data-act="dense-on">Enable Dense Daily</button>
-           <button type="button" class="btn ghost" data-act="dense-pack">Try a chain now</button>`}
+           <button type="button" class="btn ghost" data-act="dense-pack">Try a drill set</button>`}
     </div>
   </div>`;
   const guestLeft = guestWarmupRemaining();
   const guestUsed = Math.min(GUEST_WARMUP_CAP, guestAnsweredCount());
   const guestBlock = persistMode === "guest"
     ? `<div class="sample-banner sample-banner--progress${guestWarmupExhausted() ? " sample-banner--locked" : ""}" role="status">
-        <div class="sample-banner-kicker">${guestWarmupExhausted() ? `Warm-up complete · ${GUEST_WARMUP_CAP}/${GUEST_WARMUP_CAP}` : `Free sample · warm-up · ${guestUsed}/${GUEST_WARMUP_CAP}`}</div>
+        <div class="sample-banner-kicker">${guestWarmupExhausted() ? `Warm-up complete · ${GUEST_WARMUP_CAP}/${GUEST_WARMUP_CAP}` : `Free sample · ${guestLeft} of ${GUEST_WARMUP_CAP} left`}</div>
         <p>${guestWarmupExhausted()
-          ? "Free sample used up — progress was never saved. Daily path = PIN for the full adaptive bank."
-          : `Guest warm-up is capped at <b>${GUEST_WARMUP_CAP}</b> questions (${guestLeft} left). Daily path = PIN for the full adaptive bank.`}</p>
-        <button type="button" class="btn" data-act="open-account">Create / unlock PIN</button>
+          ? "Your free questions are used up and nothing was saved. Save progress with a PIN to keep going."
+          : `A PIN saves your progress and opens every question.`}</p>
+        <button type="button" class="btn" data-act="open-account">Save progress with a PIN</button>
       </div>` : "";
   $("#progress").innerHTML = `<div class="dash">
     <h2>Your progress</h2>
