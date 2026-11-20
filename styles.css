@@ -141,7 +141,7 @@ body[data-gate="1"][data-view="home"] .tabbar{display:none}
 .role-pill{font-family:var(--sans);font-size:12px;padding:2px 6px;border-radius:5px;background:var(--surface-2);color:var(--ink-soft);border:1px solid var(--border)}
 .rule-chip{display:inline-flex;align-items:center;gap:6px;margin:10px 0 8px;font-family:var(--sans);font-size:12px;color:var(--accent);background:color-mix(in srgb,var(--accent) 12%,transparent);border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);padding:3px 9px;border-radius:7px}
 .post-body{font-size:17px;line-height:1.55;white-space:pre-line}
-.post-body.lead{font-family:var(--serif);font-size:19px;font-style:italic;line-height:1.5}
+.post-body.lead{font-size:18px;font-weight:500;line-height:1.5;letter-spacing:-.005em}
 .see-more{display:block;margin-top:2px;padding:0;color:var(--accent);font-size:14px;font-weight:500;background:none;border:none;cursor:pointer;text-align:left}
 .see-more:hover{text-decoration:underline}
 .thread-card .see-more{font-size:13px;margin-top:4px}
@@ -235,7 +235,9 @@ body[data-gate="1"][data-view="home"] .tabbar{display:none}
 .opts{display:flex;flex-direction:column;gap:10px}
 .opt{text-align:left;border:1px solid var(--border);background:var(--surface);border-radius:12px;padding:13px 15px;font-size:15px;display:flex;gap:10px;align-items:flex-start;transition:.12s}
 .opt:hover:not(:disabled){border-color:var(--accent)}
-.opt .tick{width:20px;height:20px;flex:none;border:1.5px solid var(--ink-dim);border-radius:50%;display:grid;place-items:center;font-size:12px;margin-top:1px}
+.opt .tick{width:22px;height:22px;flex:none;border:1.5px solid var(--border);border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--ink-soft);font-variant-numeric:tabular-nums;margin-top:0}
+.opt .tick svg{width:13px;height:13px}
+.opt:disabled:not(.correct):not(.wrong) .tick{opacity:.5}
 .opt.correct{border-color:var(--good);background:color-mix(in srgb,var(--good) 14%,transparent)}
 .opt.correct .tick{border-color:var(--good);background:var(--good);color:#fff}
 .opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,transparent)}
@@ -352,11 +354,10 @@ body[data-view="write"] .topbar{padding-bottom:0}
   justify-content:flex-start;
 }
 .home-gate{
-  width:100%;max-width:640px;
-  background:var(--surface);border:1px solid var(--border);border-radius:16px;
-  padding:18px 16px 14px;
+  width:100%;max-width:560px;
+  padding:24px 0 14px;
 }
-.home-gate-title{margin:0 0 8px;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.home-gate-title{margin:0 0 8px;font-size:24px;letter-spacing:-.02em;line-height:1.25}
 .dash--gate .home-gate-promise{
   margin:0 0 6px;font-size:14.5px;line-height:1.45;
   color:color-mix(in srgb,var(--ink-soft) 45%,var(--ink) 55%);
@@ -368,7 +369,7 @@ body[data-view="write"] .topbar{padding-bottom:0}
 }
 .dash--gate .home-auth{display:flex;flex-direction:column;gap:10px}
 .dash--gate .home-auth-card{
-  background:var(--surface-2);border-color:var(--border);padding:14px 14px 12px;
+  background:var(--surface);border-color:var(--border);padding:16px;
 }
 .dash--gate .home-auth-card h3{margin:0 0 8px;font-size:15.5px}
 .dash--gate .home-auth-card > p{
@@ -420,9 +421,10 @@ body[data-view="write"] .topbar{padding-bottom:0}
 
 /* ---------- bottom tab bar (mobile) ---------- */
 .tabbar{position:fixed;bottom:0;left:0;right:0;z-index:40;display:flex;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--border);padding-bottom:env(safe-area-inset-bottom)}
-.tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:9px 0 8px;color:var(--ink-soft);font-size:12px;position:relative}
+.tabbar a{flex:1;min-width:0;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0 7px;color:var(--ink-soft);font-size:11px;position:relative}
+.tabbar a span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tabbar a.active{color:var(--accent)}
-.tabbar a svg{width:23px;height:23px}
+.tabbar a svg{width:22px;height:22px}
 .tabbar a .dot{position:absolute;top:6px;right:calc(50% - 16px);width:7px;height:7px;background:var(--accent);border-radius:50%}
 @media (min-width:700px){ .tabbar{display:none} body{padding-bottom:0} }
 @media (max-width:699px){ body{padding-bottom:64px} body[data-view="write"] .write-actions{bottom:calc(72px + env(safe-area-inset-bottom))} }
@@ -563,7 +565,7 @@ body[data-rail="collapsed"] .acct-chip .acct-caret{display:none}
 .calib-link:hover{text-decoration:underline}
 .daily-goal-chip{font-family:var(--sans);font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--accent) 30%,transparent);background:color-mix(in srgb,var(--accent) 10%,transparent);color:var(--accent)}
 .daily-goal-chip--dash{display:inline-flex;margin:0 0 12px}
-.daily-goal-chip b{font-weight:700;color:var(--ink);margin-left:4px}
+.daily-goal-chip b{font-weight:700;color:var(--ink);margin:0 3px 0 4px}
 .review-oneliner,.session-copy{line-height:1.4}
 .act.drill{color:var(--accent)}
 .wrong-expl{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--surface-2);border:1px solid var(--border)}
@@ -839,3 +841,29 @@ body[data-view="feed"] .sidebar{display:none}
 .about-page p{margin:0 0 12px;font-size:15px;color:var(--ink-soft)}
 .about-page .seo-landing{margin:0;max-width:none;padding:0}
 .about-page .seo-landing h1{margin:16px 0 12px}
+
+/* ---------- polish pass (2026-11-20) ---------- */
+/* PIN entry stacks on phones instead of squeezing the field */
+@media (max-width:480px){
+  .pin-row{flex-direction:column}
+  .pin-row .btn{width:100%;text-align:center}
+}
+.pin-row input{min-height:44px}
+
+/* Dense Daily goal: one select instead of four pills */
+.goal-select{display:flex;align-items:center;gap:10px;margin:0 0 14px;font-size:14px;color:var(--ink-soft)}
+.goal-select select{font:inherit;font-size:14px;color:var(--ink);background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:8px 32px 8px 12px;min-height:40px;appearance:none;
+  background-image:linear-gradient(45deg,transparent 50%,var(--ink-soft) 50%),linear-gradient(135deg,var(--ink-soft) 50%,transparent 50%);
+  background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+.goal-select select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* step cards: the strip fades at the edge so the next card reads as "more" */
+.thread-strip{padding-left:2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+
+/* browser surfaces carry the palette */
+::selection{background:color-mix(in srgb,var(--accent) 35%,transparent);color:var(--ink)}
+html{scrollbar-color:var(--border) var(--bg);color-scheme:dark}
+input,textarea,select{caret-color:var(--accent);accent-color:var(--accent)}
+:is(input,textarea,select):focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+::placeholder{color:var(--ink-dim);opacity:1}
+a:hover{text-underline-offset:3px}

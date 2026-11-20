@@ -24,8 +24,24 @@ const I = {
   about: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.8" r="1" fill="currentColor" stroke="none"/></svg>'
 };
 
+I.x = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg>';
+/* quiz keyboard: 1-9 picks an option, Enter takes the primary next step (ignored while typing) */
+document.addEventListener("keydown", e => {
+  if (e.metaKey || e.ctrlKey || e.altKey || document.body.dataset.view !== "quiz") return;
+  const t = e.target;
+  if (t && t.closest && t.closest("input, textarea, select, [contenteditable]")) return;
+  const quiz = document.getElementById("quiz"); if (!quiz) return;
+  if (/^[1-9]$/.test(e.key)) {
+    const opt = quiz.querySelectorAll(".opts .opt")[+e.key - 1];
+    if (opt && !opt.disabled) { e.preventDefault(); opt.click(); }
+  } else if (e.key === "Enter" && !(t && t.closest && t.closest("button, a"))) {
+    const next = quiz.querySelector(".qnav .btn:not(.ghost)");
+    if (next) { e.preventDefault(); next.click(); }
+  }
+});
+
 const NAV = [
-  { v: "home", label: "Dashboard", icon: I.home },
+  { v: "home", label: "Dashboard", short: "Home", icon: I.home },
   { v: "feed", label: "Feed", icon: I.feed },
   { v: "recall", label: "Recall", icon: I.recall },
   { v: "learn", label: "Learn", icon: I.learn },
@@ -35,8 +51,8 @@ const NAV = [
 ];
 const viewIds = () => ["home", "feed", "recall", "learn", "quiz", "write", "progress", "about"];
 const isWrittenSubject = () => (subjById[store.activeSubject] || {}).quizType === "written";
-const ROLE_TAG = { blackletter: "RULE", trap: "TRAP", etip: "TIP", hypo: "HYPO", banter: "1L", dissent: "SPLIT", abox: "PRACTICE", plain: "PLAIN", case: "CITES" };
-const KIND_TAG = { trap: "TRAP", etip: "TIP", note: "NOTE", case: "CITE", dissent: "SPLIT", hypo: "HYPO", abox: "STEPS", plain: "PLAIN", strategy: "STRATEGY", empathy: "EMPATHY", calibration: "CAL", drill: "DRILL", blackletter: "RULE", banter: "1L" };
+const ROLE_TAG = { blackletter: "Rule", trap: "Trap", etip: "Tip", hypo: "Hypo", banter: "1L", dissent: "Split", abox: "Practice", plain: "Plain", case: "Cites" };
+const KIND_TAG = { trap: "Trap", etip: "Tip", note: "Note", case: "Cite", dissent: "Split", hypo: "Hypo", abox: "Steps", plain: "Plain", strategy: "Strategy", empathy: "Empathy", calibration: "Calibration", drill: "Drill", blackletter: "Rule", banter: "1L" };
 const FEED_MIX = { snack: 0.40, thread: 0.25, diary: 0.10 };
 const DAILY_GOAL = 15;
 const DENSE_DAILY_GOAL = 60;          // Final-3-weeks / dense daily default (community 60–100/day energy)
@@ -283,7 +299,7 @@ function buildChrome() {
     `<a href="#${n.v}" data-view="${n.v}">${n.icon}<span>${n.label}</span></a>`).join("");
   clearLoadingRegion(railNav); // aside owns Primary label; drop Loading bones
   $("#tabbar").innerHTML = items.map(n =>
-    `<a href="#${n.v}" data-view="${n.v}" aria-label="${n.label}">${n.icon}<span>${n.label}</span></a>`).join("");
+    `<a href="#${n.v}" data-view="${n.v}" aria-label="${n.label}">${n.icon}<span>${n.short || n.label}</span></a>`).join("");
   // Ranking is automatic; the only feed choice is whether to review misses.
   $("#feedTabs").innerHTML =
     `<button data-tab="forYou" role="tab">For You</button><button data-tab="review" role="tab">Review</button>`;
@@ -1295,8 +1311,8 @@ function renderQuiz(detailId) {
       <div class="qcount">Question ${served} · ${masteredCount()} / ${poolRules().length}${filter ? ` · ${esc(filter)}` : ""} rules mastered</div>
       <div class="rule-chip qchip">${esc(byRule[q.ruleId].cite)}</div>
       <div class="stem">${esc(q.stem)}</div>
-      <div class="opts">${shuffled(q.options.map((_, i) => i)).map(i =>
-        `<button class="opt" data-opt="${i}"><span class="tick"></span><span>${esc(q.options[i])}</span></button>`).join("")}</div>
+      <div class="opts">${shuffled(q.options.map((_, i) => i)).map((i, j) =>
+        `<button class="opt" data-opt="${i}" aria-keyshortcuts="${j + 1}"><span class="tick">${j + 1}</span><span>${esc(q.options[i])}</span></button>`).join("")}</div>
       <div class="explainSlot"></div>
     </div>`;
   bindGuestWarmup(surface);
@@ -1918,7 +1934,7 @@ function reveal(surface, q, pick) {
     const i = +b.dataset.opt;
     b.disabled = true;
     if (i === q.correct) { b.classList.add("correct"); b.querySelector(".tick").innerHTML = I.check; }
-    if (i === pick && pick !== q.correct) { b.classList.add("wrong"); b.querySelector(".tick").textContent = "✕"; }
+    if (i === pick && pick !== q.correct) { b.classList.add("wrong"); b.querySelector(".tick").innerHTML = I.x; }
   });
   const box = el("div", "explain");
   let wrongBlock = "";
@@ -1931,7 +1947,7 @@ function reveal(surface, q, pick) {
     }).filter(Boolean).join("");
     if (items) wrongBlock = `<div class="wrong-expl"><div class="wrong-expl-title">Why the other choices fail</div><ul>${items}</ul></div>`;
   } else if (q.distractorNote) {
-    wrongBlock = `<div class="trap">⚠ ${esc(q.distractorNote)}</div>`;
+    wrongBlock = `<div class="trap">${esc(q.distractorNote)}</div>`;
   }
   const missCta = pick !== q.correct
     ? `<div class="dense-cta"><button type="button" class="btn" data-dense="${q.ruleId}">Drill 10 on this rule</button></div>`
@@ -2665,14 +2681,14 @@ function renderProgress() {
       }).join("")}</div>`
     : `<div class="weak-scorecard"><h3>Top weak rules</h3><p class="weak-empty">No weak rules yet — take a quiz round and misses will land here.</p></div>`;
   const goalChoices = DENSE_GOAL_CHOICES.map(n =>
-    `<button type="button" class="goal-pill${S.denseGoal === n ? " on" : ""}" data-dense-goal="${n}">${n}/day</button>`
+    `<option value="${n}"${S.denseGoal === n ? " selected" : ""}>${n} questions a day</option>`
   ).join("");
   const denseBlock = `<div class="dense-pack-panel">
     <h3>Dense Daily</h3>
     <p>${day.dense
       ? `On — goal <b>${day.done}/${day.goal}</b> · weak cleared <b>${day.weakCleared}/${day.weakGoal}</b>. Start drills here or from Test me in the feed.`
       : `For the final weeks before the exam. Raises your daily goal, tracks the weak rules you clear, and runs 10-question drills back to back.`}</p>
-    <div class="goal-pills" role="group" aria-label="Dense daily goal">${goalChoices}</div>
+    <label class="goal-select">Daily goal <select data-dense-goal-select>${goalChoices}</select></label>
     <div class="dense-daily-actions">
       ${day.dense
         ? `<button type="button" class="btn" data-act="dense-pack">Start drills</button>
@@ -2715,9 +2731,9 @@ function renderProgress() {
   $$("[data-dense]", $("#progress")).forEach(b => {
     b.onclick = () => startDenseDrill(b.dataset.dense, DENSE_DRILL_SIZE, { solo: !S.denseDaily });
   });
-  $$("[data-dense-goal]", $("#progress")).forEach(b => {
-    b.onclick = () => {
-      S.denseGoal = +b.dataset.denseGoal;
+  $$("[data-dense-goal-select]", $("#progress")).forEach(b => {
+    b.onchange = () => {
+      S.denseGoal = +b.value;
       S.denseDaily = true;
       saveSoon();
       renderProgress();
