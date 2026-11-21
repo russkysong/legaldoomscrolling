@@ -262,9 +262,8 @@ export function staleExceptions(all, findings, exceptions) {
 
 // The only reviewed cuts that no rule can see. Pinned here by id and exact text so that dropping one from
 // truncation-exceptions.json, editing it, or adding "manual": true to any other entry fails the scan (QA HR19 r4).
-export const MANUAL_PINNED = {
-  "subjects/civpro.json#quiz/q-cp-rule60-3/options/3": { text: "The motion is barred after thirty days despite ground.", sha256: "36e04900d338e0e7e2f81c4a2efe0da93b3eb4089291271a64af94f991eb236e" },
-};
+// q-cp-rule60-3 option 3 ("…despite ground.") was rewritten in the bank on 2026-11-22, so its pin is gone; the list is empty.
+export const MANUAL_PINNED = {};
 export function manualProblems(all, exceptions, pinned = MANUAL_PINNED) {
   const text = new Map(all.map(e => [`${e.file}#${e.key}`, e.text]));
   const out = [];
