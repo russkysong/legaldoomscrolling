@@ -17,6 +17,8 @@
  *   node scripts/check-option-history.mjs --json          # findings with the longer historic versions
  *   node scripts/check-option-history.mjs --repos a,b     # also read the object databases of other clones (broken ones are skipped)
  *   node scripts/check-option-history.mjs --self-test
+ *   node scripts/check-option-history.mjs --dir .lds-content --repos <old clone>   # scan the private bank's options
+ *     (its own exception list); the bank checkout and --repos clones supply the history
  *
  * Reviewed findings live in scripts/option-history-exceptions.json keyed by "<file>#quiz/<id>/options/<i>" with the
  * sha256 of the exact current text and a reason; an entry that is gone, edited, or no longer flagged is stale and fails.
@@ -346,25 +348,30 @@ function selfTest() {
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const argv = process.argv.slice(2);
   if (argv.includes("--self-test")) { selfTest(); process.exit(0); }
-  const shallow = git(["rev-parse", "--is-shallow-repository"]).trim() === "true";
-  if (shallow && !argv.includes("--allow-shallow")) { console.error("check-option-history: shallow clone, no history to compare (fetch --unshallow or pass --allow-shallow)"); process.exit(1); }
+  const di = argv.indexOf("--dir");
+  const dir = di >= 0 ? path.resolve(argv[di + 1] || "") : root;
+  const label = di >= 0 ? ` [${path.relative(root, dir) || dir}]` : "";
+  if (di >= 0 && !fs.existsSync(path.join(dir, "subjects.json"))) { console.error(`check-option-history${label}: no subjects.json in ${dir}`); process.exit(2); }
+  const shallowAt = d => { try { return git(["rev-parse", "--is-shallow-repository"], { cwd: d, stdio: ["ignore", "pipe", "ignore"] }).trim() === "true"; } catch { return false; } };
+  const shallow = shallowAt(dir);
+  if (shallow && !argv.includes("--allow-shallow")) { console.error(`check-option-history${label}: shallow clone, no history to compare (fetch --unshallow or pass --allow-shallow)`); process.exit(1); }
   const ri = argv.indexOf("--repos");
-  const repos = [root, ...(ri >= 0 ? argv[ri + 1].split(",").filter(Boolean) : [])];
+  const repos = [root, ...(dir !== root ? [dir] : []), ...(ri >= 0 ? argv[ri + 1].split(",").filter(Boolean) : [])];
   const { H, blobs, gitDirs } = loadHistory(repos);
-  const { findings, options } = scan(H);
+  const { findings, options } = scan(H, dir);
   if (argv.includes("--json")) { fs.writeSync(1, JSON.stringify({ blobs, gitDirs, options, findings }, null, 1) + "\n"); process.exit(0); } // writeSync: a pipe would cut a large console.log at exit
   // The exception list is pinned to the private bank's options; on the public sample tree every entry is stale by
   // construction, so there it is not enforced (cuts against history are still reported).
   let sample = false;
-  try { sample = JSON.parse(fs.readFileSync(path.join(root, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; } catch {}
-  const exceptions = sample ? {} : loadExceptions();
+  try { sample = JSON.parse(fs.readFileSync(path.join(dir, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; } catch {}
+  const exceptions = sample ? {} : loadExceptions(dir);
   if (sample) console.log("  public sample tree: bank exception list not enforced here");
-  const tof = textOfFactory();
+  const tof = textOfFactory(dir);
   const live = findings.filter(f => !(exceptions[f.id] && exceptions[f.id].sha256 === sha256(f.text)));
   const st = stale(findings, exceptions, tof);
   for (const f of live) console.error(`  ${f.id} [${f.kind}] …${f.text.slice(-70)}  || history: …${f.longer[0].cont.slice(0, 70)}`);
   for (const s of st) console.error(`  stale exception ${s.id}: ${s.why}`);
   const byKind = {}; for (const f of live) byKind[f.kind] = (byKind[f.kind] || 0) + 1;
-  console.log(`check-option-history: ${options} options vs ${blobs} historic subject files (${gitDirs} object db), ${live.length} cut against history, ${findings.length - live.length} reviewed exceptions (${Object.keys(exceptions).length} in file, ${st.length} stale)`, JSON.stringify(byKind));
+  console.log(`check-option-history${label}: ${options} options vs ${blobs} historic subject files (${gitDirs} object db), ${live.length} cut against history, ${findings.length - live.length} reviewed exceptions (${Object.keys(exceptions).length} in file, ${st.length} stale)`, JSON.stringify(byKind));
   process.exit(live.length || st.length ? 1 : 0);
 }
