@@ -26,7 +26,7 @@ import { createHash } from "node:crypto";
 import { execFileSync, spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SUBJECTS = ["civpro", "pr", "crimpro", "evidence", "wte", "family", "mpt"];
@@ -342,7 +342,8 @@ function selfTest() {
   console.log("ok check-option-history self-test (period-after-cut, cut + stock pad (O2/O3), mid-word clip (O6), case-folded and comma cuts caught; filler-only, comma+filler, dropped sentence, pad salad, pad fragments and WTE generator tails pass; filler tail caught; stale exceptions detected)");
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: a plain "file://" + argv[1] never matches when the path has a space ("02 tools" -> %20)
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const argv = process.argv.slice(2);
   if (argv.includes("--self-test")) { selfTest(); process.exit(0); }
   const shallow = git(["rev-parse", "--is-shallow-repository"]).trim() === "true";
@@ -352,7 +353,12 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const { H, blobs, gitDirs } = loadHistory(repos);
   const { findings, options } = scan(H);
   if (argv.includes("--json")) { fs.writeSync(1, JSON.stringify({ blobs, gitDirs, options, findings }, null, 1) + "\n"); process.exit(0); } // writeSync: a pipe would cut a large console.log at exit
-  const exceptions = loadExceptions();
+  // The exception list is pinned to the private bank's options; on the public sample tree every entry is stale by
+  // construction, so there it is not enforced (cuts against history are still reported).
+  let sample = false;
+  try { sample = JSON.parse(fs.readFileSync(path.join(root, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; } catch {}
+  const exceptions = sample ? {} : loadExceptions();
+  if (sample) console.log("  public sample tree: bank exception list not enforced here");
   const tof = textOfFactory();
   const live = findings.filter(f => !(exceptions[f.id] && exceptions[f.id].sha256 === sha256(f.text)));
   const st = stale(findings, exceptions, tof);

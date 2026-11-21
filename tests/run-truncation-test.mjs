@@ -37,7 +37,9 @@ for (const script of corpusScripts)
   for (const args of [["--self-test"], []]) {
     try {
       const out = execFileSync("node", [path.join(root, `scripts/${script}.mjs`), ...args], { encoding: "utf8", maxBuffer: 64 << 20 });
-      assert(true, out.trim().split("\n").pop());
+      const last = out.trim().split("\n").pop() || "";
+      // silence means the checker never ran (its direct-run guard failed), not that the corpus is clean
+      assert(/\S/.test(last), last || `${script} ${args.join(" ") || "corpus scan"} printed nothing — checker did not run`);
     } catch (e) {
       process.stderr.write(String(e.stdout || "") + String(e.stderr || ""));
       assert(false, `${script} ${args.join(" ") || "corpus scan"}`);

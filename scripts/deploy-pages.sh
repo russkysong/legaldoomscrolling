@@ -11,5 +11,7 @@ if [[ ! -f .lds-content-present ]]; then
   echo "deploy-pages: content overlay missing; refusing to deploy the public sample" >&2
   exit 1
 fi
+# Never ship cut-off feed/quiz text: the gate only sees the public sample, so check the real bank here.
+node scripts/check-truncated-text.mjs --dir .lds-content
 node scripts/build-public.mjs
 npx wrangler pages deploy dist --project-name legaldoomscrolling --branch main

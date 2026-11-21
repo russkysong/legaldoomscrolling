@@ -117,7 +117,7 @@ function makeSubject({
     createdOrder: 2,
     body: `${short} (sample thread lead).`,
     cards: [
-      { heading: "Blackletter", body: short },
+      { heading: "Blackletter", body: /[.!?]$/.test(short) ? short : `${short}.` },
       { heading: "How it works", body: "Name the element, then apply it to the sample parties." },
       { heading: "Exam trap", body: "Do not swap in a neighboring doctrine." },
       { heading: "Sample close", body: "One clean rule statement beats a long outline dump." },

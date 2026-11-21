@@ -11,7 +11,7 @@
     "build:subjects": "node scripts/build-new-subjects.mjs",
     "check:subjects-sync": "node scripts/build-new-subjects.mjs --check",
     "lint:bundles": "node scripts/lint-bundles.mjs",
-    "gate": "npm test && npm run lint:bundles && npm run check:minify",
+    "gate": "npm test && npm run lint:bundles && npm run check:minify && node scripts/check-truncated-text.mjs --dir .lds-content --if-present",
     "regression": "npm test && npm run lint:bundles",
     "test:expand": "node tests/run-expand-test.mjs",
     "test:media": "node tests/run-media-test.mjs",
@@ -24,7 +24,8 @@
     "check:disclaimers": "node scripts/check-added-disclaimers.mjs --base origin/main && node scripts/check-added-disclaimers.mjs --all",
     "test:truncation": "node tests/run-truncation-test.mjs",
     "test:learn": "node tests/run-learn-core-test.mjs && node tests/run-learn-filled-test.mjs && node tests/run-learn-view-test.mjs && node tests/run-learn-pin-test.mjs && node tests/run-about-seo-dom-test.mjs",
-    "check:truncation": "node scripts/check-truncated-text.mjs"
+    "check:truncation": "node scripts/check-truncated-text.mjs",
+    "check:truncation:bank": "node scripts/check-truncated-text.mjs --dir .lds-content"
   },
   "devDependencies": {
     "jsdom": "^24.1.3",

@@ -8,6 +8,8 @@
  *   node scripts/check-truncated-text.mjs            # report + exit 1 on any non-excepted finding
  *   node scripts/check-truncated-text.mjs --json     # machine-readable findings (all, incl. excepted)
  *   node scripts/check-truncated-text.mjs --self-test
+ *   node scripts/check-truncated-text.mjs --dir .lds-content   # scan the private bank checkout (its own exceptions)
+ *   add --if-present to skip (exit 0) when that folder is missing; without it a missing bank is an error
  *
  * Reviewed exceptions (deliberate trailing-off quotes, label-style lines) live in
  * scripts/truncation-exceptions.json keyed by "<file>#<entry path>" with the exact text and a reason.
@@ -15,7 +17,7 @@
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -277,6 +279,12 @@ export function manualProblems(all, exceptions, pinned = MANUAL_PINNED) {
   return out;
 }
 
+// The exception lists are pinned to the private bank's text. On the public sample tree (public-sample-v1) every entry is
+// "stale" by construction, so there the scan still runs but the lists are not enforced; the bank is checked with --dir.
+function isSampleTree(dir) {
+  try { return JSON.parse(fs.readFileSync(path.join(dir, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; }
+  catch { return false; }
+}
 export function loadExceptions(dir = root) {
   const p = path.join(dir, "scripts/truncation-exceptions.json");
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).exceptions || {} : {};
@@ -365,16 +373,26 @@ function selfTest() {
   console.log(`ok check-truncated-text self-test (${bad.length} planted cuts caught, ${good.length} clean lines pass, option-echo cut, fragment-before-pad, dangling-before-pad (T10), option dangling verbs, open if/is/whether/modal-be clauses (T12–T14) and was/are, bare who, whoever + noun, preposition + possessive, despite cause (QA r5 N3–N17) caught, stale exceptions detected, pinned manual list enforced (M2/M3))`);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+// pathToFileURL: a plain "file://" + argv[1] never matches when the path has a space ("02 tools" -> %20)
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   if (process.argv.includes("--self-test")) { selfTest(); process.exit(0); }
-  const all = loadCorpus();
-  const findings = scan(all, loadExceptions());
+  const di = process.argv.indexOf("--dir");
+  const dir = di > 0 ? path.resolve(process.argv[di + 1] || "") : root;
+  const label = di > 0 ? ` [${path.relative(root, dir) || dir}]` : "";
+  if (!fs.existsSync(path.join(dir, "subjects.json"))) {
+    if (process.argv.includes("--if-present")) { console.log(`check-truncated-text${label}: skipped, no subjects.json there (private bank not checked out)`); process.exit(0); }
+    console.error(`check-truncated-text${label}: no subjects.json in ${dir}`); process.exit(2);
+  }
+  const all = loadCorpus(dir);
+  const sample = isSampleTree(dir);
+  const findings = scan(all, sample ? {} : loadExceptions(dir));
   if (process.argv.includes("--json")) { console.log(JSON.stringify({ entries: all.length, findings }, null, 1)); process.exit(0); }
   const live = findings.filter(f => !f.excepted);
-  const exceptions = loadExceptions();
+  const exceptions = sample ? {} : loadExceptions(dir);
+  if (sample) console.log(`  public sample tree: bank exception list not enforced here (run with --dir .lds-content for the real bank)`);
   const stale = staleExceptions(all, findings, exceptions);
   for (const s of stale) console.log(`  STALE exception ${s.id}: ${s.why}`);
-  const manualBad = manualProblems(all, exceptions);
+  const manualBad = sample ? [] : manualProblems(all, exceptions);
   for (const s of manualBad) console.log(`  MANUAL exception ${s.id}: ${s.why}`);
   const byReason = {};
   for (const f of live) for (const r of f.reasons) { const k = r.split(":")[0]; byReason[k] = (byReason[k] || 0) + 1; }
@@ -382,6 +400,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const flaggedIds = new Set(findings.map(f => f.id));
   const staleIds = new Set(stale.map(s => s.id));
   const manual = Object.entries(exceptions).filter(([id, ex]) => ex.manual && !flaggedIds.has(id) && !staleIds.has(id)).length;
-  console.log(`check-truncated-text: ${all.length} entries scanned, ${live.length} truncated/unfinished, ${findings.length - live.length + manual} reviewed exceptions (${findings.length - live.length} flagged + ${manual} manual; ${Object.keys(exceptions).length} in file, ${stale.length} stale, manual list ${manualBad.length ? "BROKEN" : "pinned ok"})`, JSON.stringify(byReason));
+  console.log(`check-truncated-text${label}: ${all.length} entries scanned, ${live.length} truncated/unfinished, ${findings.length - live.length + manual} reviewed exceptions (${findings.length - live.length} flagged + ${manual} manual; ${Object.keys(exceptions).length} in file, ${stale.length} stale, manual list ${manualBad.length ? "BROKEN" : "pinned ok"})`, JSON.stringify(byReason));
   process.exit(live.length || stale.length || manualBad.length ? 1 : 0);
 }
