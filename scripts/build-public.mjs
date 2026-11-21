@@ -12,7 +12,7 @@ const out = path.resolve(process.argv[2] || path.join(root, "dist"));
 const FILES = [
   "index.html", "_headers", "robots.txt", "sitemap.xml", "manifest.json",
   "favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png",
-  "subjects.json", "learn-filled-rules.json",
+  "subjects.json", "learn-filled-rules.json", "404.html",
 ];
 const ROOT_EXT = [".js", ".css"]; // app scripts and styles at the repo root
 const DIRS = ["subjects", "avatars", "about", ".well-known"];
