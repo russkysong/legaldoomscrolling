@@ -564,7 +564,8 @@ function setView(v) {
   document.body.dataset.view = v;
   syncGate();
   viewIds().forEach(x => { const n = $("#" + x); if (n) n.hidden = x !== v; });
-  $$("[data-view]").forEach(a => a.classList.toggle("active", a.dataset.view === v));
+  const navView = v === "progress" ? "home" : v; // Progress opens from the Dashboard
+  $$("[data-view]").forEach(a => a.classList.toggle("active", a.dataset.view === navView));
   if (v !== "feed" && v !== "quiz") {
     window.scrollTo(0, 0);
     if (typeof requestAnimationFrame === "function") {
@@ -2604,8 +2605,16 @@ function renderHome() {
         <p class="pin-hint" id="dashPinHint">New PIN creates an account; an existing PIN opens yours.</p>
       </div>`
     : `<p class="dash-lead">Signed in with PIN. Pick a subject to open its feed.</p>`;
+  const st = stats();
+  const today = dayProgress();
+  const progressCard = `<a class="home-progress" href="#progress" data-home-progress>
+      <span class="home-progress__title">Your progress</span>
+      <span class="home-progress__meta">Today ${today.done} / ${today.goal} · ${st.mastered} of ${st.masterDenom} rules mastered${st.reviewCount ? ` · ${st.reviewCount} to review` : ""}</span>
+      <svg class="home-progress__go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+    </a>`;
   box.insertAdjacentHTML("afterbegin", `<div class="dash dash--home">
     <h2>Dashboard</h2>
+    ${progressCard}
     ${guestNote}
     <p class="dash-lead" style="margin-top:12px">Pick a subject. Family Law and MPT essays are graded in <b>Write</b>.</p>
     <div class="home-grid">${SUBJECTS.map(x => {
@@ -2708,6 +2717,7 @@ function renderProgress() {
         <button type="button" class="btn" data-act="open-account">Save progress with a PIN</button>
       </div>` : "";
   $("#progress").innerHTML = `<div class="dash">
+    <p class="learn-crumb"><a href="#home">Dashboard</a> / Progress</p>
     <h2>Your progress</h2>
     ${guestBlock}
     <div class="daily-goal-chip daily-goal-chip--dash${day.dense ? " daily-goal-chip--dense" : ""}">${day.dense ? "Dense" : "Today"} <b>${day.done}</b> / ${day.goal}${day.dense ? ` · weak <b>${day.weakCleared}</b> / ${day.weakGoal}` : ""}</div>

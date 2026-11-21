@@ -131,6 +131,8 @@ async function assertSubjectWorks(page, spec) {
     }
     if (await page.locator("#sessionHud, #feedTabs [data-mode], .energy-pill").count()) throw new Error("evidence: removed feed chrome returned");
     if (await page.locator('#railNav [data-view="progress"], #tabbar [data-view="progress"]').count()) throw new Error("Progress should be hidden from navigation");
+    // ...but it must stay findable: the Dashboard links to it.
+    if (!/data-home-progress/.test(await (await fetch(new URL("app.min.js", page.url()).href)).text())) throw new Error("Dashboard must link to Progress");
     // Feed polish: compact chrome + social kinds present in seeds
     if (!(await page.locator(".post--compact").count())) throw new Error("evidence: compact card chrome missing");
   }
