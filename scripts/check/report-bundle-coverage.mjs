@@ -25,7 +25,7 @@ async function report(name) {
       const id = bundle.rule?.id;
       if (!id) continue;
       const prev = byId.get(id) || {};
-      // Same merge as scripts/build-new-subjects.mjs: a 10-item quiz wins over a shorter one.
+      // Same merge as scripts/build/build-new-subjects.mjs: a 10-item quiz wins over a shorter one.
       const quiz = (bundle.quiz?.length === 10 ? bundle.quiz : prev.quiz);
       byId.set(id, { ...prev, quiz });
     }

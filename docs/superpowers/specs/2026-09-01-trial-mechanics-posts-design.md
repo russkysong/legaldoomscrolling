@@ -34,7 +34,7 @@ Follow the existing Evidence pipeline. Do not add a new subject or a new app vie
 
 1. Catalog row in `scripts/data/evidence/catalog.mjs` (unit 5, topic `impeachment`, same home as 611).
 2. Bundles in a new file `scripts/data/evidence/u05-trial.mjs` so `u05.mjs` is not enlarged.
-3. `node scripts/build-new-subjects.mjs evidence` writes `subjects/evidence.json`.
+3. `node scripts/build/build-new-subjects.mjs evidence` writes `subjects/evidence.json`.
 4. `subjects.json` layout `course` block `trial-mechanics` lists the four rule ids.
 5. App already filters feed, quiz, review, and progress by that chip. `subjects.json` and subject files are fetched with `cache: "no-cache"`, so `index.html` cache-bust is only needed if `app.js` itself changes (it should not).
 
@@ -84,7 +84,7 @@ Match existing Evidence bundles (`u01.mjs` / `u05.mjs` 611):
 | `scripts/data/evidence/catalog.mjs` | Insert the three ids after `ev-611-examination` |
 | `scripts/data/evidence/BLACKLETTER.md` | Three short bullets |
 | `scripts/data/evidence/u05-trial.mjs` | New; export `bundles` |
-| `scripts/build-new-subjects.mjs` | Bump evidence `version` string |
+| `scripts/build/build-new-subjects.mjs` | Bump evidence `version` string |
 | `subjects/evidence.json` | Generated |
 | `subjects.json` | Trial mechanics `rules` array |
 | `tests/validate-subjects.mjs` | No hardcoded rule counts today; change only if a new assertion is required |
@@ -94,7 +94,7 @@ Do not modify `subjects/civpro.json` or `subjects/pr.json`.
 
 ## Testing
 
-1. `node scripts/build-new-subjects.mjs evidence` succeeds; catalog alignment has no extra/missing ids.
+1. `node scripts/build/build-new-subjects.mjs evidence` succeeds; catalog alignment has no extra/missing ids.
 2. `node tests/validate-subjects.mjs` — layout covers every evidence rule once; quiz padding and comment uniqueness still pass.
 3. `node tests/run-evidence-layout-test.mjs` — Course chips unchanged in name; Course feed still hides relevance; new rules appear when Trial mechanics (or All) is selected in course mode.
 4. Spot-check three quizzes (one per new rule) by reading compiled JSON: correct answer is not always index 0 after compile; stems contain no `Rule \d`.

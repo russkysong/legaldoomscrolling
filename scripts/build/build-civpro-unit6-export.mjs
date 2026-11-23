@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Build a self-contained Civil Procedure Unit 6 outline + quiz HTML export.
- * Run from project root: node scripts/build-civpro-unit6-export.mjs
+ * Run from project root: node scripts/build/build-civpro-unit6-export.mjs
  */
 import fs from "fs";
 import path from "path";

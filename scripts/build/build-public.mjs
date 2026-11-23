@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Copy only the public site into dist/ (the Pages output dir).
 // Allowlist: anything not listed here never reaches the live site.
-// Usage: node scripts/build-public.mjs [outDir]   (default: dist/)
+// Usage: node scripts/build/build-public.mjs [outDir]   (default: dist/)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

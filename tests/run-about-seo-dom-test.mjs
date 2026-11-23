@@ -2,7 +2,7 @@
 // The H1 + intro stay in the DOM so crawlers read them (Head ruling, 2026-10-18 22:35 KST): they ship as static
 // HTML inside section#about. Hiding them visually (the About surface is [hidden] until #about) or moving them is allowed;
 // removing them is not. Checked in three places: index.html, the deploy tree built by
-// scripts/build-public.mjs (no deploy), and the live DOM after the app boots and visits every view.
+// scripts/build/build-public.mjs (no deploy), and the live DOM after the app boots and visits every view.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { execFileSync } from "node:child_process";
@@ -40,10 +40,10 @@ function checkStatic(html, where) {
 const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const src = checkStatic(indexHtml, "index.html");
 
-/* 2. built deploy tree (scripts/build-public.mjs allowlist; nothing is deployed) */
+/* 2. built deploy tree (scripts/build/build-public.mjs allowlist; nothing is deployed) */
 {
   const dest = fs.mkdtempSync(path.join(os.tmpdir(), "lds-stage-"));
-  execFileSync(process.execPath, [path.join(root, "scripts/build-public.mjs"), dest], { stdio: "pipe" });
+  execFileSync(process.execPath, [path.join(root, "scripts/build/build-public.mjs"), dest], { stdio: "pipe" });
   const staged = path.join(dest, "index.html");
   assert.ok(fs.existsSync(staged), "index.html is in the built deploy tree");
   for (const internal of ["AGENTS.md", "CONSTITUTION.md", "package.json", "wrangler.jsonc", "docs", "scripts", "tests", "engine"]) {

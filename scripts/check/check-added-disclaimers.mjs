@@ -7,15 +7,15 @@
 // normalised surrounding sentence, counted as a multiset) at the merge base with <base>, so an unchanged passage on a
 // line edited for another reason is not re-flagged, while a new sentence with the phrase always fails.
 //
-// Allowed: exact spans listed in scripts/disclaimer-allowlist.json ("spans", whitespace-flexible, e.g. the
+// Allowed: exact spans listed in scripts/check/disclaimer-allowlist.json ("spans", whitespace-flexible, e.g. the
 // holographic-will validity warnings) and code identifiers such as routeToLawyer / route_to_lawyer.
 // This file is the allowlisted checker: every pattern is written with \s / [-] escapes and every planted test
 // phrase is built at runtime, so the source text itself never contains a banned phrase.
 //
-// Usage: node scripts/check-added-disclaimers.mjs [--base <ref>]   check the branch diff
-//        node scripts/check-added-disclaimers.mjs --self-test      planted-phrase + clean-diff proof
-//        node scripts/check-added-disclaimers.mjs --stdin          check text on stdin
-//        node scripts/check-added-disclaimers.mjs --all            scan every tracked text file for the review-label set
+// Usage: node scripts/check/check-added-disclaimers.mjs [--base <ref>]   check the branch diff
+//        node scripts/check/check-added-disclaimers.mjs --self-test      planted-phrase + clean-diff proof
+//        node scripts/check/check-added-disclaimers.mjs --stdin          check text on stdin
+//        node scripts/check/check-added-disclaimers.mjs --all            scan every tracked text file for the review-label set
 import { execFileSync } from 'node:child_process'
 import { existsSync, readFileSync, mkdtempSync, writeFileSync, rmSync } from 'node:fs'
 import { join, dirname } from 'node:path'
@@ -143,7 +143,7 @@ export function addedBlocks(diff) {
   }
   return blocks
 }
-const SELF = 'scripts/check-added-disclaimers.mjs'
+const SELF = 'scripts/check/check-added-disclaimers.mjs'
 // Multiset key: the banned phrase plus its whole normalised sentence.
 const hitKey = (h) => `${h.match.toLowerCase().replace(/\s+/g, ' ')}\u0000${h.sentence}`
 export function phraseCounts(text) {
@@ -274,7 +274,7 @@ if (args.includes('--all')) {
   // Whole-tree scan of every tracked text file (QA HR19 r1: re-run over the whole repo, not just the branch diff).
   // Skipped: this checker, the files that define the ban (AGENTS.md, CONSTITUTION.md), the whole-repo guard test
   // and the allowlist itself, which all quote the banned wording by design.
-  const RULE_FILES = new Set([SELF, 'AGENTS.md', 'CONSTITUTION.md', 'tests/run-no-disclaimer-test.mjs', 'scripts/disclaimer-allowlist.json'])
+  const RULE_FILES = new Set([SELF, 'AGENTS.md', 'CONSTITUTION.md', 'tests/run-no-disclaimer-test.mjs', 'scripts/check/disclaimer-allowlist.json'])
   const BIN = /\.(?:png|jpe?g|gif|webp|ico|pdf|woff2?|ttf|otf|mp[34]|wav|zip|gz)$/i
   const files = git(['ls-files', '-z']).split('\0').filter((f) => f && !RULE_FILES.has(f) && !BIN.test(f))
   const hits = []

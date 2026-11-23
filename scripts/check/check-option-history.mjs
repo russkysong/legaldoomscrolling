@@ -13,14 +13,14 @@
  *                 ("…findings on damages on based on the chronological docket." vs "…findings on damages.").
  * A continuation made only of stock filler ("…, on the facts presented.", "… under these circumstances") does not count.
  *
- *   node scripts/check-option-history.mjs                 # exit 1 on any finding not in the reviewed list
- *   node scripts/check-option-history.mjs --json          # findings with the longer historic versions
- *   node scripts/check-option-history.mjs --repos a,b     # also read the object databases of other clones (broken ones are skipped)
- *   node scripts/check-option-history.mjs --self-test
- *   node scripts/check-option-history.mjs --dir .lds-content --repos <old clone>   # scan the private bank's options
+ *   node scripts/check/check-option-history.mjs                 # exit 1 on any finding not in the reviewed list
+ *   node scripts/check/check-option-history.mjs --json          # findings with the longer historic versions
+ *   node scripts/check/check-option-history.mjs --repos a,b     # also read the object databases of other clones (broken ones are skipped)
+ *   node scripts/check/check-option-history.mjs --self-test
+ *   node scripts/check/check-option-history.mjs --dir .lds-content --repos <old clone>   # scan the private bank's options
  *     (its own exception list); the bank checkout and --repos clones supply the history
  *
- * Reviewed findings live in scripts/option-history-exceptions.json keyed by "<file>#quiz/<id>/options/<i>" with the
+ * Reviewed findings live in scripts/check/option-history-exceptions.json keyed by "<file>#quiz/<id>/options/<i>" with the
  * sha256 of the exact current text and a reason; an entry that is gone, edited, or no longer flagged is stale and fails.
  * A shallow clone has no history to compare against, so the scan fails unless --allow-shallow is given.
  */
@@ -52,7 +52,7 @@ export const FILLER = [
   "under the timeline and communications stated here", "considering the payment or gift at issue in this scenario",
   "even when the other stated facts are weighed together",
   // Stock tails the Mac content pass (wip/mac-2026-10-26) stripped from options; each repeats after unrelated options in
-  // many questions (list them with `node scripts/check-option-history.mjs --json` on combine/mac-plus-main-2026-10-26).
+  // many questions (list them with `node scripts/check/check-option-history.mjs --json` on combine/mac-plus-main-2026-10-26).
   "which skips an element the governing statute actually requires on these facts",
   "on these charged facts as presented",
   "given the record the court must apply",
@@ -272,7 +272,7 @@ export function scan(H, dir = root) {
   return { findings, options };
 }
 export function loadExceptions(dir = root) {
-  const p = path.join(dir, "scripts/option-history-exceptions.json");
+  const p = path.join(dir, "scripts/check/option-history-exceptions.json");
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).exceptions : {};
 }
 export function stale(findings, exceptions, textOf) {

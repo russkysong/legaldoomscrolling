@@ -4,7 +4,7 @@
 // Recall text is computed by the app's own code: the span of app.js from `const RECALL_SKIP_HEADING` up to
 // `function blackletterFor` (indexBlackletter and its helpers) is evaluated per subject, so this count cannot drift
 // from what the Recall view shows.
-// Usage: node scripts/count-feed-posts.mjs [--json]
+// Usage: node scripts/check/count-feed-posts.mjs [--json]
 import { readFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'

@@ -4,7 +4,7 @@
 // A "question key" is a multiple-choice quiz entry with an integer `correct` index into its options.
 // Written subjects (quizType "written") are counted separately: their entries carry model answers, not keys.
 // Also prints the length-cue screen used in docs/quiz-reviews/2026-10-25-content-polish.md.
-// Usage: node scripts/count-question-keys.mjs [--json]
+// Usage: node scripts/check/count-question-keys.mjs [--json]
 import { readFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'

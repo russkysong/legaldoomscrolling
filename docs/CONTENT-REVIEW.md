@@ -19,4 +19,4 @@ It documents recovered text, 36 explicitly sourced Recall cards (one row each in
 (the quiz IDs listed under "Additional focused PR review" in that file), and
 independent reviews of changed Evidence, WTE, and Criminal Procedure questions.
 
-- The banks hold 5560 quiz entries: 5460 multiple-choice question keys (PR 1210, Civil Procedure 1310, Evidence 1260, Criminal Procedure 660, WTE 1020) and 100 written items (Family 88, MPT 12). Count: `node scripts/count-question-keys.mjs`.
+- The banks hold 5560 quiz entries: 5460 multiple-choice question keys (PR 1210, Civil Procedure 1310, Evidence 1260, Criminal Procedure 660, WTE 1020) and 100 written items (Family 88, MPT 12). Count: `node scripts/check/count-question-keys.mjs`.

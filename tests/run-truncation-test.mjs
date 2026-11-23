@@ -3,9 +3,9 @@
  * Fails on cut-off feed/quiz text and on a feed body that stays clamped once it is fully shown.
  *   node tests/run-truncation-test.mjs            (CSS from styles.css and styles.min.css)
  *   CSS_FILE=path/to/styles.css node tests/run-truncation-test.mjs   (check another stylesheet)
- * Corpus rules live in scripts/check-truncated-text.mjs; reviewed endings in scripts/truncation-exceptions.json.
- * History cuts live in scripts/check-option-history.mjs; reviewed ones in scripts/option-history-exceptions.json.
- * Main fixes lost in the Mac + main combine: scripts/check-main-fixes.mjs.
+ * Corpus rules live in scripts/check/check-truncated-text.mjs; reviewed endings in scripts/check/truncation-exceptions.json.
+ * History cuts live in scripts/check/check-option-history.mjs; reviewed ones in scripts/check/option-history-exceptions.json.
+ * Main fixes lost in the Mac + main combine: scripts/check/check-main-fixes.mjs.
  */
 import { createRequire } from "module";
 import { execFileSync } from "child_process";
@@ -20,8 +20,8 @@ let failed = 0;
 const assert = (cond, msg) => { if (cond) console.log("ok", msg); else { console.error("FAIL", msg); failed++; } };
 
 // 1. corpus: no truncated or unfinished entries outside the reviewed list
-// 1b. options cut against their own git history (scripts/check-option-history.mjs, reviewed list scripts/option-history-exceptions.json)
-// 1c. main's fixes kept through the Mac + main combine (scripts/check-main-fixes.mjs)
+// 1b. options cut against their own git history (scripts/check/check-option-history.mjs, reviewed list scripts/check/option-history-exceptions.json)
+// 1c. main's fixes kept through the Mac + main combine (scripts/check/check-main-fixes.mjs)
 const sampleTree = (() => {
   try {
     return JSON.parse(fs.readFileSync(path.join(root, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1";

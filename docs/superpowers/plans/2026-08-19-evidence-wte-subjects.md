@@ -4,7 +4,7 @@
 
 **Goal:** Ship two new Legaldoomscrolling subjects at Civ Pro / PR depth: Evidence (MBE) and Wills, Trusts & Estates (UBE / course).
 
-**Architecture:** Compact unit bundles in `scripts/data/{evidence,wte}/uNN.mjs` compile into `subjects/{evidence,wte}.json` via `scripts/build-new-subjects.mjs`. App loads them from `subjects.json`.
+**Architecture:** Compact unit bundles in `scripts/data/{evidence,wte}/uNN.mjs` compile into `subjects/{evidence,wte}.json` via `scripts/build/build-new-subjects.mjs`. App loads them from `subjects.json`.
 
 **Tech Stack:** Vanilla JS, subject JSON, Node validator (`tests/validate-subjects.mjs`).
 
@@ -27,6 +27,6 @@
 ## Files
 
 - Modify: `subjects.json`, `app.js` (`unitLabel`), `tests/validate-subjects.mjs`, `.gitignore`
-- Create: `scripts/lib/subject-bundle.mjs`, `scripts/build-new-subjects.mjs`
+- Create: `scripts/lib/subject-bundle.mjs`, `scripts/build/build-new-subjects.mjs`
 - Create: `scripts/data/evidence/*`, `scripts/data/wte/*`
 - Create: `subjects/evidence.json`, `subjects/wte.json` (generated)

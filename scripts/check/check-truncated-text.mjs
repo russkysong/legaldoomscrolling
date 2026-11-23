@@ -5,14 +5,14 @@
  * Scans every subject bank listed in subjects.json: posts (body, hook, thread cards, step media),
  * replies, quiz stems/options/explanations/wrongExplanations/model answers, persona bios.
  *
- *   node scripts/check-truncated-text.mjs            # report + exit 1 on any non-excepted finding
- *   node scripts/check-truncated-text.mjs --json     # machine-readable findings (all, incl. excepted)
- *   node scripts/check-truncated-text.mjs --self-test
- *   node scripts/check-truncated-text.mjs --dir .lds-content   # scan the private bank checkout (its own exceptions)
+ *   node scripts/check/check-truncated-text.mjs            # report + exit 1 on any non-excepted finding
+ *   node scripts/check/check-truncated-text.mjs --json     # machine-readable findings (all, incl. excepted)
+ *   node scripts/check/check-truncated-text.mjs --self-test
+ *   node scripts/check/check-truncated-text.mjs --dir .lds-content   # scan the private bank checkout (its own exceptions)
  *   add --if-present to skip (exit 0) when that folder is missing; without it a missing bank is an error
  *
  * Reviewed exceptions (deliberate trailing-off quotes, label-style lines) live in
- * scripts/truncation-exceptions.json keyed by "<file>#<entry path>" with the exact text and a reason.
+ * scripts/check/truncation-exceptions.json keyed by "<file>#<entry path>" with the exact text and a reason.
  */
 import { createHash } from "node:crypto";
 import fs from "node:fs";
@@ -38,7 +38,7 @@ const LABEL = new Set([
 const DANGLING = new Set(("the a an and or nor of its their my your our whether because than from " +
   "between including per via versus unless whereas although though " +
   // verbs/modals that usually leave a sentence hanging; legit elliptical endings ("…the incomplete sale itself is.")
-  // are listed one by one in scripts/truncation-exceptions.json
+  // are listed one by one in scripts/check/truncation-exceptions.json
   "is are was were be been being would could should shall will may must if while such each with").split(" "));
 const ABBREV_STUB = /(?:\bv\.|\bvs\.|\be\.g\.|\bi\.e\.|\bcf\.|\bSee|§+|¶)\s*$/;
 // A sentence field that stops on a case-name or code abbreviation was cut at the abbreviation's period, which a
@@ -285,7 +285,7 @@ function isSampleTree(dir) {
   catch { return false; }
 }
 export function loadExceptions(dir = root) {
-  const p = path.join(dir, "scripts/truncation-exceptions.json");
+  const p = path.join(dir, "scripts/check/truncation-exceptions.json");
   return fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")).exceptions || {} : {};
 }
 

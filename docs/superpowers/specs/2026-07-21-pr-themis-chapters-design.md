@@ -114,7 +114,7 @@ Each rule (new and existing):
 - Stems ≥300 chars, end with `?`, no `Rule N` / `§` / `U.S.C.` in stem.
 - Options: 4 choices; no stock rank pads; correct index not a length tell >40% globally.
 
-Author → `node scripts/audit-quiz-bank.mjs` per rule batch → validate → merge.
+Author → `node scripts/check/audit-quiz-bank.mjs` per rule batch → validate → merge.
 
 ## Code / schema changes
 

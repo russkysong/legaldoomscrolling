@@ -3,7 +3,7 @@
  * Per-rule quiz bank audit for understanding-mode content waves.
  *
  * Usage (from repo root):
- *   node scripts/audit-quiz-bank.mjs path/to/rule.complete.json [...]
+ *   node scripts/check/audit-quiz-bank.mjs path/to/rule.complete.json [...]
  *
  * Expects each file to be a JSON array of exactly 10 questions for one ruleId
  * with modes 3 variant / 5 transfer / 2 synthesis.
@@ -55,7 +55,7 @@ function comparable(q) {
 let failed = false;
 const files = process.argv.slice(2);
 if (!files.length) {
-  console.error("Usage: node scripts/audit-quiz-bank.mjs <bank.complete.json> [...]");
+  console.error("Usage: node scripts/check/audit-quiz-bank.mjs <bank.complete.json> [...]");
   process.exit(2);
 }
 

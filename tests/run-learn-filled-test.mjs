@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // learn-filled-rules.json: every filled sentence traces, word for word, to a bank item of the same rule; the listed source
-// ids are real and complete; filled topics really had no rule text; outputs match scripts/build-learn-filled.mjs.
+// ids are real and complete; filled topics really had no rule text; outputs match scripts/build/build-learn-filled.mjs.
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
@@ -115,10 +115,10 @@ if (!sampleTree) {
 const { topics, sentences } = verify(filled);
 // No disclaimer or review wording: run the repo's own checker over every filled sentence.
 const allText = Object.values(filled.subjects).flatMap(m => Object.values(m).flatMap(e => e.sentences.map(x => x.text))).join("\n");
-execFileSync(process.execPath, [path.join(root, "scripts/check-added-disclaimers.mjs"), "--stdin"], { input: allText, stdio: ["pipe", "inherit", "inherit"] });
+execFileSync(process.execPath, [path.join(root, "scripts/check/check-added-disclaimers.mjs"), "--stdin"], { input: allText, stdio: ["pipe", "inherit", "inherit"] });
 if (sampleTree) {
   console.log(`learn-filled ok (public sample stub): ${topics} topics, ${sentences} sentences`);
   process.exit(0);
 }
-execFileSync(process.execPath, [path.join(root, "scripts/build-learn-filled.mjs"), "--check"], { stdio: "inherit" });
+execFileSync(process.execPath, [path.join(root, "scripts/build/build-learn-filled.mjs"), "--check"], { stdio: "inherit" });
 console.log(`learn-filled ok: ${topics} topics, ${sentences} sentences traced to bank text`);

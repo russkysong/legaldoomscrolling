@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Remap PR rules to Themis chapters 1–11 and merge expansion content.
- * Usage: node scripts/apply-pr-themis-chapters.mjs [--remap-only | --expand-only | --all]
+ * Usage: node scripts/build/apply-pr-themis-chapters.mjs [--remap-only | --expand-only | --all]
  */
 import fs from "node:fs";
 import path from "node:path";

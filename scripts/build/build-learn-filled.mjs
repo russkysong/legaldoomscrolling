@@ -3,7 +3,7 @@
 // for review) from scripts/data/learn-filled-picks.json.
 // Picks are whole sentences copied from the same rule's bank items. This script never edits a sentence: it finds every
 // bank item of that rule whose text contains the sentence verbatim and records those ids; a sentence with no match fails.
-// Usage: node scripts/build-learn-filled.mjs [--check]   (--check: fail if the committed outputs are stale)
+// Usage: node scripts/build/build-learn-filled.mjs [--check]   (--check: fail if the committed outputs are stale)
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -38,13 +38,13 @@ export function ruleTexts(bundle, ruleId) {
   return out;
 }
 
-const result = { generatedBy: "scripts/build-learn-filled.mjs", subjects: {}, unfilled: picks.unfilled || {} };
+const result = { generatedBy: "scripts/build/build-learn-filled.mjs", subjects: {}, unfilled: picks.unfilled || {} };
 const md = [
   "# Learn: rule text filled from the bank (2026-10-18)",
   "",
   "Topics that had no Blackletter or rule card. Each rule below is whole sentences copied from that topic's own bank items",
   "(quiz explanations and post bodies); the ids after each sentence are every item that contains it word for word.",
-  "Source picks: `scripts/data/learn-filled-picks.json`. Built by `node scripts/build-learn-filled.mjs`; checked by `tests/run-learn-filled-test.mjs`.",
+  "Source picks: `scripts/data/learn-filled-picks.json`. Built by `node scripts/build/build-learn-filled.mjs`; checked by `tests/run-learn-filled-test.mjs`.",
   ""
 ];
 let failed = 0, filledCount = 0;

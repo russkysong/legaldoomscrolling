@@ -10,7 +10,7 @@
  *   per subject (bank level): the share of questions whose correct option is longest, and the count with a >= 50 lead,
  *     must not rise above the base.
  * It loosens nothing: validate-quiz-padding keeps its rule unchanged.
- *   node scripts/check-length-tell.mjs [--base origin/main] [--json]
+ *   node scripts/check/check-length-tell.mjs [--base origin/main] [--json]
  */
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";

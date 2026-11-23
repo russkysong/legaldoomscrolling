@@ -1,6 +1,6 @@
 # Legaldoomscrolling regression gate
 
-node scripts/regression-gate.mjs
+node scripts/check/regression-gate.mjs
 
 Runs test suite plus bundle lint, matching `npm run regression`.
 

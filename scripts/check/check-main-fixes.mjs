@@ -7,10 +7,10 @@
  *              (QA HR19 LDS #15 r1: p-bms hook "Bristol-Myers Squibb Co." vs main's full hook)
  * A leaf the Mac pass rewrote into different text passes; so does an item the combine removed entirely.
  *
- *   node scripts/check-main-fixes.mjs              # exit 1 on any finding
- *   node scripts/check-main-fixes.mjs --json
- *   node scripts/check-main-fixes.mjs --self-test
- *   node scripts/check-main-fixes.mjs --audit [--head <ref>]   # counts behind docs/combine-mac-main-2026-10-26.md
+ *   node scripts/check/check-main-fixes.mjs              # exit 1 on any finding
+ *   node scripts/check/check-main-fixes.mjs --json
+ *   node scripts/check/check-main-fixes.mjs --self-test
+ *   node scripts/check/check-main-fixes.mjs --audit [--head <ref>]   # counts behind docs/combine-mac-main-2026-10-26.md
  *                                                              # "Main fixes re-checked" (head = working tree by default)
  *
  * BASE and MAIN are the combine's merge base and the main commit it merged (merge commit 7dd1b3f, parents 6e743e3 and

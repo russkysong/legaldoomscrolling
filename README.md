@@ -54,8 +54,8 @@ npm run build:minify   # regenerate *.min.* after editing app.js / styles.css
 ```
 
 Deploy config is in `wrangler.jsonc` (Cloudflare Pages). `npm run deploy`
-(`scripts/deploy-pages.sh`) first pulls the private question bank
-(`scripts/pull-content.sh`, needs a `CODEBERG_TOKEN` with access to it), then
+(`scripts/build/deploy-pages.sh`) first pulls the private question bank
+(`scripts/build/pull-content.sh`, needs a `CODEBERG_TOKEN` with access to it), then
 builds `dist/` and deploys it. `npm run build` on this tree alone builds the app
 with the sample subjects.
 
@@ -69,4 +69,4 @@ ships made-up sample subjects on the same paths (`subjects/`, `subjects.json`,
 `learn-filled-rules.json`) and empty reviewed-exception lists under `scripts/`,
 so a build from it works with the sample. The
 hosted build overlays the real files from a private repository at build time
-(`scripts/pull-content.sh`, listed by its `OVERLAY.manifest`).
+(`scripts/build/pull-content.sh`, listed by its `OVERLAY.manifest`).

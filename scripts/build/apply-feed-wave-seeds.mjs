@@ -48,7 +48,7 @@ function save(rel, data) {
   fs.writeFileSync(path.join(root, rel), JSON.stringify(data, null, 2) + "\n");
 }
 // Sentence-safe clip: keep whole sentences that fit the budget, never a half sentence with a "." glued on
-// (that produced feed copy like "...not the." — guarded by scripts/check-truncated-text.mjs).
+// (that produced feed copy like "...not the." — guarded by scripts/check/check-truncated-text.mjs).
 const ABBREV_TAIL = /\b(?:v|vs|U\.S|e\.g|i\.e|cf|Co|Corp|Inc|No|S\.A|Fed|Civ|Crim|Evid|R|P)\.$/;
 function sentenceEnds(s) {
   return [...s.matchAll(/[.!?]["'\u201d\u2019)]*(?=\s+[A-Z0-9\u201c"'\u2018(]|$)/g)]

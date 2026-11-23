@@ -34,5 +34,5 @@ function merge(subjectFile, additionsFile) {
   console.log(`${subjectFile}: +${merged} comments`);
 }
 
-merge("subjects/pr.json", "scripts/pr-comment-additions.json");
-merge("subjects/civpro.json", "scripts/civpro-comment-additions.json");
+merge("subjects/pr.json", "scripts/check/pr-comment-additions.json");
+merge("subjects/civpro.json", "scripts/check/civpro-comment-additions.json");
