@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # Reproduce the 2026-10-18 truncation repair: base-branch subjects -> repaired subjects + bundle sources.
-#   TRUNC_WORK=/tmp/lds-trunc bash scripts/truncation-repair/run-all.sh
+#   TRUNC_WORK=/tmp/lds-trunc bash scripts/devtools/truncation-repair/run-all.sh
 set -euo pipefail
 cd "$(dirname "$0")/../.."
 export TRUNC_WORK="${TRUNC_WORK:-/tmp/lds-truncation-work}" TRUNC_BASE="${TRUNC_BASE:-origin/main}"
-D=scripts/truncation-repair
+D=scripts/devtools/truncation-repair
 mkdir -p "$TRUNC_WORK"
 [ -s "$TRUNC_WORK/corpus.txt" ] || python3 $D/build_corpus.py
 git checkout "$TRUNC_BASE" -- subjects/

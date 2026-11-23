@@ -2,7 +2,7 @@
 correct option is at least 50 characters longer than the next-longest option.
   python3 length_tell_stats.py [REF ...]     (REF = a git ref, or WORKTREE for the files on disk; default WORKTREE)
   --exclude FILE.json   skip questions listed in FILE.json (a list of "subject/qid" strings, e.g. round6-held.json)
-Run from the repo root or scripts/truncation-repair/."""
+Run from the repo root or scripts/devtools/truncation-repair/."""
 import json, os, subprocess, sys
 ROOT = subprocess.check_output(["git", "rev-parse", "--show-toplevel"], text=True).strip()
 SUBJECTS = ["civpro", "pr", "evidence", "crimpro", "wte"]

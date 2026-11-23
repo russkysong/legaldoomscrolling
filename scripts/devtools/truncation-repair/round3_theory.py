@@ -5,7 +5,7 @@ every distractor in 118 questions, which tests/validate-quiz-padding.mjs rejects
   2. options: a word cut inside the pad's quoted stem chunk ("... a spe on this record") is completed from the same
      question's stem/options (repo text only; skipped when no exact context match);
   3. wrong-answer explanations: the pad is removed ("<option core> fails on these facts. ..."), so no explanation carries it.
-Run after round2_hist.py, from scripts/truncation-repair/."""
+Run after round2_hist.py, from scripts/devtools/truncation-repair/."""
 import json, re, subprocess, os
 from common import save_json, ROOT, BASE
 THEORY = re.compile(r",? so [A-Z][\w'’.]*(?: [A-Z][\w'’.]*)* could use that theory against [A-Z][\w'’.]*(?: [A-Z][\w'’.]*)* to control ")

@@ -7,7 +7,7 @@ Nothing is written from scratch; entries that cannot be recovered are listed as 
 
 Run from the repo root (rebuilds `subjects/` from the base branch, then repairs and re-checks):
 
-    TRUNC_WORK=/tmp/lds-trunc bash scripts/truncation-repair/run-all.sh
+    TRUNC_WORK=/tmp/lds-trunc bash scripts/devtools/truncation-repair/run-all.sh
 
 Steps (see `run-all.sh`): `build_corpus.py` (history corpus) → `repair.py` (same-key history, pad strip,
 corpus completion) → `pass4.py` (same-question history for options) → `we_heads.py` (wrong-answer

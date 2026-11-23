@@ -3,12 +3,12 @@
   - each one that check-option-history then flags gets an OUT OF SCOPE entry in scripts/option-history-exceptions.json
     (moved to the owner's length-matched follow-up PR, like the WTE filler);
   - round6-held.json decision becomes "A", so round6_hist.py / run-all.sh no longer apply these 75.
-Run from the repo root:  python3 scripts/truncation-repair/hold_a_revert.py   (idempotent; afterwards run npm test)."""
+Run from the repo root:  python3 scripts/devtools/truncation-repair/hold_a_revert.py   (idempotent; afterwards run npm test)."""
 import hashlib, json, os, subprocess, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from common import save_json, ROOT
 import round6_hist
-HELD = "scripts/truncation-repair/round6-held.json"; EXC = "scripts/option-history-exceptions.json"
+HELD = "scripts/devtools/truncation-repair/round6-held.json"; EXC = "scripts/option-history-exceptions.json"
 REASON = ("OUT OF SCOPE (owner, outcome A of QA HR19 r5 B1): main's padded text kept; cutting the stock pad created a length tell, "
           "so this wrong answer moves to the length-matched rewrite in the follow-up PR")
 sha = lambda t: hashlib.sha256(t.encode()).hexdigest()

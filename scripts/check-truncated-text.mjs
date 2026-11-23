@@ -58,7 +58,7 @@ const ELLIPSIS_END = /(?:…|\.\.\.)\s*["'”’)]?$/;
 const PAD_DOTS = /\.{4,}|…{2,}|…\.|\.…|…\s*\.{2,}/;
 const INNER_CUT = /[A-Za-z]{2,}(?:\.\.\.|…)\s+[A-Z]/; // "Kyllo-sty... Gates" style splice
 
-// Stock padding appended to wrong options (see scripts/truncation-repair/we_heads.py); an explanation that echoes
+// Stock padding appended to wrong options (see scripts/devtools/truncation-repair/we_heads.py); an explanation that echoes
 // the option may stop right before it.
 const OPTION_PAD = /^\s*(?:,|—|–)?\s*(?:which skips an element the governing statute actually requires|under the competing doctrinal path the bar sometimes confuses|under the doctrine actually tested by this call|which misstates the governing elements on these facts|which is not how this doctrine works on these parties' facts|which overstates a nearby doctrine|as if a neighboring doctrine controlled without the elements|under the facts preserved for review|which is not how the governing probate or trust rule resolves|rather than substituting a lookalike doctrine|a path that skips the required doctrinal showing)/;
 const ECHO_AFTER = /^\s*(?:\.{3}|…)?\s*(?:\.\s|\.$|fails on these facts|is not the governing)/;

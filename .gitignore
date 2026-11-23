@@ -22,10 +22,16 @@ engine/**/__pycache__/
 .critiquito-readonly-*/
 scripts/_wave_patches/
 
-# Cursor: keep agents only
-.cursor/*
-!.cursor/agents/
-!.cursor/agents/**
+# Cursor / agent workspace (local only)
+.cursor/
+/AGENTS.md
+/CONSTITUTION.md
+/CONTEXT.md
+/program.md
+/engine/AGENTS.md
+/engine/CONSTITUTION.md
+/engine/CONTEXT.md
+/engine/program.md
 
 # Pages build output (scripts/build-public.mjs)
 dist/
@@ -39,12 +45,12 @@ scripts/build-family.mjs
 scripts/generate-pr-themis-expansion.mjs
 scripts/_loop*_apply_family_mpt.py
 scripts/_loop*_finish.sh
-scripts/truncation-repair/round4_hist.py
-scripts/truncation-repair/round5_hist.py
-scripts/truncation-repair/round6_hist.py
-scripts/truncation-repair/round7_hist.py
-scripts/truncation-repair/hold_b_keep.py
-scripts/truncation-repair/round6-held.json
+scripts/devtools/truncation-repair/round4_hist.py
+scripts/devtools/truncation-repair/round5_hist.py
+scripts/devtools/truncation-repair/round6_hist.py
+scripts/devtools/truncation-repair/round7_hist.py
+scripts/devtools/truncation-repair/hold_b_keep.py
+scripts/devtools/truncation-repair/round6-held.json
 docs/combine-mac-main-2026-10-26.md
 
 # Local full-bank backup before public sample rewrite
