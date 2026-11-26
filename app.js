@@ -1424,7 +1424,7 @@ function answerWritten(q, pass) {
    Pre-written bank models remain the default grade reference. Incomplete grades skip progress. */
 const WRITE_FEEDBACK_URL = "/api/write-feedback";
 const WRITE_GENERATE_URL = "/api/generate";
-const WRITE_LOCAL_BASE = "http://127.0.0.1:8787";
+const WRITE_LOCAL_BASE = "http://127.0.0.1:23171";
 const WRITE_ENGINE_KEY = "lds_write_engine";
 
 function getWriteEngine() {
@@ -1834,7 +1834,7 @@ function renderWrite(detailId) {
         })
         .catch(err => {
           const hint = engine === "local"
-            ? " Is the local engine running at http://127.0.0.1:8787? Local mode never falls back to Workers AI."
+            ? " Is the local engine running at http://127.0.0.1:23171? Local mode never falls back to Workers AI."
             : " Is /api/generate deployed?";
           slot.innerHTML = `<div class="write-feedback"><div class="explain">${esc((err && err.message) || "Generate failed.")}${esc(hint)}</div></div>`;
           scrollWriteFeedback(slot);
@@ -2258,7 +2258,7 @@ function quizTopicChip() {
     <a href="#learn/${esc(quizTopic)}">Learn</a><a href="#quiz/all">All topics</a></div>`;
 }
 function learnApi() { return globalThis.LDSLearn || null; }
-/* Rule text for topics with no rule card (learn-filled-rules.json, built by scripts/build-learn-filled.mjs). */
+/* Rule text for topics with no rule card (learn-filled-rules.json, built by scripts/build/build-learn-filled.mjs). */
 let learnFilled = null, learnFilledLoading = null;
 function learnFilledFor() {
   return (learnFilled && learnFilled.subjects && learnFilled.subjects[store.activeSubject]) || null;

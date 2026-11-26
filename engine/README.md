@@ -7,11 +7,13 @@ MCP, Modelfile, and live eval research.
 **Hosted AI:** `/api/generate` and `/api/write-feedback` on the Pages project.  
 **Local mode:** from the Write tab, choose Local (Ollama), then:
 
+macOS and Linux: `bash setup.sh`, then `source .venv/bin/activate`. Windows: run the same script in Git Bash. It creates the venv with `python3` or `py -3`, then sources `.venv/Scripts/activate` when that file exists.
+
 ```bash
 cd engine
 bash setup.sh
-source .venv/bin/activate
-python launch.py   # http://127.0.0.1:8787
+source .venv/bin/activate   # Windows Git Bash: source .venv/Scripts/activate
+python launch.py   # http://127.0.0.1:23171
 ```
 
 Local failure must **never** fall back to Workers AI.

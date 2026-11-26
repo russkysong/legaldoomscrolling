@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Localhost trial app launcher for IRAC Coach.
 
-Runs a private local web app at http://localhost:8787. The public Pages site is
+Runs a private local web app at http://127.0.0.1:23171. The public Pages site is
 the landing page; this launcher is the polished browser trial + full local UI.
+If 23171 is already taken, the launcher binds an OS-assigned port and opens that.
 
 Usage:
-    python launch.py          # opens http://localhost:8787
+    python launch.py          # opens http://127.0.0.1:23171
     python mcp_server.py      # optional stdio MCP server for agents
 """
 
@@ -25,7 +26,9 @@ import core
 import private_outlines
 from irac_engine import AREA_TOPICS, AREAS_OF_LAW, MODEL_NAME, check_model_ready
 
-PORT = 8787
+# IANA 23054–23271 is unassigned, and 32768 is where Linux ephemeral ports begin.
+PREFERRED_PORT = 23171
+BOUND_PORT = PREFERRED_PORT
 
 # Ordered IRREAC / IRAC display sections (label is UI-facing).
 IRREAC_SECTIONS: list[tuple[str, str]] = [
@@ -1171,14 +1174,16 @@ document.querySelectorAll("form[data-action]").forEach(form => form.addEventList
 </html>
 """
 
-_HTML = (
-    _HTML_TEMPLATE
-    .replace("__AREAS__", json.dumps(AREAS_OF_LAW))
-    .replace("__TOPICS__", json.dumps(AREA_TOPICS))
-    .replace("__MODEL_NAME__", MODEL_NAME)
-    .replace("__SAMPLE_HYPOS__", json.dumps(SAMPLE_HYPOS))
-    .replace("__PORT__", str(PORT))
-)
+def render_page() -> str:
+    """Fill the trial page, including the port this process actually bound."""
+    return (
+        _HTML_TEMPLATE
+        .replace("__AREAS__", json.dumps(AREAS_OF_LAW))
+        .replace("__TOPICS__", json.dumps(AREA_TOPICS))
+        .replace("__MODEL_NAME__", MODEL_NAME)
+        .replace("__SAMPLE_HYPOS__", json.dumps(SAMPLE_HYPOS))
+        .replace("__PORT__", str(BOUND_PORT))
+    )
 
 
 def _to_jsonable(value: Any) -> Any:
@@ -1344,8 +1349,10 @@ class _LauncherHandler(http.server.SimpleHTTPRequestHandler):
         origin = self.headers.get("Origin") or ""
         allow_origins = {
             "https://legaldoomscrolling.pages.dev",
-            "http://127.0.0.1:8787",
-            "http://localhost:8787",
+            f"http://127.0.0.1:{BOUND_PORT}",
+            f"http://localhost:{BOUND_PORT}",
+            f"http://127.0.0.1:{PREFERRED_PORT}",
+            f"http://localhost:{PREFERRED_PORT}",
         }
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
@@ -1367,7 +1374,7 @@ class _LauncherHandler(http.server.SimpleHTTPRequestHandler):
         self._send_json({}, status=204, include_body=False)
 
     def _send_html(self, include_body: bool = True) -> None:
-        body = _HTML.encode("utf-8")
+        body = render_page().encode("utf-8")
         self.send_response(200)
         self.send_header("Content-Type", "text/html; charset=utf-8")
         self.send_header("Content-Length", str(len(body)))
@@ -1464,9 +1471,21 @@ class _LauncherHandler(http.server.SimpleHTTPRequestHandler):
         pass
 
 
+def _bind_server() -> _ReusableTCPServer:
+    """Prefer PREFERRED_PORT. If it is taken, bind an OS-assigned port."""
+    global BOUND_PORT
+    try:
+        return _ReusableTCPServer(("127.0.0.1", PREFERRED_PORT), _LauncherHandler)
+    except OSError:
+        server = _ReusableTCPServer(("127.0.0.1", 0), _LauncherHandler)
+        BOUND_PORT = int(server.server_address[1])
+        print(f"Port {PREFERRED_PORT} is in use. Opened {BOUND_PORT} instead.")
+        return server
+
+
 def main() -> None:
-    with _ReusableTCPServer(("127.0.0.1", PORT), _LauncherHandler) as httpd:
-        url = f"http://localhost:{PORT}"
+    with _bind_server() as httpd:
+        url = f"http://127.0.0.1:{BOUND_PORT}"
         print(f"IRAC Coach trial running at {url}")
         root = study_root()
         if root is not None:

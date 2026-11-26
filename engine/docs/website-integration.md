@@ -11,7 +11,7 @@ This repository is the **local engine / MCP backend** behind that site. It is no
 4. **Install flow**:
    - Download/clone `https://codeberg.org/russkysong/IRAC-coach`
    - Run `bash setup.sh` (prepares the Python environment and engine)
-   - Run `python launch.py` to open the local status page at http://localhost:8787
+   - Run `python launch.py` to open the local status page at http://localhost:23171
    - Optionally run `python mcp_server.py` for agent integration
 
 ## Local app launcher idea
@@ -22,7 +22,7 @@ This repository is the **local engine / MCP backend** behind that site. It is no
 - Show the MCP command and programmatic usage snippet.
 - Restate the privacy modes.
 
-The website can link directly to `http://localhost:8787` with a note that the page only works when the local engine is running.
+The website can link directly to `http://localhost:23171` with a note that the page only works when the local engine is running.
 
 ## MCP connector warning
 
@@ -35,7 +35,7 @@ If the website mentions the MCP connector, include this exact warning:
 | Public website | Repository |
 |---|---|
 | Landing page, feature copy, install instructions | `README.md`, `AGENTS.md`, `docs/website-integration.md` |
-| Local engine status page | `launch.py` (http://localhost:8787) |
+| Local engine status page | `launch.py` (http://localhost:23171) |
 | Agent tool interface | `mcp_server.py` (stdio MCP) |
 | Engine prompts and schemas | `irac_engine.py`, `models.py` |
 | Built-in rule outlines | `default_outlines/*.txt` |

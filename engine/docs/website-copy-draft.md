@@ -60,7 +60,7 @@ source .venv/bin/activate
 python launch.py
 ```
 
-Open http://localhost:8787.
+Open http://127.0.0.1:23171.
 
 ## MCP connector (optional)
 

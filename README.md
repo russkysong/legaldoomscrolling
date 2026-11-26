@@ -33,13 +33,13 @@ Criminal Procedure, Wills, Trusts & Estates, Family Law, MPT.
 
 ## Local writing engine
 
-Requires Python 3 and [Ollama](https://ollama.com/download).
+Requires Python 3 and [Ollama](https://ollama.com/download). macOS and Linux use `bash setup.sh`. Windows uses the same script from Git Bash; it activates `.venv/Scripts` when that layout exists, and `.venv/bin` otherwise.
 
 ```bash
 cd engine
 bash setup.sh
-source .venv/bin/activate
-python launch.py   # opens http://localhost:8787
+source .venv/bin/activate   # Windows Git Bash: source .venv/Scripts/activate
+python launch.py   # opens http://127.0.0.1:23171
 ```
 
 Local mode never falls back to hosted AI.
