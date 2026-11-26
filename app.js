@@ -77,6 +77,15 @@ const LEGACY_KEY = "lds.v2";
 const GUEST_KEY = "lds.guest";
 const ENTERED_KEY = "lds.entered";
 const PIN_PREFIX = "lds.pin.";
+const PIN_RE = /^\d{4,8}$/;
+const PIN_CREATE_DAILY_CAP = 3;
+const PIN_WRONG_LIMIT = 5;
+const PIN_LOCK_BASE_MS = 15 * 60 * 1000;
+/* Counters stay off the "lds.pin." blob prefix so they are not mistaken for an account. */
+const PIN_CREATE_KEY = "lds.pin-creates";
+const PIN_LOCK_KEY = "lds.pin-lock";
+const PIN_LENGTH_MESSAGE = "PIN must be 4 to 8 digits.";
+const PIN_CREATE_CAP_MESSAGE = "This browser already saved 3 new PIN profiles today. Try again tomorrow.";
 const freshQuiz = () => ({ answered: {}, qseen: {}, lastModeByRule: {}, correctRuleIds: [], tally: {}, streak: 0, bestStreak: 0, totalAnswered: 0, totalCorrect: 0 });
 const freshSubjectState = () => ({ gotIt: {}, saved: {}, seen: {}, feedTab: "forYou", author: null, quiz: freshQuiz(), recall: {}, barPrep: false, block: null, denseDaily: false, denseGoal: DENSE_DAILY_GOAL, weakClearGoal: DENSE_WEAK_CLEAR_GOAL });
 const freshSession = () => ({ cardsSeen: 0, weakCleared: 0, startedAt: Date.now(), masteredAtStart: null });
@@ -99,6 +108,73 @@ async function sha256Hex(s) {
   return [...new Uint8Array(h)].map(b => b.toString(16).padStart(2, "0")).join("");
 }
 const pinLocatorFor = async pin => PIN_PREFIX + (await sha256Hex("lds-locator:" + pin)).slice(0, 16);
+function pinRead(key) {
+  try {
+    const v = JSON.parse(localStorage.getItem(key));
+    return v && typeof v === "object" ? v : null;
+  } catch { return null; }
+}
+function pinLocalDay(now = new Date()) {
+  return now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+}
+function pinCreateRecord(now = new Date()) {
+  const day = pinLocalDay(now);
+  const rec = pinRead(PIN_CREATE_KEY);
+  if (!rec || rec.day !== day || typeof rec.n !== "number" || rec.n < 0) return { day, n: 0 };
+  return { day, n: rec.n };
+}
+function pinCreatesToday() { return pinCreateRecord().n; }
+function reservePinCreate() {
+  const rec = pinCreateRecord();
+  if (rec.n >= PIN_CREATE_DAILY_CAP) return false;
+  rec.n += 1;
+  localStorage.setItem(PIN_CREATE_KEY, JSON.stringify(rec));
+  return true;
+}
+function pinLockRecord() {
+  const rec = pinRead(PIN_LOCK_KEY);
+  const base = { fails: 0, until: 0, waitMs: PIN_LOCK_BASE_MS };
+  if (!rec) return base;
+  const waitMs = typeof rec.waitMs === "number" && rec.waitMs >= PIN_LOCK_BASE_MS ? rec.waitMs : PIN_LOCK_BASE_MS;
+  return {
+    fails: typeof rec.fails === "number" && rec.fails > 0 ? rec.fails : 0,
+    until: typeof rec.until === "number" && rec.until > 0 ? rec.until : 0,
+    waitMs
+  };
+}
+function pinLockoutRemaining(now = Date.now()) {
+  const until = pinLockRecord().until;
+  return until > now ? until - now : 0;
+}
+function pinFormatRemaining(ms) {
+  const totalSec = Math.max(1, Math.ceil(ms / 1000));
+  const hours = Math.floor(totalSec / 3600);
+  const min = Math.floor((totalSec % 3600) / 60);
+  const sec = totalSec % 60;
+  const bit = (n, word) => n + " " + word + (n === 1 ? "" : "s");
+  const parts = [];
+  if (hours) parts.push(bit(hours, "hour"));
+  if (min) parts.push(bit(min, "minute"));
+  if (sec && !hours) parts.push(bit(sec, "second"));
+  return parts.join(" ");
+}
+function pinLockoutMessage(now = Date.now()) {
+  const ms = pinLockoutRemaining(now);
+  return ms ? "Too many wrong PINs. Try again in " + pinFormatRemaining(ms) + "." : "";
+}
+/* A successful unlock clears the streak. Five more misses after a wait doubles the next wait. */
+function noteWrongPin(now = Date.now()) {
+  const rec = pinLockRecord();
+  if (rec.until > now) return;
+  rec.fails += 1;
+  if (rec.fails >= PIN_WRONG_LIMIT) {
+    rec.until = now + rec.waitMs;
+    rec.waitMs *= 2;
+    rec.fails = 0;
+  }
+  localStorage.setItem(PIN_LOCK_KEY, JSON.stringify(rec));
+}
+function clearPinLockout() { localStorage.removeItem(PIN_LOCK_KEY); }
 function pinKeyFor(pin, salt) {
   return crypto.subtle.importKey("raw", _te.encode(pin), "PBKDF2", false, ["deriveKey"]).then(base =>
     crypto.subtle.deriveKey({ name: "PBKDF2", salt, iterations: 150000, hash: "SHA-256" },
@@ -117,26 +193,33 @@ const clearLegacy = () => { localStorage.removeItem(LEGACY_KEY); localStorage.re
 const guestHasProgress = () => persistMode === "guest" && store &&
   Object.values(store.subjects).some(s => (s.quiz && s.quiz.totalAnswered > 0) || Object.keys(s.recall || {}).length > 0);
 
-/* returns "unlocked" | "none" | "wrong" */
+/* returns "unlocked" | "none" | "wrong" | "locked" */
 async function pinUnlock(pin) {
+  if (pinLockoutRemaining()) return "locked";
   const locator = await pinLocatorFor(pin);
   const raw = localStorage.getItem(locator);
   if (!raw) return "none";
-  let blob; try { blob = JSON.parse(raw); } catch { return "wrong"; }
-  const salt = unb64(blob.salt);
-  const key = await pinKeyFor(pin, salt);
-  let json;
-  try { json = _td.decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(blob.iv) }, key, unb64(blob.data))); }
-  catch { return "wrong"; }
+  let blob; try { blob = JSON.parse(raw); } catch { blob = null; }
+  let key, salt, json;
+  try {
+    salt = unb64(blob.salt);
+    key = await pinKeyFor(pin, salt);
+    json = _td.decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: unb64(blob.iv) }, key, unb64(blob.data)));
+  } catch { noteWrongPin(); return pinLockoutRemaining() ? "locked" : "wrong"; }
   const j = JSON.parse(json);
   store = Object.assign(freshStore(), j); store.subjects = store.subjects || {};
   persistMode = "pin"; pinKey = key; pinLocator = locator; pinSalt = salt;
   sessionStorage.removeItem(GUEST_KEY);
+  clearPinLockout();
   await migrateLearnPlaintext();
   return "unlocked";
 }
-/* creates a new account at this PIN, adopting the current session's state */
+/* creates a new account at this PIN, adopting the current session's state.
+   returns "created" | "bad-pin" | "capped" | "locked" */
 async function pinCreate(pin) {
+  if (!PIN_RE.test(String(pin ?? ""))) return "bad-pin";
+  if (pinLockoutRemaining()) return "locked";
+  if (!reservePinCreate()) return "capped";
   pinSalt = crypto.getRandomValues(new Uint8Array(16));
   pinKey = await pinKeyFor(pin, pinSalt);
   pinLocator = await pinLocatorFor(pin);
@@ -144,6 +227,7 @@ async function pinCreate(pin) {
   clearLegacy(); sessionStorage.removeItem(GUEST_KEY);
   await persistPin();
   await migrateLearnPlaintext();
+  return "created";
 }
 function pinLock() {
   clearTimeout(_saveT);
@@ -166,15 +250,26 @@ function syncGate() {
 async function submitPin(pinInput, hintEl) {
   const pin = ((pinInput && pinInput.value) || "").trim();
   if (!hintEl) return;
-  if (!/^\d{4,}$/.test(pin)) { hintEl.textContent = "PIN must be at least 4 digits."; return; }
+  if (!PIN_RE.test(pin)) { hintEl.textContent = PIN_LENGTH_MESSAGE; return; }
+  const locked = pinLockoutMessage();
+  if (locked) { hintEl.textContent = locked; return; }
   const exists = !!localStorage.getItem(await pinLocatorFor(pin));
   if (exists) {
     if (guestHasProgress() && !confirm("Switching to your saved account will discard this guest session. Continue?")) return;
     const r = await pinUnlock(pin);
+    if (r === "locked" || pinLockoutRemaining()) { hintEl.textContent = pinLockoutMessage(); return; }
     if (r !== "unlocked") { hintEl.textContent = "Wrong PIN or corrupted data."; return; }
     await applyStoreSwap();
+  } else if (pinCreatesToday() >= PIN_CREATE_DAILY_CAP) {
+    hintEl.textContent = PIN_CREATE_CAP_MESSAGE;
   } else if (confirm("No account with this PIN. Create one? Your current session's progress becomes its starting point.")) {
-    await pinCreate(pin);
+    const created = await pinCreate(pin);
+    if (created !== "created") {
+      hintEl.textContent = created === "locked" ? pinLockoutMessage()
+        : created === "capped" ? PIN_CREATE_CAP_MESSAGE
+        : PIN_LENGTH_MESSAGE;
+      return;
+    }
     await applyStoreSwap();
   }
 }
@@ -339,10 +434,10 @@ function renderAccount() {
        <button class="btn ghost" data-pin-lock>Lock &amp; switch to guest</button></div>`
     : `<div class="pin-box"><div class="pin-status">Guest · ${GUEST_WARMUP_CAP} free questions · nothing is saved after you close this tab</div>
        <div class="pin-row">
-         <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4+ digits)">
+         <input id="pinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4-8 digits)">
          <button class="btn" data-pin-go>Continue with PIN</button>
        </div>
-       <div class="pin-hint" id="pinHint">New PIN creates a saved account on this browser; an existing PIN opens it. A PIN unlocks every question, Dense Daily and saved mastery. Longer is safer. Forgotten PINs can't be recovered.</div>
+       <div class="pin-hint" id="pinHint">New PIN creates a saved account on this browser; an existing PIN opens it. A PIN unlocks every question, Dense Daily and saved mastery. Use 4 to 8 digits. Forgotten PINs can't be recovered.</div>
        ${hasLegacy() ? `<div class="pin-legacy">Old saved progress found on this browser — it's loaded now. Set a PIN to keep it, or <button data-legacy-discard>delete it</button>.</div>` : ""}</div>`;
   const menu = $("#acctMenu");
   menu.innerHTML = `<div class="acct-sheet"><div class="acct-sheet-title">Your accounts</div>` +
@@ -1263,7 +1358,7 @@ function renderGuestCapGate(surface) {
     <b>Warm-up sample finished.</b>
     You've answered all ${GUEST_WARMUP_CAP} free questions. Create a PIN to save your progress and keep going with every question.
     <div class="pin-row" style="margin-top:14px;max-width:360px;margin-left:auto;margin-right:auto">
-      <input id="guestCapPin" type="password" inputmode="numeric" autocomplete="off" placeholder="New PIN (4+ digits)">
+      <input id="guestCapPin" type="password" inputmode="numeric" autocomplete="off" placeholder="New PIN (4-8 digits)">
       <button type="button" class="btn" data-guest-cap-pin>Continue with PIN</button>
     </div>
     <p class="pin-hint" id="guestCapPinHint" style="margin-top:8px">Your answers so far move into the new saved account. Forgotten PINs can't be recovered.</p>
@@ -2562,10 +2657,10 @@ function renderHome() {
             <h3>Use a PIN</h3>
             <div class="pin-row">
               <label class="pin-field-label" for="homePinInput">PIN</label>
-              <input id="homePinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="4+ digits" aria-describedby="homePinHint">
+              <input id="homePinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="4-8 digits" aria-describedby="homePinHint">
               <button type="button" class="btn" data-home-pin>Continue with PIN</button>
             </div>
-            <p class="pin-hint" id="homePinHint">New PIN creates an account; an existing PIN opens yours. Forgotten PINs can't be recovered.</p>
+            <p class="pin-hint" id="homePinHint">New PIN creates an account; an existing PIN opens yours. Use 4 to 8 digits. Forgotten PINs can't be recovered.</p>
           </div>
           <div class="home-auth-card">
             <h3>Try as a guest</h3>
@@ -2599,10 +2694,10 @@ function renderHome() {
         <div class="sample-banner-kicker">Free sample · ${GUEST_WARMUP_CAP} questions as a guest</div>
         <p>A PIN saves your progress and opens every question.</p>
         <div class="pin-row">
-          <input id="dashPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4+ digits)">
+          <input id="dashPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="PIN (4-8 digits)">
           <button type="button" class="btn" data-dash-pin>Continue with PIN</button>
         </div>
-        <p class="pin-hint" id="dashPinHint">New PIN creates an account; an existing PIN opens yours.</p>
+        <p class="pin-hint" id="dashPinHint">New PIN creates an account; an existing PIN opens yours. Use 4 to 8 digits.</p>
       </div>`
     : `<p class="dash-lead">Signed in with PIN. Pick a subject to open its feed.</p>`;
   const st = stats();
