@@ -5,7 +5,7 @@
 # Reads CODEBERG_TOKEN from the environment (or `bash -lc`); never prints it.
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 cd "$ROOT"
 
 token="${CODEBERG_TOKEN:-}"
