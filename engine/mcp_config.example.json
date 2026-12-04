@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "irac-coach": {
+    "lds-write": {
       "command": "python",
       "args": ["mcp_server.py"],
       "env": {

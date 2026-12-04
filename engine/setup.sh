@@ -1,9 +1,9 @@
 #!/bin/bash
-# Fail-loud local setup for IRAC Coach.
-# Exits non-zero if Python, Ollama, base model pull, or irac-coach create fails.
+# Fail-loud local setup for Legaldoomscrolling Write.
+# Exits non-zero if Python, Ollama, base model pull, or lds-write create fails.
 set -euo pipefail
 
-echo "=== IRAC Coach Setup ==="
+echo "=== Legaldoomscrolling Write Setup ==="
 
 if ! command -v python3 &>/dev/null; then
   echo "ERROR: Python 3 is required. Install it first: https://www.python.org/downloads/" >&2
@@ -54,22 +54,22 @@ MODELFILE_SHA="$(
 )"
 echo "Modelfile sha256: $MODELFILE_SHA"
 
-echo "Building local irac-coach from $BASE_MODEL..."
+echo "Building local lds-write from $BASE_MODEL..."
 TMP="$(mktemp)"
 sed "s/^FROM .*/FROM ${BASE_MODEL}/" "$MODELFILE" > "$TMP"
-ollama create irac-coach -f "$TMP"
+ollama create lds-write -f "$TMP"
 rm -f "$TMP"
 
 # `grep -q` in a pipe can SIGPIPE `ollama list`; with `pipefail` that looks
 # like a missing model even when create succeeded.
-if ! ollama show irac-coach >/dev/null 2>&1; then
-  echo "ERROR: irac-coach model was not created. Check Ollama and Modelfile." >&2
+if ! ollama show lds-write >/dev/null 2>&1; then
+  echo "ERROR: lds-write model was not created. Check Ollama and Modelfile." >&2
   exit 1
 fi
 
 echo "Installed custom model (show):"
-ollama show irac-coach >/dev/null
-echo "Model irac-coach is ready."
+ollama show lds-write >/dev/null
+echo "Model lds-write is ready."
 
 echo "Installing Python dependencies..."
 if [[ ! -d ".venv" ]]; then
@@ -82,7 +82,7 @@ pip install -r requirements.txt
 mkdir -p evals/artifacts
 echo "$MODELFILE_SHA" > evals/artifacts/last-setup-modelfile.sha256
 echo "$BASE_MODEL" > evals/artifacts/last-setup-base-model.txt
-python3 evals/model_identity.py --write evals/artifacts/last-setup-model-identity.json --model irac-coach
+python3 evals/model_identity.py --write evals/artifacts/last-setup-model-identity.json --model lds-write
 
 echo ""
 echo "Setup complete."

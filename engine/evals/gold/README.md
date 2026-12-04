@@ -1,6 +1,6 @@
 # Gold eval protocol (Phase 1 harness + human scoring)
 
-Legaldoomscrolling Write is the primary writing product. IRAC Coach is the
+Legaldoomscrolling Write is the primary writing product. The local engine is the
 offline counterpart. Shared: exercises, supplied-reference grading, rubric,
 feedback shape. Different: hosted Workers AI vs local Ollama.
 
@@ -17,8 +17,8 @@ The live harness in `scripts/run_live_evals.py` measures **corpus-isolated**
 outline injection for generate quality: `none` vs `bundled` (repo
 `default_outlines/*.txt` only). It never reads:
 
-- `~/.iraccoach/private_outlines/`
-- `~/.iraccoach/default_outlines/` (user regenerations)
+- `~/.legaldoomscrolling/private_outlines/`
+- `~/.legaldoomscrolling/default_outlines/` (user regenerations)
 
 Scoring quote checks receive that bundled text explicitly. They do not call
 `default_outlines.load()`.

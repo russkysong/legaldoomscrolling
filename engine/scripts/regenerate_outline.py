@@ -4,7 +4,7 @@
 Usage:
     python scripts/regenerate_outline.py "Constitutional Law"
 
-This overwrites the cached outline in ~/.iraccoach/default_outlines/.
+This overwrites the cached outline in ~/.legaldoomscrolling/default_outlines/.
 It does NOT modify bundled project files under default_outlines/.
 """
 
@@ -33,7 +33,7 @@ def main() -> None:
         sys.exit(1)
 
     print(f"Outline regenerated ({len(text)} chars).")
-    print("Saved to user cache: ~/.iraccoach/default_outlines/")
+    print("Saved to user cache: ~/.legaldoomscrolling/default_outlines/")
 
 
 if __name__ == "__main__":

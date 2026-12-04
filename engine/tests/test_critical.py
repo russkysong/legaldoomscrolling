@@ -24,17 +24,17 @@ import irac_engine as engine
 BUNDLED_AREAS = ["Contracts", "Torts", "Constitutional Law", "Criminal Law", "Criminal Procedure", "Property", "Civil Procedure", "Evidence", "Administrative Law", "Business Associations", "Family Law", "Professional Responsibility"]
 
 
-def test_setup_script_uses_irac_coach_model():
+def test_setup_script_uses_lds_write_model():
     """setup.sh must create the same model name the app expects."""
     setup_path = ROOT / "setup.sh"
     text = setup_path.read_text()
-    assert "ollama create irac-coach" in text
+    assert "ollama create lds-write" in text
     assert "ollama create irac-maker" not in text
 
 
 def test_model_name_constant_matches_setup():
-    """MODEL_NAME must be 'irac-coach' to match setup.sh."""
-    assert engine.MODEL_NAME == "irac-coach"
+    """MODEL_NAME must be 'lds-write' to match setup.sh."""
+    assert engine.MODEL_NAME == "lds-write"
 
 
 def test_bundled_outlines_exist():
@@ -46,7 +46,7 @@ def test_bundled_outlines_exist():
 
 def test_default_outlines_finds_bundled_areas():
     """exists() and load() must discover bundled outlines even if user cache is empty."""
-    with mock.patch.object(do, "OUTLINE_DIR", ROOT / ".test_iraccoach" / "default_outlines"):
+    with mock.patch.object(do, "OUTLINE_DIR", ROOT / ".test_legaldoomscrolling" / "default_outlines"):
         for area in BUNDLED_AREAS:
             assert do.exists(area), f"exists() missed bundled {area}"
             text = do.load(area)
@@ -172,7 +172,7 @@ def test_pdf_export_does_not_crash_on_unicode():
 def test_setup_branding_matches_app_name():
     """setup.sh should not still reference the old 'IRAC Maker' name."""
     text = (ROOT / "setup.sh").read_text()
-    assert "IRAC Coach" in text
+    assert "Legaldoomscrolling Write" in text
     assert "IRAC Maker" not in text
 
 
@@ -190,7 +190,7 @@ def test_llm_client_calls_ollama_chat():
     mock_client.chat.return_value = {"message": {"content": "response"}}
     with mock.patch("ollama.Client", return_value=mock_client) as mock_ctor:
         result = llm_client.chat(
-            model="irac-coach",
+            model="lds-write",
             messages=[{"role": "user", "content": "hi"}],
             timeout=45.0,
         )

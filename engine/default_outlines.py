@@ -1,7 +1,7 @@
 """Built-in (AI-generated, lazy-cached) rule-reference outlines.
 
 One file per area-of-law under default_outlines/*.txt in the repo, with a
-user-writable cache under ~/.iraccoach/default_outlines/. The bundled files
+user-writable cache under ~/.legaldoomscrolling/default_outlines/. The bundled files
 are read-only fallbacks; user cache shadows them. Outlines are loaded by the
 local engine and the optional MCP connector with outline_source="default";
 MCP mode defaults to outline_source="none" so commercial user outlines are
@@ -86,7 +86,7 @@ def load(area: str) -> str:
 
 
 def load_bundled(area: str) -> str:
-    """Load only the repo-shipped outline; ignore ~/.iraccoach caches.
+    """Load only the repo-shipped outline; ignore ~/.legaldoomscrolling caches.
 
     Used by corpus-isolated evals so personal regenerations cannot contaminate
     measurements of the shipped outline pack.

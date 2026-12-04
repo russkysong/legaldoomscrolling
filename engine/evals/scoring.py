@@ -1,4 +1,4 @@
-"""Pure, offline scoring helpers for IRAC Coach live evals.
+"""Pure, offline scoring helpers for Legaldoomscrolling Write live evals.
 
 No Ollama imports here. This module compares a generated IRRAC-style answer
 against an eval fixture and returns a deterministic score dict.
@@ -92,7 +92,7 @@ def _outline_quote_violation(text: str, outline_text: str) -> bool:
     """Detect 60+ character exact lines copied from the provided eval corpus.
 
     Callers must pass the isolated evaluation outline text. This function
-    never reads ~/.iraccoach caches.
+    never reads ~/.legaldoomscrolling caches.
     """
     if not outline_text:
         return False

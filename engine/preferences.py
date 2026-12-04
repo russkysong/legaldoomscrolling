@@ -1,7 +1,7 @@
 """Tiny disk-persistent user preferences.
 
 Stores `current_area` and `outline_source` — the only keys we persist across
-app restarts. Lives at ~/.iraccoach/preferences.json (same root as outlines/,
+app restarts. Lives at ~/.legaldoomscrolling/preferences.json (same root as outlines/,
 so a single rm -rf wipes everything). A leftover ~/.iracmaker/ folder is
 renamed on first import.
 

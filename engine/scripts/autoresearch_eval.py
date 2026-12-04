@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Immutable IRAC Coach quality metric for the autoresearch ratchet.
+"""Immutable Legaldoomscrolling Write quality metric for the autoresearch ratchet.
 
 Agents must not edit this file. Wraps `pytest tests/` only.
 Do not add live Ollama / Write G6–G7 evals here.

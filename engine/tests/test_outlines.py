@@ -22,7 +22,7 @@ def test_all_areas_have_bundled_outlines():
 
 
 def test_user_cache_shadows_bundled_outline():
-    """A file in ~/.iraccoach/default_outlines must override the bundled one."""
+    """A file in ~/.legaldoomscrolling/default_outlines must override the bundled one."""
     area = "Property"
     with tempfile.TemporaryDirectory() as tmp:
         user_dir = Path(tmp) / "default_outlines"

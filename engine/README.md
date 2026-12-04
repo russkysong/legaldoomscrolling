@@ -1,6 +1,6 @@
 # Local IRAC engine (absorbed into Legaldoomscrolling)
 
-This directory is the former **IRAC Coach** offline engine: Ollama generate/grade,
+This directory is the local **Legaldoomscrolling Write** engine: Ollama generate/grade,
 MCP, Modelfile, and live eval research.
 
 **Product UI:** https://legaldoomscrolling.pages.dev/ (Write tab).  
@@ -24,4 +24,4 @@ Frozen metrics stay separate:
 - Engine: `cd engine && pytest tests/` (and optional live Ollama evals)
 
 Canonical remote for the product: Codeberg `russkysong/legaldoomscrolling`.
-The sibling `../irac-coach` checkout is an archived stub (Pages landing only). Develop here.
+The old `../irac-coach` checkout only holds the iraccoach.pages.dev redirect. Develop here.

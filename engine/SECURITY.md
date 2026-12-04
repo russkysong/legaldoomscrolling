@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Security fixes are applied to the latest `main` branch of IRAC Coach.
+Security fixes are applied to the latest `main` branch of Legaldoomscrolling.
 
 ## Reporting a Vulnerability
 
@@ -20,6 +20,6 @@ We aim to acknowledge reports within a few days and will coordinate disclosure a
 
 ## Published security contact
 
-A live [`security.txt`](https://iraccoach.pages.dev/.well-known/security.txt) is published at:
+A live [`security.txt`](https://legaldoomscrolling.pages.dev/.well-known/security.txt) is published at:
 
-https://iraccoach.pages.dev/.well-known/security.txt
+https://legaldoomscrolling.pages.dev/.well-known/security.txt

@@ -1,6 +1,6 @@
 """Installed Ollama model identity — size, quantization, FROM, num_ctx.
 
-The custom name `irac-coach` is not enough: the same tag can be Q4_K_M or
+The custom name `lds-write` is not enough: the same tag can be Q4_K_M or
 nvfp4 depending on which base `setup.sh` used.
 """
 
@@ -84,7 +84,7 @@ def same_size_models(listing: str, model_name: str, size: str) -> list[str]:
 
 
 def normalize_from(from_value: str, model_name: str) -> str:
-    """Drop circular FROM tags like `irac-coach:latest` from `ollama show --modelfile`."""
+    """Drop circular FROM tags like `lds-write:latest` from `ollama show --modelfile`."""
     base = (from_value or "").strip()
     if not base:
         return ""
@@ -128,7 +128,7 @@ def _api_show(model_name: str) -> dict:
         return json.loads(resp.read().decode())
 
 
-def inspect_installed_model(model_name: str = "irac-coach") -> dict:
+def inspect_installed_model(model_name: str = "lds-write") -> dict:
     ident = {
         "name": model_name,
         "quantization": "",
@@ -213,7 +213,7 @@ def inspect_installed_model(model_name: str = "irac-coach") -> dict:
     return ident
 
 
-def write_identity(path: Path, model_name: str = "irac-coach") -> dict:
+def write_identity(path: Path, model_name: str = "lds-write") -> dict:
     ident = inspect_installed_model(model_name)
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(ident, indent=2), encoding="utf-8")
@@ -221,9 +221,9 @@ def write_identity(path: Path, model_name: str = "irac-coach") -> dict:
 
 
 def main(argv=None) -> int:
-    parser = argparse.ArgumentParser(description="Record installed irac-coach identity.")
+    parser = argparse.ArgumentParser(description="Record installed lds-write identity.")
     parser.add_argument("--write", type=str, default="", help="Write JSON to this path.")
-    parser.add_argument("--model", type=str, default="irac-coach")
+    parser.add_argument("--model", type=str, default="lds-write")
     args = parser.parse_args(argv)
     ident = inspect_installed_model(args.model)
     if args.write:

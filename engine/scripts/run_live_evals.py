@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""CLI runner for live IRAC Coach evals against the local Ollama model.
+"""CLI runner for live Legaldoomscrolling Write evals against the local Ollama model.
 
 Corpus isolation: outline sources for this runner are only
   none | bundled | pair
-Never consult ~/.iraccoach/private_outlines or regenerated user caches.
+Never consult ~/.legaldoomscrolling/private_outlines or regenerated user caches.
 Generation uses outline_source=bundled (repo default_outlines/*.txt only).
 Scoring uses the same bundled text, passed in explicitly — never user cache.
 
@@ -319,7 +319,7 @@ def _enrich_summary(scores: list[dict], summary: dict) -> dict:
 def main(argv=None):
     parser = argparse.ArgumentParser(
         description=(
-            "Run live IRAC Coach evals against the local Ollama model. "
+            "Run live Legaldoomscrolling Write evals against the local Ollama model. "
             "Outline sources are corpus-isolated (none|bundled|pair)."
         ),
     )

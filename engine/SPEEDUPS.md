@@ -1,6 +1,6 @@
-# Making IRAC Coach Faster (or Ditching Ollama Entirely)
+# Making Legaldoomscrolling Write Faster (or Ditching Ollama Entirely)
 
-IRAC Coach defaults to Ollama + Qwen 3.5 9B because it is free, local, and private. On a modern MacBook Pro it runs at roughly **8–12 tokens/second** — fast enough for interactive practice but noticeably slower than cloud APIs. This guide covers every way to make it faster, ordered by effort and cost.
+Legaldoomscrolling Write defaults to Ollama + Qwen 3.5 9B because it is free, local, and private. On a modern MacBook Pro it runs at roughly **8–12 tokens/second** — fast enough for interactive practice but noticeably slower than cloud APIs. This guide covers every way to make it faster, ordered by effort and cost.
 
 ---
 
@@ -25,7 +25,7 @@ PARAMETER num_gpu 999
 
 Then rebuild:
 ```bash
-ollama create irac-coach -f Modelfile
+ollama create lds-write -f Modelfile
 ```
 
 **Effect:** Usually +30–60% speed on Apple Silicon. On machines with unified memory (M-series Macs) there is no VRAM limit — you can offload the entire model.
@@ -87,7 +87,7 @@ A fully tuned M3 Pro can hit ~20 tok/sec, which feels close to GPT-3.5 Turbo.
 
 On Apple Silicon, Apple's **MLX framework** is often 20–40% faster than Ollama for the same Q4 model, because it avoids Ollama's overhead and uses native Metal kernels.
 
-**Trade-off:** No REST API out of the box. IRAC Coach would need a custom `llm_client.py` adapter. Not implemented yet — product default stays Ollama. When adding it, gate with `IRAC_LLM_BACKEND=mlx` and keep Ollama as fallback; never silent cloud.
+**Trade-off:** No REST API out of the box. Legaldoomscrolling Write would need a custom `llm_client.py` adapter. Not implemented yet — product default stays Ollama. When adding it, gate with `IRAC_LLM_BACKEND=mlx` and keep Ollama as fallback; never silent cloud.
 
 **When to consider:** If you are on an M3/M4 Mac and want maximum speed without buying anything. Worth a dedicated integration pass after Tier 1 is applied.
 
@@ -126,7 +126,7 @@ Upgrading from an M1 Air to an M3 Pro roughly doubles speed. Upgrading to M3 Max
 
 ### 3.2 External GPU (not recommended for Mac)
 
-Apple Silicon does not support external GPUs via Thunderbolt. Intel Macs do, but IRAC Coach performs poorly on Intel because the model is optimized for ARM/Metal.
+Apple Silicon does not support external GPUs via Thunderbolt. Intel Macs do, but Legaldoomscrolling Write performs poorly on Intel because the model is optimized for ARM/Metal.
 
 **Verdict:** If you need more speed than an M3 Max, a desktop PC with an RTX 4090 is cheaper and faster than any Mac upgrade.
 
@@ -186,7 +186,7 @@ Rebuild and test. If grading quality drops, switch back.
 - [ ] Disable Spotlight indexing during heavy use (`sudo mdutil -a -i off`)
 - [ ] Quit Dropbox / OneDrive / Google Drive (they spike CPU)
 
-The first item alone typically gives a solid Apple Silicon speedup with zero cost. Rebuilt `irac-coach` also carries the Case Brief Rule ≠ Holding system prompt from `Modelfile`.
+The first item alone typically gives a solid Apple Silicon speedup with zero cost. Rebuilt `lds-write` also carries the Case Brief Rule ≠ Holding system prompt from `Modelfile`.
 
 ### Native mlx-lm (not done)
 

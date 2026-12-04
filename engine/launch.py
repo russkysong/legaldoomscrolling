@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Localhost trial app launcher for IRAC Coach.
+"""Localhost trial app launcher for Legaldoomscrolling Write.
 
 Runs a private local web app at http://127.0.0.1:23171. The public Pages site is
 the landing page; this launcher is the polished browser trial + full local UI.
@@ -159,8 +159,8 @@ _HTML_TEMPLATE = r"""<!doctype html>
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>IRAC Coach App</title>
-<meta name="description" content="Browser trial of IRAC Coach — generate IRREAC analysis and grade practice answers locally." />
+<title>Legaldoomscrolling Write App</title>
+<meta name="description" content="Browser trial of Legaldoomscrolling Write — generate IRREAC analysis and grade practice answers locally." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -695,7 +695,7 @@ _HTML_TEMPLATE = r"""<!doctype html>
     </div>
     <div class="top-actions">
       <div class="status-pill" id="modelStatus"><strong>Model:</strong> checking…</div>
-      <a class="cta-install" href="https://codeberg.org/russkysong/IRAC-coach" target="_blank" rel="noopener noreferrer">Install full local product →</a>
+      <a class="cta-install" href="https://codeberg.org/russkysong/legaldoomscrolling" target="_blank" rel="noopener noreferrer">Install full local product →</a>
     </div>
   </header>
 
@@ -717,13 +717,13 @@ _HTML_TEMPLATE = r"""<!doctype html>
 
       <div class="model-help" id="modelHelp" role="status" aria-live="polite">
         <h2>Local model not ready</h2>
-        <p>Generate and grade need the Ollama model <code>irac-coach</code>. Start Ollama, then run setup from the repo root:</p>
+        <p>Generate and grade need the Ollama model <code>lds-write</code>. Start Ollama, then run setup from the repo root:</p>
         <ol>
           <li>ollama serve   # if Ollama is not already running</li>
-          <li>bash setup.sh  # builds irac-coach from the Modelfile</li>
+          <li>bash setup.sh  # builds lds-write from the Modelfile</li>
           <li>Refresh this page - status should say ready</li>
         </ol>
-        <p style="margin-top:10px;margin-bottom:0;">Still stuck? Run <code>ollama list</code> and confirm <code>irac-coach</code> appears.</p>
+        <p style="margin-top:10px;margin-bottom:0;">Still stuck? Run <code>ollama list</code> and confirm <code>lds-write</code> appears.</p>
       </div>
 
       <div class="topline">
@@ -1486,7 +1486,7 @@ def _bind_server() -> _ReusableTCPServer:
 def main() -> None:
     with _bind_server() as httpd:
         url = f"http://127.0.0.1:{BOUND_PORT}"
-        print(f"IRAC Coach trial running at {url}")
+        print(f"Legaldoomscrolling Write trial running at {url}")
         root = study_root()
         if root is not None:
             print(f"Study app at {url}/study/  ({root})")

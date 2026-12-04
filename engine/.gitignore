@@ -28,7 +28,7 @@ build/
 .DS_Store
 Thumbs.db
 
-# Cloudflare local cache (project name: iraccoach → iraccoach.pages.dev)
+# Cloudflare local cache
 .wrangler/
 # cf-pages-dist/ is the public landing source (pages_build_output_dir); track it.
 

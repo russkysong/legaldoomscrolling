@@ -7,7 +7,7 @@ Usage:
 This will call your local Ollama model once per area (~30–60s each).
 Results are written to default_outlines/{Area}.txt.
 
-Requires: Ollama running, qwen3.5:9b model available (or irac-coach if already built).
+Requires: Ollama running, qwen3.5:9b model available (or lds-write if already built).
 """
 
 from __future__ import annotations

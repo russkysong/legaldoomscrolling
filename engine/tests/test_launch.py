@@ -22,7 +22,7 @@ from models import IRACFeedback, IRRACOutput, IssueSpottingResult, MBEQuestion, 
 
 def test_launch_page_is_polished_trial_shell():
     html = launch._HTML
-    assert "<title>IRAC Coach App</title>" in html
+    assert "<title>Legaldoomscrolling Write App</title>" in html
     assert "Browser trial" in html
     assert "Generate IRAC" in html
     assert "Practice &amp; Feedback" in html or "Practice & Feedback" in html

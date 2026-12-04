@@ -1,4 +1,4 @@
-# IRAC Coach RAG Plan
+# Legaldoomscrolling Write RAG Plan
 
 Date: 2026-07-02
 

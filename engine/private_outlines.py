@@ -1,6 +1,6 @@
 """Private, user-owned outlines that never enter the repo.
 
-One markdown file per area under ~/.iraccoach/private_outlines/. Files are
+One markdown file per area under ~/.legaldoomscrolling/private_outlines/. Files are
 created by scripts/import_private_outline.py from the user's own PDFs or DOCX
 files and are read only by the local engine when outline_source="default".
 MCP mode keeps outline_source="none", so this text never reaches a host agent.

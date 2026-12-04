@@ -1,4 +1,4 @@
-# IRAC Coach design system
+# Legaldoomscrolling Write design system
 
 Shared tokens for the public landing (`cf-pages-dist/`) and the local trial app (`launch.py`). Dark editorial casebook + highlighter accent. No light theme.
 

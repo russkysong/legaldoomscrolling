@@ -1,4 +1,4 @@
-"""Reusable, privacy-first engine functions for IRAC Coach.
+"""Reusable, privacy-first engine functions for Legaldoomscrolling Write.
 
 This engine is a study and practice aid.
 

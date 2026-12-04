@@ -131,7 +131,7 @@ def test_outline_source_cli_rejects_default():
 
 def test_main_pair_records_both_sources(sample_fixtures, monkeypatch, tmp_path):
     monkeypatch.setattr(runner, "FIXTURES_PATH", sample_fixtures)
-    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "irac-coach"})
+    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "lds-write"})
     monkeypatch.setattr(runner, "_modelfile_sha256", lambda: "mf-sha")
     monkeypatch.setattr(runner, "_setup_modelfile_sha_recorded", lambda: "setup-sha")
 
@@ -207,7 +207,7 @@ def test_main_pair_records_both_sources(sample_fixtures, monkeypatch, tmp_path):
 def test_length_stop_fails_individual_row(sample_fixtures, monkeypatch, tmp_path):
     """Keyword-passing answers stopped by length must not count as passed."""
     monkeypatch.setattr(runner, "FIXTURES_PATH", sample_fixtures)
-    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "irac-coach"})
+    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "lds-write"})
     monkeypatch.setattr(runner, "_modelfile_sha256", lambda: "")
     monkeypatch.setattr(runner, "_setup_modelfile_sha_recorded", lambda: "")
 
@@ -265,7 +265,7 @@ def test_irrecoverable_parse_keeps_timing_and_raw(sample_fixtures, monkeypatch, 
         runner,
         "inspect_installed_model",
         lambda *_a, **_k: {
-            "name": "irac-coach",
+            "name": "lds-write",
             "digest": "sha256:deadbeef",
             "quantization": "nvfp4",
             "parameter_size": "9B",
@@ -323,7 +323,7 @@ def test_irrecoverable_parse_keeps_timing_and_raw(sample_fixtures, monkeypatch, 
 
 def test_repaired_json_fails_gate(sample_fixtures, monkeypatch, tmp_path):
     monkeypatch.setattr(runner, "FIXTURES_PATH", sample_fixtures)
-    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "irac-coach"})
+    monkeypatch.setattr(runner, "inspect_installed_model", lambda *_a, **_k: {"name": "lds-write"})
     monkeypatch.setattr(runner, "_modelfile_sha256", lambda: "")
     monkeypatch.setattr(runner, "_setup_modelfile_sha_recorded", lambda: "")
 

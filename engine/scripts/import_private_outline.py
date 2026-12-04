@@ -6,7 +6,7 @@ Usage:
     python scripts/import_private_outline.py "Torts" "dump.zip::outline/Quimbee TORTS.pdf"
 
 Accepts .pdf, .docx, .txt, .md, or a `archive.zip::member/path` reference.
-Output goes to ~/.iraccoach/private_outlines/<Area>.md and nowhere else. The
+Output goes to ~/.legaldoomscrolling/private_outlines/<Area>.md and nowhere else. The
 repo never sees this text; only the local engine reads it.
 
 Headings are recovered heuristically (short title-case or ALL-CAPS lines, and

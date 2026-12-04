@@ -1,4 +1,4 @@
-"""Optional MCP server exposing IRAC Coach practice tools to Cursor/Codex agents.
+"""Optional MCP server exposing Legaldoomscrolling Write practice tools to Cursor/Codex agents.
 
 Runs over stdio by default. It reuses core.py with the privacy-first
 outline_source="none" default, so raw commercial outlines never leave the
@@ -29,7 +29,7 @@ except ModuleNotFoundError:
 
 import core
 
-mcp = FastMCP("irac-coach")
+mcp = FastMCP("lds-write")
 
 
 @mcp.tool(name="irac_generate")

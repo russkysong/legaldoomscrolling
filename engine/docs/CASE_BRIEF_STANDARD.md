@@ -1,4 +1,4 @@
-# Case Brief Standard (IRAC Coach)
+# Case Brief Standard (Legaldoomscrolling Write)
 
 How case reading connects to IRAC/CRAC/CREAC/IRREAC practice in this engine.
 

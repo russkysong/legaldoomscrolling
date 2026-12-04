@@ -1,4 +1,4 @@
-"""Offline eval tests for IRAC Coach.
+"""Offline eval tests for Legaldoomscrolling Write.
 
 These tests do not require a running Ollama instance. They verify:
 - generation prompts contain format-mode instructions
@@ -94,7 +94,7 @@ def test_load_returns_empty_for_binary_file():
 
 def test_no_commercial_source_path_is_read():
     """outline.sources/ is gitignored and should not be accessed by loader."""
-    # The loader only reads default_outlines/ and ~/.iraccoach/default_outlines/.
+    # The loader only reads default_outlines/ and ~/.legaldoomscrolling/default_outlines/.
     # It has no code path for outline.sources/.
     import inspect
     source = inspect.getsource(do)

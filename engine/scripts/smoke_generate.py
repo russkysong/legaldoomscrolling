@@ -2,7 +2,7 @@
 """One-shot JSON generate smoke for Phase 0 setup verification.
 
 Writes a reproducible artifact under evals/artifacts/. Requires a running
-Ollama daemon and an installed `irac-coach` model (`bash setup.sh`).
+Ollama daemon and an installed `lds-write` model (`bash setup.sh`).
 
 Success requires a clean completion: schema-valid JSON without repair,
 nonempty required IRAC sections, and done_reason in {stop, done, ""}.

@@ -1,7 +1,7 @@
-"""Shared grading contract for Legaldoomscrolling Write and IRAC Coach.
+"""Shared grading contract for Legaldoomscrolling Write, hosted and local.
 
 Write is the primary writing experience (hosted Workers AI today).
-IRAC Coach is the offline counterpart (local Ollama). Both paths must accept
+The local engine is the offline counterpart (local Ollama). Both paths must accept
 the same inputs: exercise prompt, facts, supplied reference answer, student
 answer, rubric, and — for MPT — a closed-universe library.
 
@@ -754,7 +754,7 @@ def refuse_silent_cloud_fallback(*, offline: bool, destination: str) -> None:
 
 
 def write_feedback_from_irac_feedback(feedback) -> dict:
-    """Map IRAC Coach's IRACFeedback into Write's hosted JSON shape."""
+    """Map the local engine's IRACFeedback into Write's hosted JSON shape."""
     sections = {}
     strengths = []
     for key in IRAC_SECTION_KEYS:

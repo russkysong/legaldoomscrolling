@@ -1651,7 +1651,7 @@ function renderGradePayload(data, mpt) {
       ${sections ? `<div class="grade-sec grade-sec--block"><div class="grade-sec__label">${esc(sectionLabel)}</div><div class="irac-grid">${sections}</div></div>` : ""}
     </div>`;
   }
-  // Legacy IRAC Coach shape (MPT / local engine)
+  // Legacy local-engine shape (MPT / local engine)
   const sections = ["issue", "rule", "application", "conclusion"]
     .filter(k => data[k] && typeof data[k] === "object")
     .map(k => `<div class="irac-row"><div class="irac-row__head"><span class="irac-row__name">${esc(k)}</span>

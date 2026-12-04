@@ -1,7 +1,0 @@
-name = "iraccoach"
-# Public landing + online Workers AI Functions. Local engine / outlines are NOT deployed.
-pages_build_output_dir = "cf-pages-dist"
-compatibility_date = "2024-01-01"
-
-[ai]
-binding = "AI"

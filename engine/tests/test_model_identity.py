@@ -59,10 +59,10 @@ def test_parse_ollama_show_prefers_parameter_num_ctx_over_model_max():
 def test_parse_ollama_list_row_size():
     listing = (
         "NAME               ID           SIZE     MODIFIED\n"
-        "irac-coach:latest  abc123def    8.9 GB   2 hours ago\n"
+        "lds-write:latest  abc123def    8.9 GB   2 hours ago\n"
         "qwen3.5:9b-mlx     def456abc    8.9 GB   3 days ago\n"
     )
-    row = parse_ollama_list_row(listing, "irac-coach")
+    row = parse_ollama_list_row(listing, "lds-write")
     assert row["size"] == "8.9 GB"
     assert row["id"].startswith("abc123")
 
@@ -70,14 +70,14 @@ def test_parse_ollama_list_row_size():
 def test_normalize_from_drops_circular_self_tag():
     from evals.model_identity import normalize_from, same_size_models
 
-    assert normalize_from("irac-coach:latest", "irac-coach") == ""
-    assert normalize_from("qwen3.5:9b-mlx", "irac-coach") == "qwen3.5:9b-mlx"
+    assert normalize_from("lds-write:latest", "lds-write") == ""
+    assert normalize_from("qwen3.5:9b-mlx", "lds-write") == "qwen3.5:9b-mlx"
     listing = (
         "NAME               ID           SIZE     MODIFIED\n"
-        "irac-coach:latest  abc123def    8.9 GB   2 hours ago\n"
+        "lds-write:latest  abc123def    8.9 GB   2 hours ago\n"
         "qwen3.5:9b-mlx     def456abc    8.9 GB   3 days ago\n"
     )
-    assert same_size_models(listing, "irac-coach", "8.9 GB") == ["qwen3.5:9b-mlx"]
+    assert same_size_models(listing, "lds-write", "8.9 GB") == ["qwen3.5:9b-mlx"]
 
 
 def test_inspect_keeps_list_digest_separate_from_parent_tag(monkeypatch):
@@ -98,7 +98,7 @@ def test_inspect_keeps_list_digest_separate_from_parent_tag(monkeypatch):
         else:
             result.stdout = (
                 "NAME               ID           SIZE     MODIFIED\n"
-                "irac-coach:latest  5deeb093c335    6.6 GB   2 hours ago\n"
+                "lds-write:latest  5deeb093c335    6.6 GB   2 hours ago\n"
                 "qwen3.5:9b         abcdef123456    6.6 GB   3 days ago\n"
             )
         return result
@@ -118,7 +118,7 @@ def test_inspect_keeps_list_digest_separate_from_parent_tag(monkeypatch):
             "parameters": "num_ctx 4096",
         },
     )
-    ident = mi.inspect_installed_model("irac-coach")
+    ident = mi.inspect_installed_model("lds-write")
     assert ident["digest"] == "5deeb093c335"
     assert ident["model_digest"] == "5deeb093c335"
     assert ident["parent_tag"] == "qwen3.5:9b"

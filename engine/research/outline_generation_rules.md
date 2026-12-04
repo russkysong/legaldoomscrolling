@@ -1,6 +1,6 @@
 # Outline Generation Rules
 
-These rules govern how IRAC Coach synthesizes built-in outlines from public sources. No commercial outlines are used.
+These rules govern how Legaldoomscrolling Write synthesizes built-in outlines from public sources. No commercial outlines are used.
 
 ## Core principles
 

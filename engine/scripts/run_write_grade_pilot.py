@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Recorded local Write-grading pilot for Family IRAC and MPT.
 
-Requires a running Ollama daemon and an installed `irac-coach` model.
+Requires a running Ollama daemon and an installed `lds-write` model.
 Does not call Workers AI. Incomplete JSON, empty feedback, and length-stops
 are first-attempt completion failures. Claim audit scores feedback against the
 student text separately. Letter grades are not tutoring quality. No retries.

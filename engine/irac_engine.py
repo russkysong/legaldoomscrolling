@@ -24,7 +24,7 @@ class IRACGenerationError(Exception):
         super().__init__(message)
         self.raw_output = raw_output
 
-MODEL_NAME = "irac-coach"
+MODEL_NAME = "lds-write"
 
 # Supported legal-writing formats.
 FORMAT_MODES = ("IRAC", "CRAC", "CREAC", "IRREAC")
@@ -554,7 +554,7 @@ def resolve_outline_excerpts(
 
     `outline_source`:
       "default" — private excerpts first, then bundled/cached outlines
-      "bundled" — repo/bundled outlines only (never ~/.iraccoach/private_outlines)
+      "bundled" — repo/bundled outlines only (never ~/.legaldoomscrolling/private_outlines)
       "none"    — no outline context
 
     Effective labels: "none" | "private" | "bundled".
@@ -584,7 +584,7 @@ def resolve_outline_excerpts(
             pass
         return "", "none"
 
-    # "bundled": repo pack only — never private dirs or ~/.iraccoach caches.
+    # "bundled": repo pack only — never private dirs or ~/.legaldoomscrolling caches.
     try:
         import default_outlines as _do
         extras = _do.load_bundled(area) or ""

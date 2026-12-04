@@ -151,7 +151,7 @@ def test_score_generated_answer_allows_short_outline_paraphrases():
 
 
 def test_score_ignores_user_cache_and_requires_explicit_corpus(monkeypatch):
-    """Personal ~/.iraccoach outlines must not change quote-violation scores."""
+    """Personal ~/.legaldoomscrolling outlines must not change quote-violation scores."""
     import inspect
 
     import default_outlines as do
