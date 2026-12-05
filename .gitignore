@@ -58,3 +58,7 @@ docs/combine-mac-main-2026-10-26.md
 
 # Impeccable design tool: critique snapshots, hook cache, live overlay temp files
 .impeccable/
+
+# Local agent files (kept out of the public repo)
+CLAUDE.md
+**/CLAUDE.md
