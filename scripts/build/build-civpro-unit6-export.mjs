@@ -8,7 +8,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, "..");
+const root = path.join(__dirname, "..", "..");
 const outPath = path.join(root, "exports", "civpro-unit-6-outline.html");
 
 const CHAPTERS = [
@@ -51,7 +51,7 @@ function deepClone(value) {
 }
 
 function loadCivpro() {
-  return JSON.parse(fs.readFileSync(path.join(root, "subjects", "civpro.json"), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", "subjects", "civpro.json"), "utf8"));
 }
 
 function assertUnit6Allowlist(db) {

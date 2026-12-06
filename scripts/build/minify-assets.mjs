@@ -1,17 +1,19 @@
 #!/usr/bin/env node
 /**
- * Emit minified root assets for Cloudflare Pages (deploys "." as-is).
- * JS via terser (npx, not a package.json dep). CSS via trivial squeeze.
- * --check fails if committed *.min.* are stale vs sources.
+ * Write minified copies of the site scripts and stylesheet into a build output
+ * folder (default dist/). index.html references the *.min.* names; the source
+ * files in public/ are left untouched and nothing minified is committed.
+ * JS goes through terser (devDependency); CSS gets a plain whitespace squeeze.
+ * Usage: node scripts/build/minify-assets.mjs [outDir]
  */
-import { execFileSync } from "child_process";
-import fs from "fs";
-import path from "path";
-import { fileURLToPath } from "url";
+import { execFileSync } from "node:child_process";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, "..", "..");
-const checkOnly = process.argv.includes("--check");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+const out = path.resolve(process.argv[2] || path.join(root, "dist"));
+const terser = path.join(root, "node_modules", ".bin", process.platform === "win32" ? "terser.cmd" : "terser");
 
 const JS_SOURCES = [
   "expand.js",
@@ -25,68 +27,30 @@ const JS_SOURCES = [
 ];
 const CSS_SOURCES = ["styles.css"];
 
-function outName(src) {
-  if (src.endsWith(".css")) return src.replace(/\.css$/, ".min.css");
-  return src.replace(/\.js$/, ".min.js");
-}
+const minName = (src) => src.replace(/\.(js|css)$/, ".min.$1");
+const withNewline = (s) => (s.endsWith("\n") ? s : s + "\n");
 
 function minifyCss(src) {
-  let out = src.replace(/\/\*[\s\S]*?\*\//g, "");
-  out = out.replace(/\s+/g, " ");
-  out = out.replace(/\s*([{}:;,>~+])\s*/g, "$1");
-  out = out.replace(/;}/g, "}");
-  return out.trim() + "\n";
+  return src
+    .replace(/\/\*[\s\S]*?\*\//g, "")
+    .replace(/\s+/g, " ")
+    .replace(/\s*([{}:;,>~+])\s*/g, "$1")
+    .replace(/;}/g, "}")
+    .trim();
 }
 
-function minifyJsWithTerser(srcPath) {
-  // Prefer local bin if present; else npx --yes (no package.json dep).
-  const local = path.join(root, "node_modules", ".bin", "terser");
-  const bin = fs.existsSync(local) ? local : "npx";
-  const args = fs.existsSync(local)
-    ? [srcPath, "-c", "-m", "--comments", "false"]
-    : ["--yes", "terser", srcPath, "-c", "-m", "--comments", "false"];
-  return execFileSync(bin, args, { encoding: "utf8", cwd: root, maxBuffer: 20 * 1024 * 1024 });
+function minifyJs(file) {
+  if (!fs.existsSync(terser)) throw new Error("terser is not installed: run npm install");
+  return execFileSync(terser, [file, "-c", "-m", "--comments", "false"], {
+    encoding: "utf8",
+    maxBuffer: 20 * 1024 * 1024,
+  });
 }
 
-function pct(before, after) {
-  if (!before) return "0%";
-  return `-${((1 - after / before) * 100).toFixed(1)}%`;
+for (const rel of [...JS_SOURCES, ...CSS_SOURCES]) {
+  const file = path.join(out, rel);
+  if (!fs.existsSync(file)) throw new Error(`missing ${rel} in ${out}`);
+  const min = rel.endsWith(".css") ? minifyCss(fs.readFileSync(file, "utf8")) : minifyJs(file);
+  fs.writeFileSync(path.join(out, minName(rel)), withNewline(min));
 }
-
-function processOne(rel, kind) {
-  const srcPath = path.join(root, rel);
-  if (!fs.existsSync(srcPath)) {
-    console.error(`missing source ${rel}`);
-    process.exitCode = 1;
-    return;
-  }
-  const destRel = outName(rel);
-  const destPath = path.join(root, destRel);
-  const raw = fs.readFileSync(srcPath, "utf8");
-  const min = kind === "css" ? minifyCss(raw) : minifyJsWithTerser(srcPath);
-  const normalized = min.endsWith("\n") ? min : min + "\n";
-  if (checkOnly) {
-    if (!fs.existsSync(destPath)) {
-      console.error(`missing ${destRel}`);
-      process.exitCode = 1;
-      return;
-    }
-    const existing = fs.readFileSync(destPath, "utf8");
-    if (existing !== normalized) {
-      console.error(`stale ${destRel} — run: npm run build:minify`);
-      process.exitCode = 1;
-      return;
-    }
-    console.log(`ok ${destRel} (${Buffer.byteLength(raw)} → ${Buffer.byteLength(normalized)} bytes, ${pct(Buffer.byteLength(raw), Buffer.byteLength(normalized))})`);
-    return;
-  }
-  fs.writeFileSync(destPath, normalized);
-  console.log(`wrote ${destRel} (${Buffer.byteLength(raw)} → ${Buffer.byteLength(normalized)} bytes, ${pct(Buffer.byteLength(raw), Buffer.byteLength(normalized))})`);
-}
-
-for (const rel of JS_SOURCES) processOne(rel, "js");
-for (const rel of CSS_SOURCES) processOne(rel, "css");
-if (checkOnly && process.exitCode) {
-  console.error("minify check failed");
-  process.exit(1);
-}
+console.log(`minified ${JS_SOURCES.length + CSS_SOURCES.length} assets in ${path.relative(root, out) || out}`);

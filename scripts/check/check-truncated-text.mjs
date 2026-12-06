@@ -19,7 +19,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+// A site tree has subjects/ at its top (the private bank checkout) or under public/ (this repo).
+const siteDir = d => (fs.existsSync(path.join(d, "subjects")) ? d : path.join(d, "public"));
 
 // Fields read as sentences in the UI. Labels (headings, option chips, cites) get the weaker checks.
 const PROSE = new Set([
@@ -210,11 +212,11 @@ function* entries(db, file) {
 }
 
 export function loadCorpus(dir = root) {
-  const catalog = JSON.parse(fs.readFileSync(path.join(dir, "subjects.json"), "utf8")).subjects;
+  const catalog = JSON.parse(fs.readFileSync(path.join(siteDir(dir), "subjects.json"), "utf8")).subjects;
   const all = [];
   for (const s of catalog) {
     if (s.blurb) all.push({ file: "subjects.json", key: `subjects/${s.id}/blurb`, field: "subjects.blurb", text: s.blurb });
-    const db = JSON.parse(fs.readFileSync(path.join(dir, s.file), "utf8"));
+    const db = JSON.parse(fs.readFileSync(path.join(siteDir(dir), s.file), "utf8"));
     for (const e of entries(db, s.file)) all.push(e);
   }
   return all;
@@ -281,7 +283,7 @@ export function manualProblems(all, exceptions, pinned = MANUAL_PINNED) {
 // The exception lists are pinned to the private bank's text. On the public sample tree (public-sample-v1) every entry is
 // "stale" by construction, so there the scan still runs but the lists are not enforced; the bank is checked with --dir.
 function isSampleTree(dir) {
-  try { return JSON.parse(fs.readFileSync(path.join(dir, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; }
+  try { return JSON.parse(fs.readFileSync(path.join(siteDir(dir), "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; }
   catch { return false; }
 }
 export function loadExceptions(dir = root) {
@@ -378,7 +380,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const di = process.argv.indexOf("--dir");
   const dir = di > 0 ? path.resolve(process.argv[di + 1] || "") : root;
   const label = di > 0 ? ` [${path.relative(root, dir) || dir}]` : "";
-  if (!fs.existsSync(path.join(dir, "subjects.json"))) {
+  if (!fs.existsSync(path.join(siteDir(dir), "subjects.json"))) {
     if (process.argv.includes("--if-present")) { console.log(`check-truncated-text${label}: skipped, no subjects.json there (private bank not checked out)`); process.exit(0); }
     console.error(`check-truncated-text${label}: no subjects.json in ${dir}`); process.exit(2);
   }

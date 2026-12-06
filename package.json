@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build/build-public.mjs",
+    "preview": "npm run build && npx wrangler pages dev dist",
     "pull-content": "bash scripts/build/pull-content.sh",
     "build:full": "npm run pull-content && npm run build",
     "deploy": "bash scripts/build/deploy-pages.sh",
@@ -11,7 +12,7 @@
     "build:subjects": "node scripts/build/build-new-subjects.mjs",
     "check:subjects-sync": "node scripts/build/build-new-subjects.mjs --check",
     "lint:bundles": "node scripts/check/lint-bundles.mjs",
-    "gate": "npm test && npm run lint:bundles && npm run check:minify && node scripts/check/check-truncated-text.mjs --dir .lds-content --if-present",
+    "gate": "npm test && npm run lint:bundles && node scripts/check/check-truncated-text.mjs --dir .lds-content --if-present",
     "regression": "npm test && npm run lint:bundles",
     "test:expand": "node tests/run-expand-test.mjs",
     "test:media": "node tests/run-media-test.mjs",
@@ -19,8 +20,6 @@
     "test:e2e": "node tests/run-prod-e2e.mjs",
     "test:e2e:prod": "BASE_URL=https://legaldoomscrolling.pages.dev node tests/run-prod-e2e.mjs",
     "security": "npm audit --audit-level=high",
-    "build:minify": "node scripts/build/minify-assets.mjs",
-    "check:minify": "node scripts/build/minify-assets.mjs --check",
     "check:disclaimers": "node scripts/check/check-added-disclaimers.mjs --base origin/main && node scripts/check/check-added-disclaimers.mjs --all",
     "test:truncation": "node tests/run-truncation-test.mjs",
     "test:learn": "node tests/run-learn-core-test.mjs && node tests/run-learn-filled-test.mjs && node tests/run-learn-view-test.mjs && node tests/run-learn-pin-test.mjs && node tests/run-about-seo-dom-test.mjs",
@@ -29,7 +28,8 @@
   },
   "devDependencies": {
     "jsdom": "^24.1.3",
-    "playwright": "^1.61.1"
+    "playwright": "^1.61.1",
+    "terser": "^5.51.4"
   },
   "dependencies": {
     "ts-fsrs": "^5.4.2"

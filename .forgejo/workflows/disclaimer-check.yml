@@ -26,7 +26,7 @@ jobs:
         run: git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main
 
       - name: Checker self-test (planted phrases must fail, clean diff must pass)
-        run: node scripts/check-added-disclaimers.mjs --self-test
+        run: node scripts/check/check-added-disclaimers.mjs --self-test
 
       - name: Check lines added vs base
-        run: node scripts/check-added-disclaimers.mjs --base origin/main
+        run: node scripts/check/check-added-disclaimers.mjs --base origin/main

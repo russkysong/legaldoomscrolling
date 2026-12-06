@@ -18,7 +18,7 @@ const require = createRequire(import.meta.url);
 const dom = new JSDOM("<!DOCTYPE html><html><body></body></html>");
 global.document = dom.window.document;
 
-const { truncateAt, attachExpandable } = require(path.join(root, "expand.js"));
+const { truncateAt, attachExpandable } = require(path.join(root, "public", "expand.js"));
 
 function assert(cond, msg) {
   if (!cond) throw new Error(msg);
@@ -63,8 +63,8 @@ assert(btn.textContent === "See more", "collapse restores See more");
 // Offline feed preparation must preserve the text that See more needs to reveal.
 const scratch = fs.mkdtempSync(path.join(os.tmpdir(), "lds-feed-preservation-"));
 try {
-  fs.mkdirSync(path.join(scratch, "scripts"));
-  fs.mkdirSync(path.join(scratch, "subjects"));
+  fs.mkdirSync(path.join(scratch, "scripts", "build"), { recursive: true });
+  fs.mkdirSync(path.join(scratch, "public", "subjects"), { recursive: true });
   const post = {
     id: "post", ruleId: "rule", authorId: "author", type: "single",
     body: "The complete teaching rule, including every exception. ".repeat(25),
@@ -77,12 +77,12 @@ try {
   };
   const subjects = ["pr", "civpro", "evidence", "crimpro", "wte", "family", "mpt"];
   for (const name of ["apply-feed-wave-seeds.mjs", "apply-feed-polish.mjs"]) {
-    for (const subject of subjects) fs.writeFileSync(path.join(scratch, "subjects", `${subject}.json`), JSON.stringify(fixture));
-    const script = path.join(scratch, "scripts", name);
-    fs.copyFileSync(path.join(root, "scripts", name), script);
+    for (const subject of subjects) fs.writeFileSync(path.join(scratch, "public", "subjects", `${subject}.json`), JSON.stringify(fixture));
+    const script = path.join(scratch, "scripts", "build", name);
+    fs.copyFileSync(path.join(root, "scripts", "build", name), script);
     execFileSync(process.execPath, [script], { stdio: "pipe" });
     for (const subject of subjects) {
-      const actual = JSON.parse(fs.readFileSync(path.join(scratch, "subjects", `${subject}.json`))).posts[0];
+      const actual = JSON.parse(fs.readFileSync(path.join(scratch, "public", "subjects", `${subject}.json`))).posts[0];
       assert(actual.body === post.body, `${name}: ${subject} must retain the full body`);
       assert(JSON.stringify(actual.cards) === JSON.stringify(post.cards), `${name}: ${subject} must retain all cards`);
       assert(actual.type === post.type && actual.authorId === post.authorId, `${name}: ${subject} must preserve the authored post`);

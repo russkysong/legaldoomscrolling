@@ -88,7 +88,7 @@ assert.equal(authored.length, 6);
 
 console.log("subject-bundle unit tests passed");
 
-const evidenceBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../subjects/evidence.json', import.meta.url), 'utf8'));
+const evidenceBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../public/subjects/evidence.json', import.meta.url), 'utf8'));
 if (evidenceBank.meta?.version === "public-sample-v1") {
   console.log("public sample tree: skipping densified bank outcome regressions");
   process.exit(0);
@@ -113,7 +113,7 @@ assert.match(recallException.explanation, /unless the court orders otherwise/);
 const disclosure = evidenceBank.quiz.find(q => q.id === 'q-ev-613-prior-statements-1');
 assert.match(disclosure.options[disclosure.correct], /without first showing.*opposing counsel on request/);
 // Original UPAA § 6(b) permits only support needed to avoid waiver-caused aid eligibility.
-const familyBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../subjects/family.json', import.meta.url), 'utf8'));
+const familyBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../public/subjects/family.json', import.meta.url), 'utf8'));
 for (const id of ['fam-q-prenup-2', 'fam-q-upaa-hardship-1']) {
   const model = familyBank.quiz.find(q => q.id === id).model;
   assert.match(model, /6\(b\)/);
@@ -129,7 +129,7 @@ assert.match(judgmentAppeal.stem, /appeal.*pending/);
 assert.match(judgmentAppeal.options[judgmentAppeal.correct], /^Admit/);
 const representatives = evidenceBank.quiz.find(q => q.id === 'q-ev-615-sequestration-10');
 assert.match(representatives.options[representatives.correct], /Only one.*second.*another exception/);
-const wteBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../subjects/wte.json', import.meta.url), 'utf8'));
+const wteBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../public/subjects/wte.json', import.meta.url), 'utf8'));
 const letter = wteBank.quiz.find(q => q.id === 'q-wte-will-substitutes-2');
 assert.match(letter.stem, /handwrote and signed/);
 assert.match(letter.options[letter.correct], /holographic.*harmless error/);
@@ -138,7 +138,7 @@ assert.match(slayerAppeal.options[slayerAppeal.correct], /appeal prevents conclu
 const surcharge = wteBank.quiz.find(q => q.id === 'q-wte-accounting-removal-8');
 assert.match(surcharge.options[surcharge.correct], /greater of.*\$25,000/);
 console.log('Reviewed Evidence and WTE outcome regressions passed');
-const prBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../subjects/pr.json', import.meta.url), 'utf8'));
+const prBank = JSON.parse((await import('node:fs')).readFileSync(new URL('../public/subjects/pr.json', import.meta.url), 'utf8'));
 const reform = prBank.quiz.find(q => q.id === 'q-mr-6.4-law-reform-1');
 assert.match(reform.options[reform.correct], /Disclose.*materially benefit.*without.*name the client/);
 const misdirected = prBank.quiz.find(q => q.id === 'q-mr-4.4-third-persons-2');

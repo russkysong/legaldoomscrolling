@@ -10,7 +10,7 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const ALL = ["evidence", "crimpro", "wte", "family", "pr", "civpro", "mpt"];
 const COMMENT_CAP = 280;
 
@@ -44,10 +44,10 @@ const SOCIAL_KINDS = ["banter", "strategy", "empathy", "calibration", "drill"];
 const DOWN_KINDS = new Set(["trap", "case", "abox"]);
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 function save(rel, data) {
-  fs.writeFileSync(path.join(root, rel), JSON.stringify(data, null, 2) + "\n");
+  fs.writeFileSync(path.join(root, "public", rel), JSON.stringify(data, null, 2) + "\n");
 }
 // Sentence-safe clip: keep whole sentences that fit the budget, never a half sentence with a "." glued on
 // (that produced feed copy like "...not the." — guarded by scripts/check/check-truncated-text.mjs).
@@ -82,7 +82,7 @@ function ensurePersonaArchetypes(db, subjectId) {
     if (!p.avatar) p.avatar = { initials: (p.name || "X").slice(0, 2).toUpperCase(), color: "#3B6FE0" };
     if (p.avatar.src && i >= 4) {
       const want = AVATAR_POOL[(i + hash(subjectId + p.id)) % AVATAR_POOL.length];
-      if (fs.existsSync(path.join(root, want))) p.avatar.src = want;
+      if (fs.existsSync(path.join(root, "public", want))) p.avatar.src = want;
     }
     if (p.bio && !/energy|archetype|voice|PASSED|RETAKER|PARENT|3L|GOAT|GUNNER|BIGLAW|ACCESS/i.test(p.bio)) {
       p.bio = truncate(`${p.bio} ${arch.pill} voice.`, 180);

@@ -8,4 +8,4 @@
 | `lib/` | Shared helpers |
 | `data/` | Private overlay data (often gitignored) |
 
-The repo root holds the Cloudflare Pages site assets (`index.html`, `app.js`, …). Do not move those without updating deploy paths.
+The site lives in `public/` (served as-is). `build/build-public.mjs` copies it to `dist/` and `build/minify-assets.mjs` writes the minified assets there; `dist/` is the Pages output directory.

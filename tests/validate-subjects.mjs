@@ -27,7 +27,7 @@ const PACK_HANDLES = new Set([
 ]);
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 const subjectIndex = load("subjects.json").subjects;
@@ -50,7 +50,7 @@ for (const id of requiredIds) {
     ok = false;
     continue;
   }
-  if (!subject.file || !fs.existsSync(path.join(root, subject.file))) {
+  if (!subject.file || !fs.existsSync(path.join(root, "public", subject.file))) {
     console.log(`FAIL ${id} file missing: ${subject.file}`);
     ok = false;
   }
@@ -66,7 +66,7 @@ for (const id of requiredIds) {
 
 for (const subject of subjectIndex) {
   const rel = subject.file;
-  if (!fs.existsSync(path.join(root, rel))) {
+  if (!fs.existsSync(path.join(root, "public", rel))) {
     console.log(`FAIL missing subject file ${rel}`);
     ok = false;
     continue;
@@ -118,7 +118,7 @@ for (const subject of subjectIndex) {
 
   for (const p of db.personas) {
     if (!p.avatar?.src) continue;
-    const ap = path.join(root, p.avatar.src);
+    const ap = path.join(root, "public", p.avatar.src);
     if (!fs.existsSync(ap)) { console.log(`FAIL missing avatar ${p.id} ${p.avatar.src}`); ok = false; }
   }
 
@@ -344,7 +344,7 @@ for (const subject of subjectIndex) {
   const bySha = new Map(); // sha12 -> [{subject, handle, src}]
   for (const subject of subjectIndex) {
     const rel = subject.file;
-    if (!fs.existsSync(path.join(root, rel))) continue;
+    if (!fs.existsSync(path.join(root, "public", rel))) continue;
     const db = load(rel);
     for (const p of db.personas || []) {
       if (!PACK_HANDLES.has(p.handle)) continue;
@@ -354,7 +354,7 @@ for (const subject of subjectIndex) {
         ok = false;
         continue;
       }
-      const ap = path.join(root, src);
+      const ap = path.join(root, "public", src);
       if (!fs.existsSync(ap)) {
         console.log(`FAIL pack @${p.handle} missing file ${src}`);
         ok = false;

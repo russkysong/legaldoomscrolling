@@ -7,7 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const html = fs.readFileSync(path.join(root, "public", "index.html"), "utf8");
 
 const TITLE = "Bar Exam Study Feed — Swipe Rules, Quiz & FSRS | Legaldoomscrolling";
 const META =

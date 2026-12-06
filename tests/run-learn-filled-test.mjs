@@ -10,8 +10,8 @@ import { fileURLToPath } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
-const L = require(path.join(root, "learn-core.js"));
-const load = rel => JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+const L = require(path.join(root, "public", "learn-core.js"));
+const load = rel => JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 const filled = load("learn-filled-rules.json");
 const catalog = load("subjects.json").subjects;
 const sampleTree = (load("subjects/family.json").meta?.version === "public-sample-v1")

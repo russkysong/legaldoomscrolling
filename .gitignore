@@ -33,7 +33,7 @@ scripts/_wave_patches/
 /engine/CONTEXT.md
 /engine/program.md
 
-# Pages build output (scripts/build-public.mjs)
+# Pages build output (npm run build)
 dist/
 
 # Private content overlay (scripts/pull-content.sh). These paths come from the

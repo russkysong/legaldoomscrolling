@@ -17,7 +17,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { FILLER } from "./check-option-history.mjs";
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const argv = process.argv.slice(2);
 const base = argv.includes("--base") ? argv[argv.indexOf("--base") + 1] : "origin/main";
 const SUBJECTS = ["civpro", "pr", "evidence", "crimpro", "wte", "family", "mpt"];
@@ -27,8 +27,8 @@ const lead = q => { const L = q.options.map(o => String(o).length); return L[q.c
 const onlyCorrectPadded = q => q.options.every((o, j) => PAD_END.test(String(o)) === (j === q.correct));
 const bad = []; const rows = [];
 for (const s of SUBJECTS) {
-  const f = `subjects/${s}.json`; if (!fs.existsSync(path.join(root, f))) continue;
-  const cur = mc(JSON.parse(fs.readFileSync(path.join(root, f), "utf8")));
+  const f = `subjects/${s}.json`; if (!fs.existsSync(path.join(root, "public", f))) continue;
+  const cur = mc(JSON.parse(fs.readFileSync(path.join(root, "public", f), "utf8")));
   let old; try { old = mc(JSON.parse(execFileSync("git", ["show", `${base}:${f}`], { cwd: root, encoding: "utf8", maxBuffer: 1 << 28 }))); } catch { continue; }
   const O = new Map(old.map(q => [q.id, q]));
   const share = qs => ({ n: qs.length, longest: qs.filter(q => lead(q) > 0).length, gap50: qs.filter(q => lead(q) >= 50).length });

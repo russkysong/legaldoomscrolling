@@ -4,6 +4,7 @@
  * Asserts against shipped subject JSON, not order-dependent array slicing (v15).
  */
 import http from "http";
+import { execFileSync } from "child_process";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
@@ -19,7 +20,7 @@ const newAvatarSets = JSON.parse(
 );
 
 function loadSubject(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 function castHandlesFromDb(db) {
@@ -41,7 +42,7 @@ function newHandlesFromDb(db, avatarList) {
 function requireCatalogSubject(id) {
   const row = catalog.subjects.find(s => s.id === id);
   if (!row) throw new Error(`subjects.json missing ${id}`);
-  if (!row.file || !fs.existsSync(path.join(root, row.file))) {
+  if (!row.file || !fs.existsSync(path.join(root, "public", row.file))) {
     throw new Error(`subjects.json ${id} file missing: ${row.file}`);
   }
   if (!row.unitLabel) throw new Error(`subjects.json ${id} missing unitLabel`);
@@ -206,7 +207,11 @@ if (db.posts.some(p => p.media?.format === "image" || p.media?.format === "video
 const expectedCast = new Set(castHandlesFromDb(db));
 const newHandles = newHandlesFromDb(db, newAvatarSets.pr);
 
-const server = serve(root);
+// Serve the built site (index.html loads the minified assets, which only exist after a build).
+const siteDir = fs.mkdtempSync(path.join(process.env.TMPDIR || "/tmp", "lds-site-"));
+execFileSync(process.execPath, [path.join(root, "scripts/build/build-public.mjs"), siteDir], { stdio: "pipe" });
+process.on("exit", () => fs.rmSync(siteDir, { recursive: true, force: true }));
+const server = serve(siteDir);
 await new Promise(r => server.listen(PORT, "127.0.0.1", r));
 const base = `http://127.0.0.1:${server.address().port}`;
 

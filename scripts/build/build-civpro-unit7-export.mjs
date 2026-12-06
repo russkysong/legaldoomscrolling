@@ -5,7 +5,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.join(__dirname, "..");
+const root = path.join(__dirname, "..", "..");
 const templatePath = path.join(root, "exports", "civpro-unit-6-outline.html");
 const outPath = path.join(root, "exports", "civpro-unit-7-outline.html");
 
@@ -23,7 +23,7 @@ function embedMedia(media) {
 }
 
 function buildData() {
-  const db = JSON.parse(fs.readFileSync(path.join(root, "subjects", "civpro.json"), "utf8"));
+  const db = JSON.parse(fs.readFileSync(path.join(root, "public", "subjects", "civpro.json"), "utf8"));
   const unitRules = db.rules.filter((rule) => rule.unit === 7);
   const ruleIds = new Set(unitRules.map((rule) => rule.id));
   const chapterForTopic = new Map([

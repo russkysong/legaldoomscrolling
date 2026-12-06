@@ -37,7 +37,7 @@ function checkStatic(html, where) {
 }
 
 /* 1. source */
-const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const indexHtml = fs.readFileSync(path.join(root, "public", "index.html"), "utf8");
 const src = checkStatic(indexHtml, "index.html");
 
 /* 2. built deploy tree (scripts/build/build-public.mjs allowlist; nothing is deployed) */
@@ -56,7 +56,7 @@ const src = checkStatic(indexHtml, "index.html");
 
 /* 3. live DOM: the app never removes or empties them on any view */
 {
-  const load = rel => JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  const load = rel => JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
   const files = { "subjects.json": load("subjects.json"), "subjects/family.json": load("subjects/family.json"), "learn-filled-rules.json": load("learn-filled-rules.json") };
   const body = indexHtml.slice(indexHtml.indexOf("<body>"), indexHtml.indexOf("</body>") + 7);
   const virtualConsole = new VirtualConsole();
@@ -82,7 +82,7 @@ const src = checkStatic(indexHtml, "index.html");
   w.sessionStorage.setItem("lds.entered", "guest");
   w.sessionStorage.setItem("lds.guest", JSON.stringify({ v: 2, activeSubject: "family", railCollapsed: false, subjects: {} }));
   for (const name of ["quiz-picker.js", "expand.js", "media.js", "fsrs.umd.js", "fsrs-bridge.js", "learn-core.js", "app.js"]) {
-    const s = doc.createElement("script"); s.textContent = fs.readFileSync(path.join(root, name), "utf8"); doc.body.appendChild(s);
+    const s = doc.createElement("script"); s.textContent = fs.readFileSync(path.join(root, "public", name), "utf8"); doc.body.appendChild(s);
   }
   const wait = ms => new Promise(r => setTimeout(r, ms));
   await wait(500);

@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 import fs from "node:fs";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const umd = fs.readFileSync(path.join(root, "fsrs.umd.js"), "utf8");
-const bridge = fs.readFileSync(path.join(root, "fsrs-bridge.js"), "utf8");
+const umd = fs.readFileSync(path.join(root, "public", "fsrs.umd.js"), "utf8");
+const bridge = fs.readFileSync(path.join(root, "public", "fsrs-bridge.js"), "utf8");
 (0, eval)(umd);
 (0, eval)(bridge);
 
@@ -30,7 +30,7 @@ assert.ok(typeof t.due === "number");
 const raw = JSON.parse(JSON.stringify(t));
 assert.ok(raw.fsrs.due);
 
-const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
+const app = fs.readFileSync(path.join(root, "public", "app.js"), "utf8");
 assert.match(app, /LDSFsrs\.applyReview/);
 assert.match(app, /untried rules|pure exploration slot/);
 assert.match(app, /t\.last === "wrong"/);

@@ -10,9 +10,9 @@ import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import vm from 'node:vm'
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const load = (rel) => JSON.parse(readFileSync(join(root, rel), 'utf8'))
-const app = readFileSync(join(root, 'app.js'), 'utf8')
+const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..")
+const load = (rel) => JSON.parse(readFileSync(join(root, 'public', rel), 'utf8'))
+const app = readFileSync(join(root, 'public', 'app.js'), 'utf8')
 const start = app.indexOf('const RECALL_SKIP_HEADING')
 const end = app.indexOf('function blackletterFor')
 if (start < 0 || end < start) { console.error('count-feed-posts: Recall code span not found in app.js'); process.exit(2) }

@@ -10,7 +10,7 @@ import { JSDOM, VirtualConsole } from "jsdom";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 const family = load("subjects/family.json");
@@ -123,7 +123,7 @@ async function bootRecall(opts = {}) {
   dom.window.sessionStorage.setItem("lds.guest", JSON.stringify(guest));
   for (const name of ["quiz-picker.js", "expand.js", "media.js", "fsrs.umd.js", "fsrs-bridge.js", "app.js"]) {
     const script = dom.window.document.createElement("script");
-    script.textContent = fs.readFileSync(path.join(root, name), "utf8");
+    script.textContent = fs.readFileSync(path.join(root, "public", name), "utf8");
     dom.window.document.body.appendChild(script);
   }
   await wait(500);

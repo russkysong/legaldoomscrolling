@@ -10,12 +10,12 @@ import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const appSource = fs.readFileSync(path.join(root, "app.js"), "utf8");
+const appSource = fs.readFileSync(path.join(root, "public", "app.js"), "utf8");
 assert.match(appSource, /function pickVariant\(/, "app.js still contains the legacy picker to extract");
 
 const require = createRequire(import.meta.url);
 try {
-  ({ pickQuestionId } = require(path.join(root, "quiz-picker.js")));
+  ({ pickQuestionId } = require(path.join(root, "public", "quiz-picker.js")));
 } catch (error) {
   throw new Error(
     "Expected quiz-picker.js to CommonJS-export pickQuestionId. The pure picker module is intentionally missing until Task 2.",

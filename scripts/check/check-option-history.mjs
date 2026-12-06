@@ -30,7 +30,9 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
+// A site tree has subjects/ at its top (the private bank checkout) or under public/ (this repo).
+const siteDir = d => (fs.existsSync(path.join(d, "subjects")) ? d : path.join(d, "public"));
 const SUBJECTS = ["civpro", "pr", "crimpro", "evidence", "wte", "family", "mpt"];
 
 // Stock filler the generators appended to options (each phrase occurs after unrelated options in many questions;
@@ -259,7 +261,7 @@ const sha256 = t => createHash("sha256").update(t).digest("hex");
 export function scan(H, dir = root) {
   const findings = []; let options = 0;
   for (const s of SUBJECTS) {
-    const f = path.join(dir, `subjects/${s}.json`); if (!fs.existsSync(f)) continue;
+    const f = path.join(siteDir(dir), `subjects/${s}.json`); if (!fs.existsSync(f)) continue;
     for (const q of JSON.parse(fs.readFileSync(f, "utf8")).quiz || []) (q.options || []).forEach((o, i) => {
       if (typeof o !== "string") return; options++;
       const hist = H.get(`${s}#${q.id}#${i}`); if (!hist) return;
@@ -289,7 +291,7 @@ function textOfFactory(dir = root) {
   const cache = {};
   return id => {
     const m = id.match(/^(subjects\/\w+\.json)#quiz\/(.+)\/options\/(\d+)$/); if (!m) return null;
-    cache[m[1]] ??= JSON.parse(fs.readFileSync(path.join(dir, m[1]), "utf8"));
+    cache[m[1]] ??= JSON.parse(fs.readFileSync(path.join(siteDir(dir), m[1]), "utf8"));
     const q = (cache[m[1]].quiz || []).find(x => x.id === m[2]); const o = q && (q.options || [])[+m[3]];
     return typeof o === "string" ? o : null;
   };
@@ -351,7 +353,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   const di = argv.indexOf("--dir");
   const dir = di >= 0 ? path.resolve(argv[di + 1] || "") : root;
   const label = di >= 0 ? ` [${path.relative(root, dir) || dir}]` : "";
-  if (di >= 0 && !fs.existsSync(path.join(dir, "subjects.json"))) { console.error(`check-option-history${label}: no subjects.json in ${dir}`); process.exit(2); }
+  if (di >= 0 && !fs.existsSync(path.join(siteDir(dir), "subjects.json"))) { console.error(`check-option-history${label}: no subjects.json in ${dir}`); process.exit(2); }
   const shallowAt = d => { try { return git(["rev-parse", "--is-shallow-repository"], { cwd: d, stdio: ["ignore", "pipe", "ignore"] }).trim() === "true"; } catch { return false; } };
   const shallow = shallowAt(dir);
   if (shallow && !argv.includes("--allow-shallow")) { console.error(`check-option-history${label}: shallow clone, no history to compare (fetch --unshallow or pass --allow-shallow)`); process.exit(1); }
@@ -363,7 +365,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.ar
   // The exception list is pinned to the private bank's options; on the public sample tree every entry is stale by
   // construction, so there it is not enforced (cuts against history are still reported).
   let sample = false;
-  try { sample = JSON.parse(fs.readFileSync(path.join(dir, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; } catch {}
+  try { sample = JSON.parse(fs.readFileSync(path.join(siteDir(dir), "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1"; } catch {}
   const exceptions = sample ? {} : loadExceptions(dir);
   if (sample) console.log("  public sample tree: bank exception list not enforced here");
   const tof = textOfFactory(dir);

@@ -5,6 +5,7 @@
 import fs from "fs";
 import os from "os";
 import http from "http";
+import { execFileSync } from "child_process";
 import path from "path";
 import { createRequire } from "module";
 import { fileURLToPath } from "url";
@@ -23,7 +24,7 @@ function assert(cond, msg) {
 fs.mkdirSync(scratch, { recursive: true });
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 function assertNoVisualMedia(db, label) {
@@ -82,14 +83,14 @@ if (!sampleTree) {
   for (const t of allCivTopics) assert(civTopics.has(t), `sample Civ Pro topic "${t}" missing steps`);
 }
 
-const mediaJs = fs.readFileSync(path.join(root, "media.js"), "utf8");
+const mediaJs = fs.readFileSync(path.join(root, "public", "media.js"), "utf8");
 assert(!/function videoShortNode/.test(mediaJs), "media.js still has videoShortNode");
 assert(!/function singleImageNode/.test(mediaJs), "media.js still has singleImageNode");
 
 const dom = new JSDOM("<!DOCTYPE html><html><body></body></html>");
 global.document = dom.window.document;
-const { attachExpandable } = require(path.join(root, "expand.js"));
-const { mediaStepsNode } = require(path.join(root, "media.js"));
+const { attachExpandable } = require(path.join(root, "public", "expand.js"));
+const { mediaStepsNode } = require(path.join(root, "public", "media.js"));
 
 const stepsNode = mediaStepsNode(document, steps.media.steps, { attachExpandable, cardLimit: 200 });
 assert(stepsNode.classList.contains("media-steps"), "steps wrapper class");
@@ -143,7 +144,11 @@ async function runLaunch() {
     return false;
   }
 
-  const server = serve(root);
+  // index.html loads the minified assets, which only exist after a build
+  const siteDir = fs.mkdtempSync(path.join(os.tmpdir(), "lds-site-"));
+  execFileSync(process.execPath, [path.join(root, "scripts/build/build-public.mjs"), siteDir], { stdio: "pipe" });
+  process.on("exit", () => fs.rmSync(siteDir, { recursive: true, force: true }));
+  const server = serve(siteDir);
   await new Promise(r => server.listen(0, "127.0.0.1", r));
   const base = `http://127.0.0.1:${server.address().port}`;
 

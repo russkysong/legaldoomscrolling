@@ -9,7 +9,7 @@ import { fileURLToPath } from "url";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 const OPTION_PAD_RE = /on these record facts|given the briefing on these issues|as framed by the parties|under the governing procedural standard|on the concrete procedural record|considering preserved objections carefully|in light of docket chronology shown|\u00a0|\.{13,}$/;

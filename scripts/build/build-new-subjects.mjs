@@ -2,9 +2,9 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { compileSubject } from "./lib/subject-bundle.mjs";
+import { compileSubject } from "../lib/subject-bundle.mjs";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 async function loadDirBundles(dir) {
   const skip = new Set(["personas.mjs", "catalog.mjs"]);
@@ -68,7 +68,7 @@ async function buildOne(name, meta, personasMod, catalogMod, dataDir, outFile) {
 const check = process.argv.includes("--check");
 const sampleTree = (() => {
   try {
-    return JSON.parse(fs.readFileSync(path.join(root, "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1";
+    return JSON.parse(fs.readFileSync(path.join(root, "public", "subjects/evidence.json"), "utf8")).meta?.version === "public-sample-v1";
   } catch {
     return false;
   }
@@ -105,7 +105,7 @@ for (const [name, meta, personas, catalog, dir, out] of jobs) {
     path.join(root, personas),
     path.join(root, catalog),
     path.join(root, dir),
-    path.join(root, out),
+    path.join(root, "public", out),
   );
 }
 if (check && drift.length) {

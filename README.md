@@ -24,12 +24,12 @@ Criminal Procedure, Wills, Trusts & Estates, Family Law, MPT.
 
 | Path | Role |
 |---|---|
-| `index.html`, `app.js`, `styles.css` | Feed, quiz, FSRS and Write UI (`*.min.*` are the minified copies) |
-| `about/` | About page |
-| `subjects.json`, `subjects/`, `learn-filled-rules.json` | Made-up sample subjects (the hosted site overlays the real question bank) |
-| `functions/api/generate.js`, `functions/api/write-feedback.js` | Hosted Write endpoints (Cloudflare Pages Functions, Workers AI) |
+| `public/` | The site, served as-is: `index.html`, `app.js`, `styles.css`, `about/`, icons, `_headers`, `robots.txt`, `sitemap.xml`, `404.html` |
+| `public/subjects.json`, `public/subjects/`, `public/learn-filled-rules.json` | Made-up sample subjects (the hosted site overlays the real question bank) |
+| `functions/api/` | Hosted Write endpoints (Cloudflare Pages Functions, Workers AI) |
 | `engine/` | Local Ollama writing engine (see [engine/README.md](engine/README.md)) |
 | `scripts/`, `tests/` | Build, overlay, lint, regression gate, tests |
+| `wrangler.jsonc` | Cloudflare Pages config (output directory, AI and KV bindings) |
 
 ## Local writing engine
 
@@ -44,20 +44,42 @@ python launch.py   # opens http://127.0.0.1:23171
 
 Local mode never falls back to hosted AI.
 
-## Development
+## Build
 
 ```bash
 npm install
-npm test               # full test set
-npm run gate           # tests + bundle lint + minify check
-npm run build:minify   # regenerate *.min.* after editing app.js / styles.css
+npm run build    # copies public/ to dist/ and writes the minified *.min.js / styles.min.css
+npm run preview  # build, then serve dist/ locally with Wrangler
 ```
 
-Deploy config is in `wrangler.jsonc` (Cloudflare Pages). `npm run deploy`
-(`scripts/build/deploy-pages.sh`) first pulls the private question bank
-(`scripts/build/pull-content.sh`, needs a `CODEBERG_TOKEN` with access to it), then
-builds `dist/` and deploys it. `npm run build` on this tree alone builds the app
-with the sample subjects.
+`dist/` is generated and gitignored. `public/index.html` loads the minified
+files, so open the site from `dist/` (not from `public/`). The `.min.*` files
+are never committed.
+
+## Tests
+
+```bash
+npm test            # full test set
+npm run gate        # tests + bundle lint
+```
+
+## Deploy
+
+Hosting is Cloudflare Pages (`wrangler.jsonc`). Deploys are direct uploads of
+`dist/`, not a Git-connected build:
+
+```bash
+npm run deploy      # scripts/build/deploy-pages.sh
+```
+
+It pulls the private question bank (`scripts/build/pull-content.sh`, needs a
+`CODEBERG_TOKEN` with access to it), runs the truncation check on that bank,
+builds `dist/`, and runs `wrangler pages deploy dist`. To deploy this tree with
+the sample subjects only, run `npm run build` and then
+`npx wrangler pages deploy dist --project-name <your-project>`.
+
+Pages settings for a manual setup: build command `npm ci && npm run build`,
+build output directory `dist`.
 
 ## License
 

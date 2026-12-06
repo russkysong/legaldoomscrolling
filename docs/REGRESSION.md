@@ -4,7 +4,7 @@ node scripts/check/regression-gate.mjs
 
 Runs test suite plus bundle lint, matching `npm run regression`.
 
-`npm run gate` additionally runs `npm run check:minify`. Use it before publishing source or asset changes. None of these commands calls live Workers AI.
+`npm run gate` additionally scans the private question bank for cut-off text when it is checked out. Use it before publishing source or asset changes. None of these commands calls live Workers AI.
 
 Feed, For You, Review, Dense Daily, Drill-10, FSRS, and guest/PIN are
 shipped product surfaces. Failures here are UX/regression bugs. They are

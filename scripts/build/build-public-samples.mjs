@@ -7,7 +7,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 const PAD =
   " The parties preserved every objection and the record states every named fact without contradiction on this call.";
@@ -466,9 +466,9 @@ for (const s of catalog.subjects) {
   };
 }
 
-fs.writeFileSync(path.join(root, "subjects.json"), JSON.stringify(catalog, null, 2) + "\n");
+fs.writeFileSync(path.join(root, "public", "subjects.json"), JSON.stringify(catalog, null, 2) + "\n");
 for (const [id, db] of Object.entries(subjects)) {
-  fs.writeFileSync(path.join(root, "subjects", `${id}.json`), JSON.stringify(db, null, 2) + "\n");
+  fs.writeFileSync(path.join(root, "public", "subjects", `${id}.json`), JSON.stringify(db, null, 2) + "\n");
 }
 
 const learnFilled = {
@@ -477,7 +477,7 @@ const learnFilled = {
   unfilled: {},
 };
 fs.writeFileSync(
-  path.join(root, "learn-filled-rules.json"),
+  path.join(root, "public", "learn-filled-rules.json"),
   JSON.stringify(learnFilled) + "\n"
 );
 

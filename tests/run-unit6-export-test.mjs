@@ -11,7 +11,7 @@ import { chromium } from "playwright";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, "..");
 const exportPath = path.join(root, "exports", "civpro-unit-6-outline.html");
-const civproPath = path.join(root, "subjects", "civpro.json");
+const civproPath = path.join(root, "public", "subjects", "civpro.json");
 
 const expectedRuleIds = [
   "cp-initial-disclosures",

@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const dirs = ["scripts/data/evidence", "scripts/data/wte", "scripts/data/crimpro"];
 const skip = new Set(["personas.mjs", "catalog.mjs"]);
 const isBundleFile = (f) => f.endsWith(".mjs") && !skip.has(f) && !f.startsWith("_");

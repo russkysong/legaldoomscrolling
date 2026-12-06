@@ -9,12 +9,12 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 const require = createRequire(import.meta.url);
-const L = require(path.join(root, "learn-core.js"));
+const L = require(path.join(root, "public", "learn-core.js"));
 const picks = JSON.parse(fs.readFileSync(path.join(root, "scripts/data/learn-filled-picks.json"), "utf8"));
-const catalog = JSON.parse(fs.readFileSync(path.join(root, "subjects.json"), "utf8")).subjects;
-const OUT_JSON = path.join(root, "learn-filled-rules.json");
+const catalog = JSON.parse(fs.readFileSync(path.join(root, "public", "subjects.json"), "utf8")).subjects;
+const OUT_JSON = path.join(root, "public", "learn-filled-rules.json");
 const OUT_MD = path.join(root, "docs/learn-filled-rules-2026-10-18.md");
 
 /** Every text field of a rule's bank items, as [sourceId, text]. Exported shape is mirrored in tests/run-learn-filled-test.mjs. */
@@ -51,7 +51,7 @@ let failed = 0, filledCount = 0;
 for (const [sid, topics] of Object.entries(picks)) {
   if (sid === "unfilled") continue;
   const meta = catalog.find(s => s.id === sid);
-  const bundle = JSON.parse(fs.readFileSync(path.join(root, meta.file), "utf8"));
+  const bundle = JSON.parse(fs.readFileSync(path.join(root, "public", meta.file), "utf8"));
   result.subjects[sid] = {};
   md.push(`## ${meta.name}`, "");
   for (const [rid, sentences] of Object.entries(topics)) {

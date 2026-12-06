@@ -21,7 +21,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 export const BASE = "ddb7a50a6ab26e12e4d50985b38394c3743849fc";
 export const MAIN = "5c0343cfa1679ae31253fb2454d854d0eab5b749";
 export const MAC = "6e743e305fe8fa7f0ac8ad64d8d2f35045cf8f6a";
@@ -67,7 +67,7 @@ function audit(headRef) {
   for (const s of SUBJECTS) {
     const file = `subjects/${s}.json`;
     const b = show(BASE, file), m = show(MAIN, file), mac = show(MAC, file);
-    const h = headRef ? show(headRef, file) : (fs.existsSync(path.join(root, file)) ? JSON.parse(fs.readFileSync(path.join(root, file), "utf8")) : null);
+    const h = headRef ? show(headRef, file) : (fs.existsSync(path.join(root, "public", file)) ? JSON.parse(fs.readFileSync(path.join(root, "public", file), "utf8")) : null);
     if (!b || !m) continue;
     const B = flat(b), M = flat(m), X = flat(mac || {}), H = flat(h || {});
     for (const k of new Set([...B.keys(), ...M.keys()])) {
@@ -132,7 +132,7 @@ function main() {
   }
   const findings = []; let files = 0;
   for (const s of SUBJECTS) {
-    const file = `subjects/${s}.json`, p = path.join(root, file);
+    const file = `subjects/${s}.json`, p = path.join(root, "public", file);
     const b = show(BASE, file), m = show(MAIN, file);
     if (!b || !m || !fs.existsSync(p)) continue;
     files++;

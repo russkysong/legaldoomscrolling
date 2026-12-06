@@ -9,8 +9,8 @@ import { readFileSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..')
-const load = (rel) => JSON.parse(readFileSync(join(root, rel), 'utf8'))
+const root = join(dirname(fileURLToPath(import.meta.url)), "..", "..")
+const load = (rel) => JSON.parse(readFileSync(join(root, 'public', rel), 'utf8'))
 const rows = []
 for (const s of load('subjects.json').subjects) {
   const quiz = load(s.file).quiz || []

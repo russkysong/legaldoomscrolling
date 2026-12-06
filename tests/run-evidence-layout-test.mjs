@@ -11,10 +11,10 @@ import { webcrypto } from "node:crypto";
 import { JSDOM, VirtualConsole } from "jsdom";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const subjects = JSON.parse(fs.readFileSync(path.join(root, "subjects.json"), "utf8"));
+const subjects = JSON.parse(fs.readFileSync(path.join(root, "public", "subjects.json"), "utf8"));
 const files = {
   "subjects.json": subjects,
-  "subjects/evidence.json": JSON.parse(fs.readFileSync(path.join(root, "subjects/evidence.json"), "utf8")),
+  "subjects/evidence.json": JSON.parse(fs.readFileSync(path.join(root, "public", "subjects/evidence.json"), "utf8")),
 };
 
 const html = `<!doctype html>
@@ -87,7 +87,7 @@ window.sessionStorage.setItem("lds.guest", JSON.stringify(guest));
 
 for (const name of ["quiz-picker.js", "expand.js", "media.js", "fsrs.umd.js", "fsrs-bridge.js", "app.js"]) {
   const script = window.document.createElement("script");
-  script.textContent = fs.readFileSync(path.join(root, name), "utf8");
+  script.textContent = fs.readFileSync(path.join(root, "public", name), "utf8");
   window.document.body.appendChild(script);
 }
 

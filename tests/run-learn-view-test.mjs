@@ -11,7 +11,7 @@ import { webcrypto } from "node:crypto";
 import { JSDOM, VirtualConsole } from "jsdom";
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
-const load = rel => JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+const load = rel => JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 const family = load("subjects/family.json");
 if (family.meta?.version === "public-sample-v1") {
   console.log("LEARN VIEW OK (public sample: densified Family Learn fixtures skipped)");
@@ -33,7 +33,7 @@ const filledFixture = (() => {
     unfilled: { pr: { "mr-6.4-law-reform": "fixture: posts removed for this test" } } };
 })();
 const files = { "subjects.json": load("subjects.json"), "subjects/family.json": family, "subjects/pr.json": prFixture, "learn-filled-rules.json": filledFixture };
-const indexHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const indexHtml = fs.readFileSync(path.join(root, "public", "index.html"), "utf8");
 const body = indexHtml.slice(indexHtml.indexOf("<body>"), indexHtml.indexOf("</body>") + 7);
 const pageHtml = `<!doctype html><html><head></head>${body}</html>`;
 const wait = ms => new Promise(r => setTimeout(r, ms));
@@ -66,7 +66,7 @@ async function boot(hash, subject = "family") {
   dom.window.sessionStorage.setItem("lds.guest", JSON.stringify({ v: 2, activeSubject: subject, railCollapsed: false, subjects: {} }));
   for (const name of ["quiz-picker.js", "expand.js", "media.js", "fsrs.umd.js", "fsrs-bridge.js", "learn-core.js", "app.js"]) {
     const s = dom.window.document.createElement("script");
-    s.textContent = fs.readFileSync(path.join(root, name), "utf8");
+    s.textContent = fs.readFileSync(path.join(root, "public", name), "utf8");
     dom.window.document.body.appendChild(s);
   }
   await wait(500);
@@ -147,7 +147,7 @@ assert.deepEqual([...learn.querySelectorAll("[data-grade]")].map(b => b.dataset.
   const checkBtn = learn.querySelector("[data-recall-check]");
   assert.equal(checkBtn.hidden, true, "Check is hidden after reveal");
   const css = doc.createElement("style");
-  css.textContent = fs.readFileSync(path.join(root, "styles.css"), "utf8");
+  css.textContent = fs.readFileSync(path.join(root, "public", "styles.css"), "utf8");
   doc.head.appendChild(css);
   assert.equal(dom.window.getComputedStyle(checkBtn).display, "none", "styles.css keeps a hidden .btn hidden (.btn display must not beat [hidden])");
   const plain = doc.createElement("button"); plain.className = "btn"; learn.appendChild(plain);

@@ -7,10 +7,10 @@ import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
 
-const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "..");
 
 function merge(subjectFile, additionsFile) {
-  const db = JSON.parse(fs.readFileSync(path.join(root, subjectFile), "utf8"));
+  const db = JSON.parse(fs.readFileSync(path.join(root, "public", subjectFile), "utf8"));
   const additions = JSON.parse(fs.readFileSync(path.join(root, additionsFile), "utf8"));
   let merged = 0;
 
@@ -30,7 +30,7 @@ function merge(subjectFile, additionsFile) {
     }
   }
 
-  fs.writeFileSync(path.join(root, subjectFile), JSON.stringify(db, null, 2) + "\n");
+  fs.writeFileSync(path.join(root, "public", subjectFile), JSON.stringify(db, null, 2) + "\n");
   console.log(`${subjectFile}: +${merged} comments`);
 }
 

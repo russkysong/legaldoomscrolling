@@ -18,8 +18,8 @@ import cp from "node:child_process";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const repo = path.resolve(__dirname, "..");
-const production = JSON.parse(fs.readFileSync(path.join(repo, "subjects/civpro.json"), "utf8"));
+const repo = path.resolve(__dirname, "..", "..");
+const production = JSON.parse(fs.readFileSync(path.join(repo, "public", "subjects/civpro.json"), "utf8"));
 const baseline = JSON.parse(
   cp.execFileSync("git", ["show", "ca72af2:subjects/civpro.json"], {
     cwd: repo,

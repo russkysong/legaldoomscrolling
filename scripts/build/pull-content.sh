@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Overlay the private Legaldoomscrolling question bank onto this checkout.
 # The public repo ships made-up sample subjects on the same paths; the hosted
-# build replaces them with the real files listed in OVERLAY.manifest.
+# build replaces them with the real files listed in OVERLAY.manifest. Site files
+# (subjects, avatars, about) are written under public/.
 # Reads CODEBERG_TOKEN from the environment (or `bash -lc`); never prints it.
 set -euo pipefail
 
@@ -47,8 +48,13 @@ while IFS= read -r rel || [[ -n "$rel" ]]; do
     echo "pull-content: missing overlay file: $rel" >&2
     exit 1
   fi
-  mkdir -p "$(dirname "$ROOT/$rel")"
-  cp -a "$src" "$ROOT/$rel"
+  # The manifest predates the public/ folder: site files land there, everything else keeps its path.
+  case "$rel" in
+    subjects.json|learn-filled-rules.json|subjects/*|avatars/*|about/*) dest="public/$rel" ;;
+    *) dest="$rel" ;;
+  esac
+  mkdir -p "$(dirname "$ROOT/$dest")"
+  cp -a "$src" "$ROOT/$dest"
   copied=$((copied + 1))
 done < "$MANIFEST"
 

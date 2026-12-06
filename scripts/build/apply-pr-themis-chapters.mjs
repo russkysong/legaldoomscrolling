@@ -9,8 +9,8 @@ import { fileURLToPath } from "node:url";
 import { expansion } from "./data/pr-themis-expansion.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const root = path.resolve(__dirname, "..");
-const prPath = path.join(root, "subjects/pr.json");
+const root = path.resolve(__dirname, "..", "..");
+const prPath = path.join(root, "public", "subjects/pr.json");
 
 const CHAPTER_BY_RULE = Object.fromEntries(
   Object.entries({

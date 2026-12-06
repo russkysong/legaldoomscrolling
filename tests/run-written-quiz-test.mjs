@@ -12,7 +12,7 @@ const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const require = createRequire(import.meta.url);
 
 function load(rel) {
-  return JSON.parse(fs.readFileSync(path.join(root, rel), "utf8"));
+  return JSON.parse(fs.readFileSync(path.join(root, "public", rel), "utf8"));
 }
 
 const catalog = load("subjects.json").subjects;
@@ -59,15 +59,15 @@ for (const p of [...family.personas, ...mpt.personas]) {
   assert.doesNotMatch(p.name, femaleAccount, `${p.id} must not be a female account`);
 }
 
-const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const html = fs.readFileSync(path.join(root, "public", "index.html"), "utf8");
 assert.match(html, /id="write"/);
 assert.match(html, /id="quiz"/);
 
-const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
+const app = fs.readFileSync(path.join(root, "public", "app.js"), "utf8");
 assert.match(app, /v: "write"/);
 assert.match(app, /quizType/);
 
-const mediaApi = require(path.join(root, "media.js"));
+const mediaApi = require(path.join(root, "public", "media.js"));
 assert.equal(typeof mediaApi.mediaStepsNode, "function");
 
 const stepsDom = new JSDOM("<!doctype html><p></p>");
@@ -152,7 +152,7 @@ const dom = new JSDOM(pageHtml, {
 dom.window.sessionStorage.setItem("lds.guest", JSON.stringify(guest));
 for (const name of ["quiz-picker.js", "expand.js", "media.js", "fsrs.umd.js", "fsrs-bridge.js", "app.js"]) {
   const script = dom.window.document.createElement("script");
-  script.textContent = fs.readFileSync(path.join(root, name), "utf8");
+  script.textContent = fs.readFileSync(path.join(root, "public", name), "utf8");
   dom.window.document.body.appendChild(script);
 }
 
