@@ -9,9 +9,10 @@ import { fileURLToPath } from "node:url";
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const html = fs.readFileSync(path.join(root, "public", "index.html"), "utf8");
 
-const TITLE = "Bar Exam Study Feed — Swipe Rules, Quiz & FSRS | Legaldoomscrolling";
+const TAB_TITLE = "Legaldoomscrolling"; // browser tab name stays the brand (see run-feed-launch)
+const TITLE = "Free Bar Exam Practice, No Sign-Up: Rule Feed, Quizzes & Spaced Review | Legaldoomscrolling";
 const META =
-  "Doomscroll-style bar-exam feed: swipe rules, quick quizzes, and FSRS spaced review. MBE-style drills in the browser.";
+  "Free bar exam practice, no sign-up: swipe rules, take MBE-style quizzes, get FSRS spaced review, and practice IRAC and MPT essays with AI feedback.";
 const H1 = "Bar exam study feed: swipe, quiz, and spaced review";
 const FAQ_QS = [
   "What is a bar exam study feed?",
@@ -40,7 +41,7 @@ function attrContent(name, attr = "content") {
 
 const titleM = html.match(/<title>([^<]*)<\/title>/i);
 if (!titleM) fail("missing <title>");
-if (titleM[1] !== "Legaldoomscrolling") fail(`tab title mismatch: ${titleM[1]}`);
+if (titleM[1] !== TAB_TITLE) fail(`tab title mismatch: ${titleM[1]}`);
 
 const desc = attrContent("description");
 if (desc !== META) fail(`meta description mismatch:\n  got: ${desc}\n  want: ${META}`);
@@ -64,6 +65,9 @@ if (h1Text !== H1) fail(`h1 text mismatch:\n  got: ${h1Text}\n  want: ${H1}`);
 if (/display\s*:\s*none|sr-only/i.test(h1s[0][0])) fail("h1 must be visible (no display:none / sr-only)");
 
 if (!/<h2[^>]*>\s*FAQ\s*<\/h2>/i.test(html)) fail("missing <h2>FAQ</h2>");
+
+const landing = html.match(/<section class="seo-landing">([\s\S]*?)<\/section>/i);
+if (!landing || !landing[1].includes("needs no sign-up")) fail("landing section must say it needs no sign-up");
 
 const h3s = [...html.matchAll(/<h3[^>]*>([\s\S]*?)<\/h3>/gi)].map((m) =>
   m[1].replace(/<[^>]+>/g, "").trim()
