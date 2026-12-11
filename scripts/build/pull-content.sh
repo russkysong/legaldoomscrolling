@@ -3,7 +3,8 @@
 # The public repo ships made-up sample subjects on the same paths; the hosted
 # build replaces them with the real files listed in OVERLAY.manifest. Site files
 # (subjects, avatars, about) are written under public/.
-# Reads CODEBERG_TOKEN from the environment (or `bash -lc`); never prints it.
+# Reads CODEBERG_TOKEN from the environment (or `bash -lc`), then falls back to the
+# Codeberg token saved in git's credential helper; never prints it.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
@@ -14,7 +15,12 @@ if [[ -z "$token" ]]; then
   token="$(bash -lc 'printf %s "${CODEBERG_TOKEN:-}"')"
 fi
 if [[ -z "$token" ]]; then
-  echo "pull-content: CODEBERG_TOKEN is not set" >&2
+  token="$(printf 'protocol=https\nhost=codeberg.org\n\n' \
+    | GIT_TERMINAL_PROMPT=0 git credential fill 2>/dev/null \
+    | sed -n 's/^password=//p')" || token=""
+fi
+if [[ -z "$token" ]]; then
+  echo "pull-content: no Codeberg token (set CODEBERG_TOKEN or save one in git's credential helper)" >&2
   exit 1
 fi
 

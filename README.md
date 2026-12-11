@@ -73,7 +73,8 @@ npm run deploy      # scripts/build/deploy-pages.sh
 ```
 
 It pulls the private question bank (`scripts/build/pull-content.sh`, needs a
-`CODEBERG_TOKEN` with access to it), runs the truncation check on that bank,
+Codeberg token with access to it: `CODEBERG_TOKEN`, or the one git's credential
+helper has saved for codeberg.org), runs the truncation check on that bank,
 builds `dist/`, and runs `wrangler pages deploy dist`. To deploy this tree with
 the sample subjects only, run `npm run build` and then
 `npx wrangler pages deploy dist --project-name <your-project>`.
